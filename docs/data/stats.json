@@ -1,78 +1,78 @@
 {
-  "total_unique_banners": 73,
+  "total_unique_banners": 74,
   "subject_banners_count": 65,
-  "ticker_banners_count": 67,
+  "ticker_banners_count": 68,
   "capture_metrics": {
-    "total_frames_checked": 267,
-    "accepted_frames": 191,
+    "total_frames_checked": 270,
+    "accepted_frames": 194,
     "rejected_ads_or_jingles": 76,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 69,
       "empty_ocr_text": 1,
       "no_cnews_banner_bar": 6
     },
-    "last_run_at": "2026-11-28T05:55:51.000+0100",
-    "last_status": "filtered:no_cnews_logo_ad_or_jingle"
+    "last_run_at": "2026-11-28T15:02:03.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 23,
-    "label": "Neutre / Apolitique",
-    "right_themes_pct": 54,
-    "neutral_themes_pct": 33,
+    "score": 32,
+    "label": "Centre / Faits divers et actualité générale",
+    "right_themes_pct": 53,
+    "neutral_themes_pct": 34,
     "left_themes_pct": 13,
-    "methodology": "Indice calculé de manière impartiale sur 73 bandeaux distincts (191 échantillons pondérés par leur durée à l'antenne) : 54% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 33% sur l'actualité internationale ou institutionnelle factuelle, et 13% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
-    "deterministic_score": 46,
-    "ai_score": 0,
-    "ai_justification": "Le unique bandeau capturé concerne exclusivement l'actualité sportive (football). En l'absence de thématiques politiques, sociétales ou économiques dans cet extrait, le positionnement s'établit strictement au centre neutre.",
-    "ai_parties_study": "Aucun parti politique (La France Insoumise, la Gauche, le Gouvernement, ou le RN) n'a été mentionné dans l'unique bandeau transmis."
+    "methodology": "Indice calculé de manière impartiale sur 74 bandeaux distincts (194 échantillons pondérés par leur durée à l'antenne) : 53% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 34% sur l'actualité internationale ou institutionnelle factuelle, et 13% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "deterministic_score": 45,
+    "ai_score": 20,
+    "ai_justification": "Les bandeaux analysés se concentrent sur des sujets factuels et consensuels, à savoir le sport (mise à pied d'un entraîneur) et un fait divers (saisie de protoxyde d'azote en Seine-Saint-Denis), sans orientation idéologique marquée ni débat politique clivant.",
+    "ai_parties_study": "Aucune mention de La France Insoumise, de la gauche, du gouvernement ou de la droite/RN n'est présente dans les bandeaux capturés à ces horaires."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 11,
-      "weighted_share_pct": 36.1,
+      "weighted_share_pct": 35.6,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 17,
-      "weighted_share_pct": 20.4,
+      "weighted_share_pct": 20.1,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 20,
-      "weighted_share_pct": 14.1,
+      "weighted_share_pct": 13.9,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 4,
-      "weighted_share_pct": 13.1,
+      "weighted_share_pct": 12.9,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 11,
-      "weighted_share_pct": 7.9,
+      "unique_banners": 12,
+      "weighted_share_pct": 9.3,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 8,
-      "weighted_share_pct": 4.7,
+      "weighted_share_pct": 4.6,
       "color": "#475569",
       "orientation": "neutre"
     },
     {
       "theme": "Économie, Fiscalité & Carburants",
       "unique_banners": 2,
-      "weighted_share_pct": 3.7,
+      "weighted_share_pct": 3.6,
       "color": "#d97706",
       "orientation": "droite"
     }
@@ -1153,7 +1153,7 @@
     },
     {
       "hour": "15h",
-      "count": 0
+      "count": 1
     },
     {
       "hour": "16h",
@@ -1259,7 +1259,7 @@
     },
     {
       "date": "2026-11-28",
-      "count": 1
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1312,9 +1312,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-11-28T05:55:56+01:00",
+  "updated_at": "2026-11-28T15:02:24+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 20,
+      "label_positionnement": "Centre / Faits divers et actualité générale",
+      "justification_impartiale": "Les bandeaux analysés se concentrent sur des sujets factuels et consensuels, à savoir le sport (mise à pied d'un entraîneur) et un fait divers (saisie de protoxyde d'azote en Seine-Saint-Denis), sans orientation idéologique marquée ni débat politique clivant.",
+      "etude_lfi_et_partis": "Aucune mention de La France Insoumise, de la gauche, du gouvernement ou de la droite/RN n'est présente dans les bandeaux capturés à ces horaires.",
+      "resume_journee": "L'antenne traite de l'actualité sportive avec le monde du football professionnel et d'une opération de police liée aux stupéfiants et aux produits détournés.",
+      "themes_principaux": [
+        {
+          "theme": "Sport",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "football",
+            "entraîneur",
+            "Stade Rennais"
+          ]
+        },
+        {
+          "theme": "Sécurité / Faits divers",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "saisie",
+            "protoxyde d'azote",
+            "Rosny-sous-Bois"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Mise à pied de l'entraîneur du Stade Rennais Franck Haise",
+        "Saisie d'un demi-million de cartouches de protoxyde d'azote en Seine-Saint-Denis"
+      ],
+      "observation_editoriale": "Les bandeaux se limitent à des brèves d'information générale et sportive, sans cadrage politique ou polémique notable.",
+      "date": "2026-11-28 15:02",
+      "day_only": "2026-11-28",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-11-28-00074",
+      "generated_at": "2026-11-28T15:02:24+01:00"
+    },
     {
       "score_axe_politique": 0,
       "label_positionnement": "Neutre / Apolitique",
@@ -3459,60 +3499,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-15-00030",
       "generated_at": "2026-11-15T02:13:58+01:00"
-    },
-    {
-      "score_axe_politique": 35,
-      "label_positionnement": "Centre-droit avec cadrage sécuritaire",
-      "justification_impartiale": "L'échantillon analysé mêle une couverture neutre et factuelle d'actualités internationales et technologiques (panne Microsoft, amende infligée à Meta) avec une focalisation sur la sécurité intérieure. Le traitement du 13-Novembre adopte un angle axé sur la persistance de la menace islamiste et le mécontentement des syndicats de police face à l'exécutif, ce qui relève d'une sensibilité de droite sur les thèmes régaliens.",
-      "etude_lfi_et_partis": "La France Insoumise (LFI) et les forces de gauche ne sont pas mentionnées dans cet échantillon. Le gouvernement et ses relais de sécurité (le préfet Laurent Nuñez) sont évoqués à 04:39:26 de façon critique à travers les revendications syndicales policières jugées insuffisantes. La politique nationale est également abordée de manière périphérique à 17:59:23 à travers l'engagement médiatique de Teddy Riner au Salon du Made in France.",
-      "resume_journee": "L'actualité traitée s'articule autour des défaillances et régulations technologiques globales (Microsoft, Meta), des commémorations du 13-Novembre sous l'angle du risque terroriste et de la sécurité, ainsi que de l'événementiel économique avec le Salon du Made in France.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et Terrorisme",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "13-novembre",
-            "menace terroriste islamiste",
-            "police",
-            "syndicats"
-          ]
-        },
-        {
-          "theme": "Technologies et Droit numérique",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Microsoft",
-            "panne mondiale",
-            "Meta",
-            "amende",
-            "justice"
-          ]
-        },
-        {
-          "theme": "Économie et Société",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Made in France",
-            "Teddy Riner",
-            "2027"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Cadrage sécuritaire des commémorations du 13-Novembre ('La menace terroriste islamiste toujours présente')",
-        "Communication de Microsoft suite à la panne technique mondiale",
-        "Amende de 805M€ infligée à Meta en Italie pour manquement au consentement des utilisateurs"
-      ],
-      "observation_editoriale": "Sur la base de ces 3 bandeaux, la hiérarchie de l'information alterne entre faits d'actualité brute internationale/technique et surlignage éditorial d'un thème régalien (sécurité/terrorisme islamiste).",
-      "date": "2026-11-14 17:59",
-      "day_only": "2026-11-14",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 3,
-      "last_banner_id": "2026-11-14-00028",
-      "generated_at": "2026-11-14T17:59:41+01:00"
     }
   ]
 }
