@@ -1,64 +1,64 @@
 {
-  "total_unique_banners": 74,
-  "subject_banners_count": 65,
-  "ticker_banners_count": 68,
+  "total_unique_banners": 75,
+  "subject_banners_count": 66,
+  "ticker_banners_count": 69,
   "capture_metrics": {
-    "total_frames_checked": 273,
-    "accepted_frames": 194,
+    "total_frames_checked": 274,
+    "accepted_frames": 195,
     "rejected_ads_or_jingles": 79,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 69,
       "empty_ocr_text": 1,
       "no_cnews_banner_bar": 9
     },
-    "last_run_at": "2026-11-28T22:41:48.000+0100",
-    "last_status": "filtered:no_cnews_banner_bar"
+    "last_run_at": "2026-11-29T03:40:30.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 32,
-    "label": "Centre / Faits divers et actualité générale",
+    "score": 48,
+    "label": "Droite / Sécuritaire",
     "right_themes_pct": 53,
     "neutral_themes_pct": 34,
     "left_themes_pct": 13,
-    "methodology": "Indice calculé de manière impartiale sur 74 bandeaux distincts (194 échantillons pondérés par leur durée à l'antenne) : 53% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 34% sur l'actualité internationale ou institutionnelle factuelle, et 13% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 75 bandeaux distincts (195 échantillons pondérés par leur durée à l'antenne) : 53% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 34% sur l'actualité internationale ou institutionnelle factuelle, et 13% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 45,
-    "ai_score": 20,
-    "ai_justification": "Les bandeaux analysés se concentrent sur des sujets factuels et consensuels, à savoir le sport (mise à pied d'un entraîneur) et un fait divers (saisie de protoxyde d'azote en Seine-Saint-Denis), sans orientation idéologique marquée ni débat politique clivant.",
-    "ai_parties_study": "Aucune mention de La France Insoumise, de la gauche, du gouvernement ou de la droite/RN n'est présente dans les bandeaux capturés à ces horaires."
+    "ai_score": 50,
+    "ai_justification": "L'unique bandeau disponible donne la parole à un délégué syndical policier sur le thème des violences ou affrontements ('ils étaient venus pour en découdre'). Ce cadrage axé sur le maintien de l'ordre et la dénonciation des tensions urbaines est caractéristique des thématiques privilégiées par la droite.",
+    "ai_parties_study": "Aucun parti politique français (LFI, la Gauche, le Gouvernement ou le RN) n'est explicitement mentionné dans cet extrait unique de 03:40. L'attention est portée sur l'institution policière et les violences du terrain."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 11,
-      "weighted_share_pct": 35.6,
+      "weighted_share_pct": 35.4,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 17,
-      "weighted_share_pct": 20.1,
+      "weighted_share_pct": 20.0,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
-      "unique_banners": 20,
-      "weighted_share_pct": 13.9,
+      "unique_banners": 21,
+      "weighted_share_pct": 14.4,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 4,
-      "weighted_share_pct": 12.9,
+      "weighted_share_pct": 12.8,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 12,
-      "weighted_share_pct": 9.3,
+      "weighted_share_pct": 9.2,
       "color": "#64748b",
       "orientation": "neutre"
     },
@@ -199,14 +199,15 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 17,
-      "weighted_occurrences": 65,
+      "total_mentions": 18,
+      "weighted_occurrences": 66,
       "critique_count": 2,
-      "neutre_count": 15,
+      "neutre_count": 16,
       "tribune_count": 0,
       "active_hours": [
         "00h (1)",
         "02h (3)",
+        "03h (1)",
         "04h (1)",
         "08h (1)",
         "16h (1)",
@@ -304,6 +305,13 @@
           "hour": "00h",
           "stance": "Neutre / Factuel",
           "excerpt": "S. LECORNU : \"ÊTRE MAIRE, PLUS COMPLIQUÉ QU'EN 2014\"",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "03:40",
+          "hour": "03h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "ISRAEL B. Netanyahou annonce qu'il rencontrera G. Eisenkot ce dimanche pour des négociations visant à former un gouvernement d'union.",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
@@ -434,7 +442,7 @@
       "hour": "03h",
       "LFI": 1,
       "GAUCHE": 1,
-      "GOUV": 0,
+      "GOUV": 1,
       "LR": 0,
       "RN_DROITE_ID": 0,
       "critiques": {
@@ -1088,6 +1096,15 @@
       "stance": "Neutre / Factuel",
       "excerpt": "POUTIQUE «Je pense qu'il faut supprimer l'Arcom» (Éric Zemmour sur CNEWS).",
       "reason": "Mention factuelle dans le fil d'information ou le titre."
+    },
+    {
+      "time": "03:40",
+      "hour": "03h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "ISRAEL B. Netanyahou annonce qu'il rencontrera G. Eisenkot ce dimanche pour des négociations visant à former un gouvernement d'union.",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
     }
   ],
   "hourly_distribution": [
@@ -1105,7 +1122,7 @@
     },
     {
       "hour": "03h",
-      "count": 2
+      "count": 3
     },
     {
       "hour": "04h",
@@ -1260,6 +1277,10 @@
     {
       "date": "2026-11-28",
       "count": 2
+    },
+    {
+      "date": "2026-11-29",
+      "count": 1
     }
   ],
   "top_keywords": [
@@ -1312,9 +1333,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-11-28T22:41:55+01:00",
+  "updated_at": "2026-11-29T03:40:50+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 50,
+      "label_positionnement": "Droite / Sécuritaire",
+      "justification_impartiale": "L'unique bandeau disponible donne la parole à un délégué syndical policier sur le thème des violences ou affrontements ('ils étaient venus pour en découdre'). Ce cadrage axé sur le maintien de l'ordre et la dénonciation des tensions urbaines est caractéristique des thématiques privilégiées par la droite.",
+      "etude_lfi_et_partis": "Aucun parti politique français (LFI, la Gauche, le Gouvernement ou le RN) n'est explicitement mentionné dans cet extrait unique de 03:40. L'attention est portée sur l'institution policière et les violences du terrain.",
+      "resume_journee": "La séquence analysée traite d'un sujet sécuritaire à travers le témoignage d'un représentant du syndicat Unité Police 64. Le bandeau d'actualité internationale aborde les négociations politiques en Israël pour former un gouvernement d'union.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et maintien de l'ordre",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "police",
+            "syndicat",
+            "en découdre"
+          ]
+        },
+        {
+          "theme": "Géopolitique / Israël",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Netanyahou",
+            "gouvernement d'union",
+            "Eisenkot"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Intervention de Christophe Labarthe (Unité Police 64) dénonçant des intentions d'affrontement",
+        "Annonce de négociations entre B. Netanyahou et G. Eisenkot en Israël"
+      ],
+      "observation_editoriale": "Analyse réalisée sur un échantillon minimal d'un seul bandeau nocturne, axé sur le récit sécuritaire d'un syndicaliste policier.",
+      "date": "2026-11-29 03:40",
+      "day_only": "2026-11-29",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-11-29-00075",
+      "generated_at": "2026-11-29T03:40:50+01:00"
+    },
     {
       "score_axe_politique": 20,
       "label_positionnement": "Centre / Faits divers et actualité générale",
@@ -3459,46 +3520,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-15-00030",
       "generated_at": "2026-11-15T03:54:52+01:00"
-    },
-    {
-      "score_axe_politique": 5,
-      "label_positionnement": "Neutre / Institutionnel",
-      "justification_impartiale": "L'échantillon très restreint de deux bandeaux traite d'une actualité sur une éventuelle candidature à la présidentielle 2027 et d'une prise de parole internationale du président de la République. La formulation reste factuelle et ne présente pas d'orientation idéologique marquée.",
-      "etude_lfi_et_partis": "Aucune mention de La France Insoumise (LFI), de Jean-Luc Mélenchon ou d'autres partis d'opposition n'est présente dans les bandeaux capturés à 02:13:35 et 02:13:41. Seule la position de la majorité/exécutif (E. Macron) est rapportée de manière factuelle au fil info.",
-      "resume_journee": "L'antenne aborde la perception locale en Guadeloupe d'une éventuelle candidature de Teddy Riner à l'élection présidentielle de 2027. Le fil d'information relaye parallèlement la déclaration d'Emmanuel Macron défendant le maintien de l'aide à l'Ukraine.",
-      "themes_principaux": [
-        {
-          "theme": "Élection présidentielle 2027",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Présidentielle 2027",
-            "T. Riner",
-            "Guadeloupe"
-          ]
-        },
-        {
-          "theme": "Géopolitique & Guerre en Ukraine",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "Ukraine",
-            "E. Macron",
-            "Aide"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "T. RINER CANDIDAT : LA FIERTÉ DES GUADELOUPÉENS",
-        "GUERRE EN UKRAINE : E. Macron défend le maintien de l'aide"
-      ],
-      "observation_editoriale": "Le très faible volume de bandeaux capturés (2 unités à la même minute) limite la portée de l'analyse, la hiérarchie se focalisant ici sur un sujet sociéto-politique et une déclaration de politique étrangère.",
-      "date": "2026-11-15 02:13",
-      "day_only": "2026-11-15",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-11-15-00030",
-      "generated_at": "2026-11-15T02:13:58+01:00"
     }
   ]
 }
