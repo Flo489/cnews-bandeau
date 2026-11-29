@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-11-29-00076",
+    "date_local": "2026-11-29",
+    "first_seen": "2026-11-29T20:13:03+01:00",
+    "last_seen": "2026-11-29T20:13:03+01:00",
+    "sample_count": 1,
+    "ticker_text": "",
+    "subject_surtitre": "– ÉRIC REVEL JOURNALISTE",
+    "subject_title": "\"LES FRANÇAIS EN ONT RAS-LE-BOL DE CETTE INTIMIDATION\"",
+    "show_name": "L'HEURE DES PROS 2 WEEK-END",
+    "source_id": "x3b68jn",
+    "primary_theme": "Actualité générale & Société",
+    "orientation": "neutre",
+    "axis_score": 0,
+    "parties": []
+  },
+  {
     "id": "2026-11-29-00075",
     "date_local": "2026-11-29",
     "first_seen": "2026-11-29T03:40:30+01:00",

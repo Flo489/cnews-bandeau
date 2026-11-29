@@ -1,50 +1,50 @@
 {
-  "total_unique_banners": 75,
-  "subject_banners_count": 66,
+  "total_unique_banners": 76,
+  "subject_banners_count": 67,
   "ticker_banners_count": 69,
   "capture_metrics": {
-    "total_frames_checked": 277,
-    "accepted_frames": 195,
+    "total_frames_checked": 278,
+    "accepted_frames": 196,
     "rejected_ads_or_jingles": 82,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 69,
       "empty_ocr_text": 1,
       "no_cnews_banner_bar": 12
     },
-    "last_run_at": "2026-11-29T12:03:45.000+0100",
-    "last_status": "filtered:no_cnews_banner_bar"
+    "last_run_at": "2026-11-29T20:13:03.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 50,
-    "label": "Droite sécuritaire",
+    "score": 55,
+    "label": "Droite sécuritaire et populiste",
     "right_themes_pct": 53,
     "neutral_themes_pct": 34,
     "left_themes_pct": 13,
-    "methodology": "Indice calculé de manière impartiale sur 75 bandeaux distincts (195 échantillons pondérés par leur durée à l'antenne) : 53% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 34% sur l'actualité internationale ou institutionnelle factuelle, et 13% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 76 bandeaux distincts (196 échantillons pondérés par leur durée à l'antenne) : 53% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 34% sur l'actualité internationale ou institutionnelle factuelle, et 13% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 45,
-    "ai_score": 55,
-    "ai_justification": "L'unique bandeau analysé privilégie le cadrage sécuritaire en donnant la parole à un délégué du syndicat Unité Police. La formulation 'ils étaient venus pour en découdre' met l'accent sur la violence attribuée aux manifestants ou émeutiers, adoptant un angle axé sur l'ordre public caractéristique de la droite.",
-    "ai_parties_study": "À 03:40:30, aucun parti politique français (dont LFI ou le Gouvernement) n'est explicitement cité. L'attention est portée d'une part sur un syndicat policier et d'autre part, dans le fil info, sur la politique intérieure israélienne (Benjamin Netanyahou et Gadi Eisenkot)."
+    "ai_score": 65,
+    "ai_justification": "L'analyse des bandeaux met en avant une forte focalisation sur les questions de sécurité, d'ordre public et de confrontations violentes, illustrées par le point de vue syndical policier et des formules polémiques. Le choix des thématiques et le cadrage lexical traduisent une sensibilité ancrée à droite, privilégiant l'angle sécuritaire et l'exaspération citoyenne face à l'autorité.",
+    "ai_parties_study": "Aucune mention explicite de La France Insoumise (LFI) ou de Jean-Luc Mélenchon n'apparaît dans ces extraits précis. Les partis de gauche et le gouvernement ne sont pas directement ciblés à ces horaires précis, l'antenne étant polarisée sur le soutien aux forces de l'ordre (03:40) et le mécontentement général face aux intimidations (20:13)."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 11,
-      "weighted_share_pct": 35.4,
+      "weighted_share_pct": 35.2,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 17,
-      "weighted_share_pct": 20.0,
+      "weighted_share_pct": 19.9,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 21,
-      "weighted_share_pct": 14.4,
+      "weighted_share_pct": 14.3,
       "color": "#dc2626",
       "orientation": "droite"
     },
@@ -57,8 +57,8 @@
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 12,
-      "weighted_share_pct": 9.2,
+      "unique_banners": 13,
+      "weighted_share_pct": 9.7,
       "color": "#64748b",
       "orientation": "neutre"
     },
@@ -1190,7 +1190,7 @@
     },
     {
       "hour": "20h",
-      "count": 9
+      "count": 10
     },
     {
       "hour": "21h",
@@ -1280,7 +1280,7 @@
     },
     {
       "date": "2026-11-29",
-      "count": 1
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1333,9 +1333,50 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-11-29T12:03:50+01:00",
+  "updated_at": "2026-11-29T20:13:22+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 65,
+      "label_positionnement": "Droite sécuritaire et populiste",
+      "justification_impartiale": "L'analyse des bandeaux met en avant une forte focalisation sur les questions de sécurité, d'ordre public et de confrontations violentes, illustrées par le point de vue syndical policier et des formules polémiques. Le choix des thématiques et le cadrage lexical traduisent une sensibilité ancrée à droite, privilégiant l'angle sécuritaire et l'exaspération citoyenne face à l'autorité.",
+      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise (LFI) ou de Jean-Luc Mélenchon n'apparaît dans ces extraits précis. Les partis de gauche et le gouvernement ne sont pas directement ciblés à ces horaires précis, l'antenne étant polarisée sur le soutien aux forces de l'ordre (03:40) et le mécontentement général face aux intimidations (20:13).",
+      "resume_journee": "Les flux d'information de ces séquences se concentrent sur la conflictualité urbaine, le point de vue des forces de l'ordre face aux violences et le ras-le-bol des Français face aux pressions sociétales. Par ailleurs, un rappel factuel de politique internationale est fait concernant la situation gouvernementale en Israël.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et forces de l'ordre",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "police",
+            "en découdre",
+            "intimidation",
+            "ras-le-bol"
+          ]
+        },
+        {
+          "theme": "Politique internationale",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Israël",
+            "Netanyahou",
+            "gouvernement d'union"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Débat sur les violences urbaines et le point de vue du syndicat Unité SGP Police 64",
+        "Constat d'exaspération des citoyens face aux intimidations avec Éric Revel"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information privilégie l'émotion sécuritaire et le commentaire de plateau au détriment d'une pluralité d'angles, illustrant une ligne éditoriale centrée sur la contestation de l'ordre établi et la mise en avant de la parole policière.",
+      "date": "2026-11-29 20:13",
+      "day_only": "2026-11-29",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-11-29-00076",
+      "generated_at": "2026-11-29T20:13:22+01:00"
+    },
     {
       "score_axe_politique": 55,
       "label_positionnement": "Droite sécuritaire",
@@ -3468,57 +3509,6 @@
       "banners_analyzed": 4,
       "last_banner_id": "2026-11-15-00032",
       "generated_at": "2026-11-15T16:35:56+01:00"
-    },
-    {
-      "score_axe_politique": 5,
-      "label_positionnement": "Factuel / Information internationale et sociétale",
-      "justification_impartiale": "Les bandeaux analysés portent sur l'actualité géopolitique internationale (Ukraine, Iran/USA) et sur la réaction locale en Guadeloupe quant à une éventuelle candidature de Teddy Riner. L'absence de cadrage idéologique ou de sujets clivants sur cet extrait précis justifie un score proche de la neutralité.",
-      "etude_lfi_et_partis": "Aucune mention ou critique de La France Insoumise (LFI), de la Gauche ou de la Droite partisane n'est présente dans ces bandeaux. Seul le président Emmanuel Macron (Gouvernement/Exécutif) est cité de manière factuelle à 02:13:41 au sujet de sa prise de parole sur l'aide militaire à l'Ukraine.",
-      "resume_journee": "Les séquences abordent l'intérêt suscité en Guadeloupe par l'actualité autour de Teddy Riner en vue de la présidentielle 2027. Le fil info relaie en parallèle les déclarations d'Emmanuel Macron sur l'aide à l'Ukraine et une attaque de drone revendiquée par l'Iran au Bahreïn.",
-      "themes_principaux": [
-        {
-          "theme": "Présidentielle 2027 & Société",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "T. Riner",
-            "Présidentielle 2027",
-            "Guadeloupe"
-          ]
-        },
-        {
-          "theme": "Guerre en Ukraine & Diplomatie",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Macron",
-            "Ukraine",
-            "Aide"
-          ]
-        },
-        {
-          "theme": "Tensions au Moyen-Orient",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Iran",
-            "Bahreïn",
-            "Drones"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Débat sur la fierté des Guadeloupeens face à l'évocation de la candidature de T. Riner (02:13:35)",
-        "Déclaration d'Emmanuel Macron sur le rationnement de l'aide à l'Ukraine (02:13:41)",
-        "Revendication par les Gardiens de la Révolution d'une attaque de drone au Bahreïn (08:56:20)"
-      ],
-      "observation_editoriale": "Sur cet échantillon très court, la hiérarchie de l'information donne la priorité aux sujets sociétaux et à l'actualité internationale factuelle sans traitement partisan explicite.",
-      "date": "2026-11-15 08:56",
-      "day_only": "2026-11-15",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 3,
-      "last_banner_id": "2026-11-15-00031",
-      "generated_at": "2026-11-15T08:56:41+01:00"
     }
   ]
 }
