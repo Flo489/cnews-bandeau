@@ -16,15 +16,15 @@
   },
   "political_cursor": {
     "score": 22,
-    "label": "Neutre / Actualité sportive",
+    "label": "Neutre / Information sportive",
     "right_themes_pct": 53,
     "neutral_themes_pct": 34,
     "left_themes_pct": 13,
     "methodology": "Indice calculé de manière impartiale sur 77 bandeaux distincts (197 échantillons pondérés par leur durée à l'antenne) : 53% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 34% sur l'actualité internationale ou institutionnelle factuelle, et 13% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 45,
     "ai_score": 0,
-    "ai_justification": "L'unique bandeau disponible traite exclusivement d'un sujet sportif célébrant l'équipe nationale ('Les Bleus'). En l'absence de thèmes politiques, sociétaux ou économiques dans cet extrait, aucun positionnement idéologique partisan ne peut être attribué.",
-    "ai_parties_study": "Aucune formation politique (La France Insoumise, la Gauche, le Gouvernement ou la Droite/RN) n'est mentionnée ou abordée dans la séquence capturée à 02:27:42."
+    "ai_justification": "L'unique bandeau disponible traite d'un sujet sportif national concernant l'équipe de France ('Les Bleus'). En l'absence de thématiques politiques, sécuritaires ou sociales, le cadrage demeure purement factuel et célébratif autour d'une performance sportive.",
+    "ai_parties_study": "Aucun parti politique (ni La France Insoumise, ni la Gauche, ni le Gouvernement, ni le RN) n'est mentionné ou abordé dans ce bandeau unique capturé à 02:27:42."
   },
   "themes_breakdown": [
     {
@@ -1337,9 +1337,38 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-11-30T02:27:59+01:00",
+  "updated_at": "2026-11-30T05:23:35+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 0,
+      "label_positionnement": "Neutre / Information sportive",
+      "justification_impartiale": "L'unique bandeau disponible traite d'un sujet sportif national concernant l'équipe de France ('Les Bleus'). En l'absence de thématiques politiques, sécuritaires ou sociales, le cadrage demeure purement factuel et célébratif autour d'une performance sportive.",
+      "etude_lfi_et_partis": "Aucun parti politique (ni La France Insoumise, ni la Gauche, ni le Gouvernement, ni le RN) n'est mentionné ou abordé dans ce bandeau unique capturé à 02:27:42.",
+      "resume_journee": "La séquence analysée est exclusivement consacrée à l'actualité sportive nationale et au parcours des Bleus dans le Championnat des Nations. Aucun sujet de société ou de politique intérieure n'est présent dans cet extrait.",
+      "themes_principaux": [
+        {
+          "theme": "Sport",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Championnat des Nations",
+            "Les Bleus",
+            "Historiques"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "CHAMPIONNAT DES NATIONS : LES BLEUS HISTORIQUES (02:27:42)"
+      ],
+      "observation_editoriale": "Échantillon extrêmement restreint constitué d'un seul bandeau nocturne axé sur le sport, ne permettant pas de mesurer une orientation politique éditoriale spécifique sur les thématiques régaliennes ou partisanes habituelles.",
+      "date": "2026-11-30 05:23",
+      "day_only": "2026-11-30",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-11-30-00077",
+      "generated_at": "2026-11-30T05:23:35+01:00"
+    },
     {
       "score_axe_politique": 0,
       "label_positionnement": "Neutre / Actualité sportive",
@@ -3439,58 +3468,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-16-00036",
       "generated_at": "2026-11-16T01:23:11+01:00"
-    },
-    {
-      "score_axe_politique": 25,
-      "label_positionnement": "Centre-droit à tendance sécuritaire",
-      "justification_impartiale": "L'échantillon présente une hiérarchie axée sur l'actualité institutionnelle (Présidentielle 2027, déclarations d'Édouard Philippe), la politique internationale (Ukraine, Iran, Estonie) et un sujet de faits divers/sécurité (rodéo urbain). Le traitement du fait divers avec le secrétaire général d'un syndicat de police indique une sensibilité sécuritaire classique, nuancée par la présence de chroniqueurs aux sensibilités variées (Olivier Dartigolles).",
-      "etude_lfi_et_partis": "Aucune mention explicite ni critique directe de La France Insoumise (LFI) ou de Jean-Luc Mélenchon n'apparaît dans cet échantillon. Le camp présidentiel et ses composantes sont abordés à 02:13 (déclaration d'E. Macron sur l'aide à l'Ukraine) et à 21:35 (Édouard Philippe rejetant l'idée d'une primaire). L'analyse politique à 21:35 est portée par Olivier Dartigolles, chroniqueur issu de la gauche traditionnelle (PCF), apportant un regard pluraliste.",
-      "resume_journee": "La journée d'information s'articule autour des spéculations sur la présidentielle 2027, des faits de société dramatiques liés à l'insécurité routière/urbaine et de vives tensions géopolitiques internationales. L'antenne alterne entre débats sur la vie politique française et suivi en direct des crises internationales (Ukraine, Estonie, Moyen-Orient).",
-      "themes_principaux": [
-        {
-          "theme": "Politique nationale & Présidentielle 2027",
-          "occurrences": 3,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Présidentielle 2027",
-            "Édouard Philippe",
-            "Primaire"
-          ]
-        },
-        {
-          "theme": "Sécurité & Faits divers",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "Rodéo urbain",
-            "Police nationale",
-            "Adolescent tué"
-          ]
-        },
-        {
-          "theme": "Relations internationales & Géopolitique",
-          "occurrences": 4,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Ukraine",
-            "Iran",
-            "Estonie",
-            "Russie"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Discussion autour de la trajectoire politique d'Édouard Philippe et du refus de la primaire pour 2027",
-        "Traitement d'un drame lié à un rodéo urbain mortel avec l'intervention de la Police Nationale à 16:35",
-        "Actualités géopolitiques soutenues en fil info (tension russo-estonienne, frappes en Iran, soutien à l'Ukraine)"
-      ],
-      "observation_editoriale": "Le corpus montre une répartition équilibrée entre le suivi de l'actualité internationale continue et des sujets de débat intérieur mêlant prospective politique et sujets sécuritaires régaliens.",
-      "date": "2026-11-15 21:35",
-      "day_only": "2026-11-15",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 6,
-      "last_banner_id": "2026-11-15-00034",
-      "generated_at": "2026-11-15T21:35:30+01:00"
     }
   ]
 }
