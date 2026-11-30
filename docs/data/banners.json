@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-01-00080",
+    "date_local": "2026-12-01",
+    "first_seen": "2026-12-01T00:39:57+01:00",
+    "last_seen": "2026-12-01T00:39:57+01:00",
+    "sample_count": 1,
+    "ticker_text": "",
+    "subject_surtitre": "",
+    "subject_title": "MAIPES COURAGE.",
+    "show_name": "A21H",
+    "source_id": "x3b68jn",
+    "primary_theme": "Actualité générale & Société",
+    "orientation": "neutre",
+    "axis_score": 0,
+    "parties": []
+  },
+  {
+    "id": "2026-12-01-00079",
+    "date_local": "2026-12-01",
+    "first_seen": "2026-12-01T00:39:51+01:00",
+    "last_seen": "2026-12-01T00:39:51+01:00",
+    "sample_count": 1,
+    "ticker_text": "JUSTICE Émilie König a été condamnée à 16 ans de réclusion criminelle pour «association de malfaiteurs terroristes» (cour d'assises de Paris).",
+    "subject_surtitre": "",
+    "subject_title": "",
+    "show_name": "",
+    "source_id": "x3b68jn",
+    "primary_theme": "Actualité générale & Société",
+    "orientation": "neutre",
+    "axis_score": 0,
+    "parties": []
+  },
+  {
     "id": "2026-11-30-00078",
     "date_local": "2026-11-30",
     "first_seen": "2026-11-30T11:30:27+01:00",

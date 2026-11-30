@@ -1,64 +1,64 @@
 {
-  "total_unique_banners": 78,
-  "subject_banners_count": 69,
-  "ticker_banners_count": 70,
+  "total_unique_banners": 80,
+  "subject_banners_count": 70,
+  "ticker_banners_count": 71,
   "capture_metrics": {
-    "total_frames_checked": 281,
-    "accepted_frames": 198,
-    "rejected_ads_or_jingles": 83,
+    "total_frames_checked": 284,
+    "accepted_frames": 200,
+    "rejected_ads_or_jingles": 84,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 69,
-      "empty_ocr_text": 2,
+      "empty_ocr_text": 3,
       "no_cnews_banner_bar": 12
     },
-    "last_run_at": "2026-11-30T11:30:27.000+0100",
+    "last_run_at": "2026-12-01T00:39:57.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 50,
-    "label": "Droite sécuritaire & judiciaire",
-    "right_themes_pct": 53,
-    "neutral_themes_pct": 34,
-    "left_themes_pct": 13,
-    "methodology": "Indice calculé de manière impartiale sur 78 bandeaux distincts (198 échantillons pondérés par leur durée à l'antenne) : 53% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 34% sur l'actualité internationale ou institutionnelle factuelle, et 13% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
-    "deterministic_score": 45,
-    "ai_score": 55,
-    "ai_justification": "Le positionnement reflète le choix éditorial de mettre l'accent à 11h30 sur la condamnation judiciaire d'une élue LFI pour des motifs liés à la sécurité et au terrorisme, un thème privilégié par la droite. L'invitation de l'avocat de la défense apporte néanmoins un contre-équilibre procédural au débat.",
-    "ai_parties_study": "À 11:30:27, La France Insoumise (LFI) est abordée à travers la condamnation de Rima Hassan pour apologie du terrorisme. Le cadrage est axé sur la culpabilité ('JUGÉE COUPABLE'), tout en accordant un temps de parole ou une présence à la défense via Me Vincent Brengarth. Le Gouvernement, le RN et la Droite classique ne sont pas traités dans cet extrait."
+    "score": 44,
+    "label": "Centre-droit à Droite sécuritaire",
+    "right_themes_pct": 52,
+    "neutral_themes_pct": 36,
+    "left_themes_pct": 12,
+    "methodology": "Indice calculé de manière impartiale sur 80 bandeaux distincts (200 échantillons pondérés par leur durée à l'antenne) : 52% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 36% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "deterministic_score": 44,
+    "ai_score": 45,
+    "ai_justification": "Le choix thématique est axé sur les affaires régaliennes et la justice antiterroriste (condamnation d'Émilie König), combiné à un cadrage de débat valorisant la ténacité d'acteurs publics (« Maires / Maipes courage »). Cette hiérarchie d'information privilégie les thèmes de sécurité et d'autorité, traditionnellement ancrés sur le flanc droit du spectre politique.",
+    "ai_parties_study": "Sur cet extrait très court (00:39:51 à 00:39:57), aucun parti politique (LFI, NFP, Ensemble/Gouvernement, RN) ni figure partisane n'est directement cité. Le traitement de l'actualité judiciaire s'effectue sous une forme factuelle et synthétique."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 11,
-      "weighted_share_pct": 34.8,
+      "weighted_share_pct": 34.5,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 17,
-      "weighted_share_pct": 19.7,
+      "weighted_share_pct": 19.5,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 21,
-      "weighted_share_pct": 14.1,
+      "weighted_share_pct": 14.0,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 4,
-      "weighted_share_pct": 12.6,
+      "weighted_share_pct": 12.5,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 15,
-      "weighted_share_pct": 10.6,
+      "unique_banners": 17,
+      "weighted_share_pct": 11.5,
       "color": "#64748b",
       "orientation": "neutre"
     },
@@ -1126,7 +1126,7 @@
   "hourly_distribution": [
     {
       "hour": "00h",
-      "count": 4
+      "count": 6
     },
     {
       "hour": "01h",
@@ -1301,6 +1301,10 @@
     {
       "date": "2026-11-30",
       "count": 2
+    },
+    {
+      "date": "2026-12-01",
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1353,9 +1357,50 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-11-30T11:30:45+01:00",
+  "updated_at": "2026-12-01T00:40:10+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 45,
+      "label_positionnement": "Centre-droit à Droite sécuritaire",
+      "justification_impartiale": "Le choix thématique est axé sur les affaires régaliennes et la justice antiterroriste (condamnation d'Émilie König), combiné à un cadrage de débat valorisant la ténacité d'acteurs publics (« Maires / Maipes courage »). Cette hiérarchie d'information privilégie les thèmes de sécurité et d'autorité, traditionnellement ancrés sur le flanc droit du spectre politique.",
+      "etude_lfi_et_partis": "Sur cet extrait très court (00:39:51 à 00:39:57), aucun parti politique (LFI, NFP, Ensemble/Gouvernement, RN) ni figure partisane n'est directement cité. Le traitement de l'actualité judiciaire s'effectue sous une forme factuelle et synthétique.",
+      "resume_journee": "Le créneau nocturne propose le suivi factuel d'un verdict judiciaire lourd dans le domaine du terrorisme islamiste. Il enchaîne sur un débat thématique relatif à la confrontation du personnel politique ou local aux difficultés sécuritaires ou sociétales.",
+      "themes_principaux": [
+        {
+          "theme": "Justice & Terrorisme",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "JUSTICE",
+            "réclusion criminelle",
+            "terroristes",
+            "cour d'assises"
+          ]
+        },
+        {
+          "theme": "Sécurité & Acteurs locaux",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "MAIPES COURAGE",
+            "DÉBAT",
+            "courage"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Condamnation à 16 ans de réclusion criminelle pour Émilie König par la cour d'assises de Paris",
+        "Bandeau de débat thématique axé sur la notion de courage face aux difficultés de terrain"
+      ],
+      "observation_editoriale": "Compte tenu de la brièveté du segment extrait (moins d'une minute à 00:40), l'analyse s'appuie sur la dominance des thématiques de justice pénale et de sécurité régalienne dans le choix d'agenda-setting.",
+      "date": "2026-12-01 00:40",
+      "day_only": "2026-12-01",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-01-00080",
+      "generated_at": "2026-12-01T00:40:10+01:00"
+    },
     {
       "score_axe_politique": 55,
       "label_positionnement": "Droite sécuritaire & judiciaire",
@@ -3435,56 +3480,6 @@
       "banners_analyzed": 4,
       "last_banner_id": "2026-11-16-00038",
       "generated_at": "2026-11-16T08:06:23+01:00"
-    },
-    {
-      "score_axe_politique": 5,
-      "label_positionnement": "Neutre / Factuel",
-      "justification_impartiale": "Les bandeaux analysés traitent de l'innovation financière (banques en ligne) et d'actualités internationales ou religieuses sans marqueur partisan. La formulation reste strictement informative et factuelle.",
-      "etude_lfi_et_partis": "Aucun parti politique français (LFI, NUPES, Renaissance, RN) n'est mentionné dans cet extrait (01:22:50 - 01:22:53). L'attention est portée uniquement sur l'économie et la géopolitique internationale.",
-      "resume_journee": "L'antenne aborde la transformation du secteur bancaire via l'essor de la néobanque Revolut. Le fil d'information défile sur les négociations diplomatiques concernant la guerre en Ukraine et le discours social/écologique du Pape en Amazonie.",
-      "themes_principaux": [
-        {
-          "theme": "Économie & Services financiers",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "banque en ligne",
-            "Revolut",
-            "révolution"
-          ]
-        },
-        {
-          "theme": "Géopolitique & Relations internationales",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Ukraine",
-            "Zelensky",
-            "pourparlers"
-          ]
-        },
-        {
-          "theme": "Religion & Écologie",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Pape",
-            "Amazonie",
-            "pauvres"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Débat sur l'impact des néobanques avec le cas Revolut",
-        "Déclarations de Volodymyr Zelensky sur la position européenne dans la guerre en Ukraine"
-      ],
-      "observation_editoriale": "Une séquence axée sur l'actualité économique et internationale, exempte de débats de politique intérieure française ou de cadrage polémique.",
-      "date": "2026-11-16 03:54",
-      "day_only": "2026-11-16",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-11-16-00036",
-      "generated_at": "2026-11-16T03:54:32+01:00"
     }
   ]
 }
