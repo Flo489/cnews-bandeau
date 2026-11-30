@@ -1,64 +1,64 @@
 {
-  "total_unique_banners": 76,
-  "subject_banners_count": 67,
+  "total_unique_banners": 77,
+  "subject_banners_count": 68,
   "ticker_banners_count": 69,
   "capture_metrics": {
-    "total_frames_checked": 278,
-    "accepted_frames": 196,
-    "rejected_ads_or_jingles": 82,
+    "total_frames_checked": 280,
+    "accepted_frames": 197,
+    "rejected_ads_or_jingles": 83,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 69,
-      "empty_ocr_text": 1,
+      "empty_ocr_text": 2,
       "no_cnews_banner_bar": 12
     },
-    "last_run_at": "2026-11-29T20:13:03.000+0100",
+    "last_run_at": "2026-11-30T02:27:42.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 55,
-    "label": "Droite sécuritaire et populiste",
+    "score": 22,
+    "label": "Neutre / Actualité sportive",
     "right_themes_pct": 53,
     "neutral_themes_pct": 34,
     "left_themes_pct": 13,
-    "methodology": "Indice calculé de manière impartiale sur 76 bandeaux distincts (196 échantillons pondérés par leur durée à l'antenne) : 53% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 34% sur l'actualité internationale ou institutionnelle factuelle, et 13% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 77 bandeaux distincts (197 échantillons pondérés par leur durée à l'antenne) : 53% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 34% sur l'actualité internationale ou institutionnelle factuelle, et 13% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 45,
-    "ai_score": 65,
-    "ai_justification": "L'analyse des bandeaux met en avant une forte focalisation sur les questions de sécurité, d'ordre public et de confrontations violentes, illustrées par le point de vue syndical policier et des formules polémiques. Le choix des thématiques et le cadrage lexical traduisent une sensibilité ancrée à droite, privilégiant l'angle sécuritaire et l'exaspération citoyenne face à l'autorité.",
-    "ai_parties_study": "Aucune mention explicite de La France Insoumise (LFI) ou de Jean-Luc Mélenchon n'apparaît dans ces extraits précis. Les partis de gauche et le gouvernement ne sont pas directement ciblés à ces horaires précis, l'antenne étant polarisée sur le soutien aux forces de l'ordre (03:40) et le mécontentement général face aux intimidations (20:13)."
+    "ai_score": 0,
+    "ai_justification": "L'unique bandeau disponible traite exclusivement d'un sujet sportif célébrant l'équipe nationale ('Les Bleus'). En l'absence de thèmes politiques, sociétaux ou économiques dans cet extrait, aucun positionnement idéologique partisan ne peut être attribué.",
+    "ai_parties_study": "Aucune formation politique (La France Insoumise, la Gauche, le Gouvernement ou la Droite/RN) n'est mentionnée ou abordée dans la séquence capturée à 02:27:42."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 11,
-      "weighted_share_pct": 35.2,
+      "weighted_share_pct": 35.0,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 17,
-      "weighted_share_pct": 19.9,
+      "weighted_share_pct": 19.8,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 21,
-      "weighted_share_pct": 14.3,
+      "weighted_share_pct": 14.2,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 4,
-      "weighted_share_pct": 12.8,
+      "weighted_share_pct": 12.7,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 13,
-      "weighted_share_pct": 9.7,
+      "unique_banners": 14,
+      "weighted_share_pct": 10.2,
       "color": "#64748b",
       "orientation": "neutre"
     },
@@ -1118,7 +1118,7 @@
     },
     {
       "hour": "02h",
-      "count": 6
+      "count": 7
     },
     {
       "hour": "03h",
@@ -1281,6 +1281,10 @@
     {
       "date": "2026-11-29",
       "count": 2
+    },
+    {
+      "date": "2026-11-30",
+      "count": 1
     }
   ],
   "top_keywords": [
@@ -1333,9 +1337,38 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-11-29T20:13:22+01:00",
+  "updated_at": "2026-11-30T02:27:59+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 0,
+      "label_positionnement": "Neutre / Actualité sportive",
+      "justification_impartiale": "L'unique bandeau disponible traite exclusivement d'un sujet sportif célébrant l'équipe nationale ('Les Bleus'). En l'absence de thèmes politiques, sociétaux ou économiques dans cet extrait, aucun positionnement idéologique partisan ne peut être attribué.",
+      "etude_lfi_et_partis": "Aucune formation politique (La France Insoumise, la Gauche, le Gouvernement ou la Droite/RN) n'est mentionnée ou abordée dans la séquence capturée à 02:27:42.",
+      "resume_journee": "L'antenne traite d'une performance sportive de l'équipe de France dans le cadre du Championnat des Nations. L'analyse repose sur un unique extrait à caractère sportif.",
+      "themes_principaux": [
+        {
+          "theme": "Sport / Équipe nationale",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Championnat des Nations",
+            "Les Bleus",
+            "historiques"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Titre débat sur la performance des Bleus au Championnat des Nations (02:27:42)"
+      ],
+      "observation_editoriale": "Échantillon composé d'un unique bandeau à 02:27:42 portant sur le sport, ce qui limite l'observation à un traitement factuel et positif de l'actualité sportive nationale.",
+      "date": "2026-11-30 02:27",
+      "day_only": "2026-11-30",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-11-30-00077",
+      "generated_at": "2026-11-30T02:27:59+01:00"
+    },
     {
       "score_axe_politique": 65,
       "label_positionnement": "Droite sécuritaire et populiste",
@@ -3458,57 +3491,6 @@
       "banners_analyzed": 6,
       "last_banner_id": "2026-11-15-00034",
       "generated_at": "2026-11-15T21:35:30+01:00"
-    },
-    {
-      "score_axe_politique": 25,
-      "label_positionnement": "Centre-droit à sensibilité sécuritaire",
-      "justification_impartiale": "L'échantillon analysé combine de la politique étrangère factuelle (Ukraine, Iran, Vatican) et des sujets nationaux variés. La présence d'un débat sur un fait divers (rodéo urbain mortel) avec le directeur d'un syndicat de police traduit une attention marquée aux thématiques de sécurité et d'ordre public, caractéristiques du cadrage de centre-droit, tout en conservant une couverture factuelle des déclarations exécutives.",
-      "etude_lfi_et_partis": "Aucune mention ou critique visant La France Insoumise (LFI), Jean-Luc Mélenchon ou la Gauche n'apparaît dans ces quatre bandeaux. Le Gouvernement est représenté de manière factuelle à 02:13:41 via une citation directe d'Emmanuel Macron sur le soutien à l'Ukraine. À 16:35:38, la thématique de la sécurité est abordée à travers la parole d'un responsable policier (Amicale Police Nationale), sans prise à partie partisane directe.",
-      "resume_journee": "Les séquences traitent de la politique nationale avec une évocation populaire autour de la présidentielle 2027, combinée aux positions diplomatiques d'Emmanuel Macron sur l'Ukraine. L'antenne relaie également des tensions géopolitiques au Moyen-Orient et l'actualité sécuritaire nationale marquée par un rodéo urbain mortel.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité & Justice",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "rodéo urbain",
-            "police nationale",
-            "fait divers"
-          ]
-        },
-        {
-          "theme": "Relations internationales & Géopolitique",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Ukraine",
-            "Iran",
-            "Macron",
-            "Bahreïn"
-          ]
-        },
-        {
-          "theme": "Présidentielle 2027 & Société",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Présidentielle 2027",
-            "T. Riner",
-            "Guadeloupe"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Traitement d'un rodéo urbain mortel avec invitation du directeur de l'Amicale Police Nationale",
-        "Prise de parole d'Emmanuel Macron sur le rationnement de l'aide à l'Ukraine"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information oscille entre dépêches internationales institutionnelles et mise en avant sur plateau d'un drame sécuritaire local, reflétant un choix d'agenda axé en partie sur l'actualité judiciaire et policière.",
-      "date": "2026-11-15 16:35",
-      "day_only": "2026-11-15",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 4,
-      "last_banner_id": "2026-11-15-00032",
-      "generated_at": "2026-11-15T16:35:56+01:00"
     }
   ]
 }
