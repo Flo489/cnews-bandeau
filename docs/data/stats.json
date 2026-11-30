@@ -1,78 +1,78 @@
 {
-  "total_unique_banners": 77,
-  "subject_banners_count": 68,
-  "ticker_banners_count": 69,
+  "total_unique_banners": 78,
+  "subject_banners_count": 69,
+  "ticker_banners_count": 70,
   "capture_metrics": {
-    "total_frames_checked": 280,
-    "accepted_frames": 197,
+    "total_frames_checked": 281,
+    "accepted_frames": 198,
     "rejected_ads_or_jingles": 83,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 69,
       "empty_ocr_text": 2,
       "no_cnews_banner_bar": 12
     },
-    "last_run_at": "2026-11-30T02:27:42.000+0100",
+    "last_run_at": "2026-11-30T11:30:27.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 22,
-    "label": "Neutre / Information sportive",
+    "score": 50,
+    "label": "Droite sécuritaire & judiciaire",
     "right_themes_pct": 53,
     "neutral_themes_pct": 34,
     "left_themes_pct": 13,
-    "methodology": "Indice calculé de manière impartiale sur 77 bandeaux distincts (197 échantillons pondérés par leur durée à l'antenne) : 53% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 34% sur l'actualité internationale ou institutionnelle factuelle, et 13% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 78 bandeaux distincts (198 échantillons pondérés par leur durée à l'antenne) : 53% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 34% sur l'actualité internationale ou institutionnelle factuelle, et 13% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 45,
-    "ai_score": 0,
-    "ai_justification": "L'unique bandeau disponible traite d'un sujet sportif national concernant l'équipe de France ('Les Bleus'). En l'absence de thématiques politiques, sécuritaires ou sociales, le cadrage demeure purement factuel et célébratif autour d'une performance sportive.",
-    "ai_parties_study": "Aucun parti politique (ni La France Insoumise, ni la Gauche, ni le Gouvernement, ni le RN) n'est mentionné ou abordé dans ce bandeau unique capturé à 02:27:42."
+    "ai_score": 55,
+    "ai_justification": "Le positionnement reflète le choix éditorial de mettre l'accent à 11h30 sur la condamnation judiciaire d'une élue LFI pour des motifs liés à la sécurité et au terrorisme, un thème privilégié par la droite. L'invitation de l'avocat de la défense apporte néanmoins un contre-équilibre procédural au débat.",
+    "ai_parties_study": "À 11:30:27, La France Insoumise (LFI) est abordée à travers la condamnation de Rima Hassan pour apologie du terrorisme. Le cadrage est axé sur la culpabilité ('JUGÉE COUPABLE'), tout en accordant un temps de parole ou une présence à la défense via Me Vincent Brengarth. Le Gouvernement, le RN et la Droite classique ne sont pas traités dans cet extrait."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 11,
-      "weighted_share_pct": 35.0,
+      "weighted_share_pct": 34.8,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 17,
-      "weighted_share_pct": 19.8,
+      "weighted_share_pct": 19.7,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 21,
-      "weighted_share_pct": 14.2,
+      "weighted_share_pct": 14.1,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 4,
-      "weighted_share_pct": 12.7,
+      "weighted_share_pct": 12.6,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 14,
-      "weighted_share_pct": 10.2,
+      "unique_banners": 15,
+      "weighted_share_pct": 10.6,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 8,
-      "weighted_share_pct": 4.6,
+      "weighted_share_pct": 4.5,
       "color": "#475569",
       "orientation": "neutre"
     },
     {
       "theme": "Économie, Fiscalité & Carburants",
       "unique_banners": 2,
-      "weighted_share_pct": 3.6,
+      "weighted_share_pct": 3.5,
       "color": "#d97706",
       "orientation": "droite"
     }
@@ -83,15 +83,15 @@
       "party_name": "La France Insoumise (LFI)",
       "party_short": "LFI (France Insoumise)",
       "color": "#c2410c",
-      "total_mentions": 6,
-      "weighted_occurrences": 10,
+      "total_mentions": 7,
+      "weighted_occurrences": 11,
       "critique_count": 1,
-      "neutre_count": 5,
+      "neutre_count": 6,
       "tribune_count": 0,
       "active_hours": [
         "03h (1)",
         "05h (1)",
-        "11h (1)",
+        "11h (2)",
         "20h (2)",
         "23h (1)"
       ],
@@ -136,6 +136,13 @@
           "hour": "20h",
           "stance": "Neutre / Factuel",
           "excerpt": "Q. DERANQUE : 9 MOIS APRÉS, R. HASSAN REVIENT A LYON",
+          "reason": "Mention factuelle dans le fil d'information ou le titre."
+        },
+        {
+          "time": "11:30",
+          "hour": "11h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "ME VINCENT BRENGARTH AVOCAT DE RIMA HASSAN — APOLOGIE DU TERRORISME : R. HASSAN JUGÉE COUPABLE",
           "reason": "Mention factuelle dans le fil d'information ou le titre."
         }
       ]
@@ -560,7 +567,7 @@
     },
     {
       "hour": "11h",
-      "LFI": 1,
+      "LFI": 2,
       "GAUCHE": 0,
       "GOUV": 0,
       "LR": 0,
@@ -1105,6 +1112,15 @@
       "stance": "Neutre / Factuel",
       "excerpt": "ISRAEL B. Netanyahou annonce qu'il rencontrera G. Eisenkot ce dimanche pour des négociations visant à former un gouvernement d'union.",
       "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "11:30",
+      "hour": "11h",
+      "party_id": "LFI",
+      "party_short": "LFI (France Insoumise)",
+      "stance": "Neutre / Factuel",
+      "excerpt": "ME VINCENT BRENGARTH AVOCAT DE RIMA HASSAN — APOLOGIE DU TERRORISME : R. HASSAN JUGÉE COUPABLE",
+      "reason": "Mention factuelle dans le fil d'information ou le titre."
     }
   ],
   "hourly_distribution": [
@@ -1154,7 +1170,7 @@
     },
     {
       "hour": "11h",
-      "count": 1
+      "count": 2
     },
     {
       "hour": "12h",
@@ -1284,7 +1300,7 @@
     },
     {
       "date": "2026-11-30",
-      "count": 1
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1337,9 +1353,60 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-11-30T05:23:35+01:00",
+  "updated_at": "2026-11-30T11:30:45+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 55,
+      "label_positionnement": "Droite sécuritaire & judiciaire",
+      "justification_impartiale": "Le positionnement reflète le choix éditorial de mettre l'accent à 11h30 sur la condamnation judiciaire d'une élue LFI pour des motifs liés à la sécurité et au terrorisme, un thème privilégié par la droite. L'invitation de l'avocat de la défense apporte néanmoins un contre-équilibre procédural au débat.",
+      "etude_lfi_et_partis": "À 11:30:27, La France Insoumise (LFI) est abordée à travers la condamnation de Rima Hassan pour apologie du terrorisme. Le cadrage est axé sur la culpabilité ('JUGÉE COUPABLE'), tout en accordant un temps de parole ou une présence à la défense via Me Vincent Brengarth. Le Gouvernement, le RN et la Droite classique ne sont pas traités dans cet extrait.",
+      "resume_journee": "L'antenne traite d'une part d'actualité sportive célébrant un résultat national ('Les Bleus'), et d'autre part d'une actualité judiciaire à forte résonance politique concernant une élue LFI. Le fil info complète la séquence avec l'actualité judiciaire internationale (procès Duterte à la CPI).",
+      "themes_principaux": [
+        {
+          "theme": "Justice et dérives politiques (LFI)",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "apologie du terrorisme",
+            "Rima Hassan",
+            "coupable",
+            "avocat"
+          ]
+        },
+        {
+          "theme": "Sport et célébration nationale",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Championnat des nations",
+            "Les Bleus",
+            "historiques"
+          ]
+        },
+        {
+          "theme": "Justice internationale",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Duterte",
+            "CPI",
+            "non coupable"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "APOLOGIE DU TERRORISME : R. HASSAN JUGÉE COUPABLE (11:30:27)",
+        "CHAMPIONNAT DES NATIONS : LES BLEUS HISTORIQUES (02:27:42)"
+      ],
+      "observation_editoriale": "Sur cet échantillon très réduit, la sélection des sujets d'actualité politique se focalise sur les déboires judiciaires de la gauche radicale avec un titre incisif soulignant la culpabilité.",
+      "date": "2026-11-30 11:30",
+      "day_only": "2026-11-30",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-11-30-00078",
+      "generated_at": "2026-11-30T11:30:45+01:00"
+    },
     {
       "score_axe_politique": 0,
       "label_positionnement": "Neutre / Information sportive",
@@ -3418,56 +3485,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-16-00036",
       "generated_at": "2026-11-16T03:54:32+01:00"
-    },
-    {
-      "score_axe_politique": 5,
-      "label_positionnement": "Neutre / Économie & Actualité internationale",
-      "justification_impartiale": "L'extrait analysé se concentre sur une thématique économique et technologique (la banque en ligne Revolut) ainsi que sur de l'actualité internationale factuelle (Ukraine, discours du Pape). Aucune orientation partisane marquée ou cadrage sécuritaire/identitaire n'est observable dans ces deux bandeaux.",
-      "etude_lfi_et_partis": "Aucune mention de La France Insoumise (LFI), de Jean-Luc Mélenchon, des partis de gauche, du gouvernement ou de la droite/RN n'apparaît dans les bandeaux capturés entre 01:22:50 et 01:22:53. Le traitement est strictement factuel et thématique.",
-      "resume_journee": "Le sujet principal de débat porte sur la transformation du secteur bancaire avec l'essor de la banque en ligne Revolut. Le fil d'information aborde la préparation des pourparlers de paix sur la guerre en Ukraine et le discours environnemental et social du Pape en Amazonie.",
-      "themes_principaux": [
-        {
-          "theme": "Économie & Fintech",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "banque en ligne",
-            "Revolut",
-            "révolution"
-          ]
-        },
-        {
-          "theme": "Géopolitique & Relations internationales",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Guerre en Ukraine",
-            "Zelensky",
-            "position européenne"
-          ]
-        },
-        {
-          "theme": "Société & Religion",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Pape",
-            "cri des pauvres",
-            "Amazonie"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Titre débat : Banque en ligne : la révolution «Revolut»",
-        "Fil info : Déclarations du Pape Léon XIV à Pucallpa sur l'environnement et la pauvreté"
-      ],
-      "observation_editoriale": "En tranche nocturne, la chaîne privilégie un sujet de fond économique et d'innovation grand public, assorti d'un fil d'actualité international généraliste.",
-      "date": "2026-11-16 01:23",
-      "day_only": "2026-11-16",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-11-16-00036",
-      "generated_at": "2026-11-16T01:23:11+01:00"
     }
   ]
 }
