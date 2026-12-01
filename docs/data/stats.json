@@ -15,16 +15,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 44,
-    "label": "Centre-droit à Droite sécuritaire",
+    "score": 52,
+    "label": "Droite conservatrice et sécuritaire",
     "right_themes_pct": 52,
     "neutral_themes_pct": 36,
     "left_themes_pct": 12,
     "methodology": "Indice calculé de manière impartiale sur 80 bandeaux distincts (200 échantillons pondérés par leur durée à l'antenne) : 52% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 36% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 44,
-    "ai_score": 45,
-    "ai_justification": "Le choix thématique est axé sur les affaires régaliennes et la justice antiterroriste (condamnation d'Émilie König), combiné à un cadrage de débat valorisant la ténacité d'acteurs publics (« Maires / Maipes courage »). Cette hiérarchie d'information privilégie les thèmes de sécurité et d'autorité, traditionnellement ancrés sur le flanc droit du spectre politique.",
-    "ai_parties_study": "Sur cet extrait très court (00:39:51 à 00:39:57), aucun parti politique (LFI, NFP, Ensemble/Gouvernement, RN) ni figure partisane n'est directement cité. Le traitement de l'actualité judiciaire s'effectue sous une forme factuelle et synthétique."
+    "ai_score": 60,
+    "ai_justification": "L'agenda de la tranche repose sur les thématiques de la justice antiterroriste et la mise en valeur des élus face aux incivilités ('Maires courage'). Ce choix de sujets reflète une sensibilité éditoriale axée sur l'autorité, la sécurité et l'ordre public.",
+    "ai_parties_study": "Dans les bandeaux relevés à 12:58, aucun parti politique (LFI, la Gauche, la Majorité ou le RN) n'est directement mentionné. Le traitement à 00:39:51 reste factuel sur l'actualité judiciaire (condamnation terroriste), suivi d'un débat thématique axé sur les maires (00:39:57)."
   },
   "themes_breakdown": [
     {
@@ -1357,9 +1357,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-01T00:40:10+01:00",
+  "updated_at": "2026-12-01T12:58:37+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 60,
+      "label_positionnement": "Droite conservatrice et sécuritaire",
+      "justification_impartiale": "L'agenda de la tranche repose sur les thématiques de la justice antiterroriste et la mise en valeur des élus face aux incivilités ('Maires courage'). Ce choix de sujets reflète une sensibilité éditoriale axée sur l'autorité, la sécurité et l'ordre public.",
+      "etude_lfi_et_partis": "Dans les bandeaux relevés à 12:58, aucun parti politique (LFI, la Gauche, la Majorité ou le RN) n'est directement mentionné. Le traitement à 00:39:51 reste factuel sur l'actualité judiciaire (condamnation terroriste), suivi d'un débat thématique axé sur les maires (00:39:57).",
+      "resume_journee": "L'antenne diffuse une information factuelle sur la condamnation de la djihadiste Émilie König à 16 ans de prison. Elle enchaîne immédiatement sur un débat thématique intitulé 'Maires courage', mettant l'accent sur les défis et menaces pesant sur les élus locaux.",
+      "themes_principaux": [
+        {
+          "theme": "Justice et Terrorisme",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Émilie König",
+            "réclusion criminelle",
+            "terrorisme"
+          ]
+        },
+        {
+          "theme": "Sécurité et Élus locaux",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "maires courage",
+            "débat",
+            "autorité"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Condamnation d'Émilie König à 16 ans de réclusion criminelle pour association de malfaiteurs terroristes.",
+        "Débat d'opinion 'Maires courage' valorisant la résilience des élus locaux."
+      ],
+      "observation_editoriale": "En l'espace de quelques secondes, l'antenne juxtapose une dépêche judiciaire factuelle sur le terrorisme et un titre de débat au ton engagé soutenant les élus municipaux.",
+      "date": "2026-12-01 12:58",
+      "day_only": "2026-12-01",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-01-00080",
+      "generated_at": "2026-12-01T12:58:37+01:00"
+    },
     {
       "score_axe_politique": 45,
       "label_positionnement": "Centre-droit à Droite sécuritaire",
@@ -3417,69 +3457,6 @@
       "banners_analyzed": 5,
       "last_banner_id": "2026-11-16-00039",
       "generated_at": "2026-11-16T17:59:24+01:00"
-    },
-    {
-      "score_axe_politique": 15,
-      "label_positionnement": "Centre-droit modéré (Focus régale et factualité)",
-      "justification_impartiale": "L'échantillon analysé présente un traitement factuel de l'actualité générale, combinant des sujets économiques, des faits de société et de la géopolitique internationale. La présence d'un sujet sur la lutte contre le narcotrafic à une heure de grande écoute (08h05) oriente légèrement l'agenda vers les thématiques régaliennes, sans dérive partisane explicite sur ces extraits.",
-      "etude_lfi_et_partis": "Aucune mention directe ou indirecte de La France Insoumise (LFI), de la Gauche, du Gouvernement ni de la Droite/RN n'est enregistrée dans ces quatre bandeaux (diffusés à 01h22 et 08h05). L'antenne adopte ici un ton factuel et neutre centré sur l'actualité institutionnelle et internationale.",
-      "resume_journee": "Les séquences analysées couvrent l'actualité économique avec la montée en puissance des banques en ligne, puis s'orientent vers les opérations de sécurité maritime contre le narcotrafic. Le bandeau d'information défile quant à lui sur les enjeux géopolitiques internationaux (Ukraine, sommet Chine-USA-Russie), le discours du Pape et des informations pratiques de circulation.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et Lutte contre le narcotrafic",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "narcotrafic",
-            "marine",
-            "sous-marin"
-          ]
-        },
-        {
-          "theme": "Économie et Innovation",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "banque en ligne",
-            "revolut",
-            "révolution"
-          ]
-        },
-        {
-          "theme": "Relations internationales et Géopolitique",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Ukraine",
-            "Zelensky",
-            "Xi Jinping",
-            "Trump",
-            "Poutine"
-          ]
-        },
-        {
-          "theme": "Société et Vie quotidienne",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Pape",
-            "pauvres",
-            "circulation",
-            "A13"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Interception d'un sous-marin de narcotrafiquants par la Marine nationale",
-        "Annonce d'un sommet trilatéral entre Xi Jinping, Donald Trump et Vladimir Poutine"
-      ],
-      "observation_editoriale": "La sélection d'actualité observée à 08h05 met en avant un sujet régaliens fort (narcotrafic/armée) en titre principal de débat, tandis que les fils d'information secondaires restent strictement généralistes et internationaux.",
-      "date": "2026-11-16 08:06",
-      "day_only": "2026-11-16",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 4,
-      "last_banner_id": "2026-11-16-00038",
-      "generated_at": "2026-11-16T08:06:23+01:00"
     }
   ]
 }
