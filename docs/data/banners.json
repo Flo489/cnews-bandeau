@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-01-00081",
+    "date_local": "2026-12-01",
+    "first_seen": "2026-12-01T13:18:58+01:00",
+    "last_seen": "2026-12-01T13:18:58+01:00",
+    "sample_count": 1,
+    "ticker_text": "JUSTICE Le responsable de l'incendie d'un lycée de Salon-de-Provence début octobre a été condamné à trois ans de prison dont 18 mois ferme.",
+    "subject_surtitre": "",
+    "subject_title": "ARRIVÉE DE ROBERT MENARD AU TRIBUNAL",
+    "show_name": "POLICE- JUSTICE 24H EN FRANCE",
+    "source_id": "x3b68jn",
+    "primary_theme": "Sécurité, Justice & Ordre public",
+    "orientation": "droite",
+    "axis_score": 65,
+    "parties": []
+  },
+  {
     "id": "2026-12-01-00080",
     "date_local": "2026-12-01",
     "first_seen": "2026-12-01T00:39:57+01:00",

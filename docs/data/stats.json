@@ -1,64 +1,64 @@
 {
-  "total_unique_banners": 80,
-  "subject_banners_count": 70,
-  "ticker_banners_count": 71,
+  "total_unique_banners": 81,
+  "subject_banners_count": 71,
+  "ticker_banners_count": 72,
   "capture_metrics": {
-    "total_frames_checked": 284,
-    "accepted_frames": 200,
+    "total_frames_checked": 285,
+    "accepted_frames": 201,
     "rejected_ads_or_jingles": 84,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 69,
       "empty_ocr_text": 3,
       "no_cnews_banner_bar": 12
     },
-    "last_run_at": "2026-12-01T00:39:57.000+0100",
+    "last_run_at": "2026-12-01T13:18:58.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 52,
-    "label": "Droite conservatrice et sécuritaire",
+    "score": 54,
+    "label": "Droite sécuritaire",
     "right_themes_pct": 52,
     "neutral_themes_pct": 36,
     "left_themes_pct": 12,
-    "methodology": "Indice calculé de manière impartiale sur 80 bandeaux distincts (200 échantillons pondérés par leur durée à l'antenne) : 52% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 36% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 81 bandeaux distincts (201 échantillons pondérés par leur durée à l'antenne) : 52% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 36% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 44,
-    "ai_score": 60,
-    "ai_justification": "L'agenda de la tranche repose sur les thématiques de la justice antiterroriste et la mise en valeur des élus face aux incivilités ('Maires courage'). Ce choix de sujets reflète une sensibilité éditoriale axée sur l'autorité, la sécurité et l'ordre public.",
-    "ai_parties_study": "Dans les bandeaux relevés à 12:58, aucun parti politique (LFI, la Gauche, la Majorité ou le RN) n'est directement mentionné. Le traitement à 00:39:51 reste factuel sur l'actualité judiciaire (condamnation terroriste), suivi d'un débat thématique axé sur les maires (00:39:57)."
+    "ai_score": 65,
+    "ai_justification": "L'agenda éditorial met l'accent sur des faits divers judiciaires liés au terrorisme et à l'actualité politique locale (tribunal), orientant le prisme informationnel vers les questions d'ordre public, de justice et de sécurité, caractéristiques d'une ligne éditoriale axée à droite.",
+    "ai_parties_study": "Aucune mention directe de La France Insoumise, de Jean-Luc Mélenchon ou de la gauche n'est présente dans les bandeaux analysés à 00h39 et 13h18. Le traitement se focalise sur l'actualité judiciaire et l'arrivée de personnalités locales au tribunal."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 11,
-      "weighted_share_pct": 34.5,
+      "weighted_share_pct": 34.3,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 17,
-      "weighted_share_pct": 19.5,
+      "weighted_share_pct": 19.4,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
-      "unique_banners": 21,
-      "weighted_share_pct": 14.0,
+      "unique_banners": 22,
+      "weighted_share_pct": 14.4,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 4,
-      "weighted_share_pct": 12.5,
+      "weighted_share_pct": 12.4,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 17,
-      "weighted_share_pct": 11.5,
+      "weighted_share_pct": 11.4,
       "color": "#64748b",
       "orientation": "neutre"
     },
@@ -1178,7 +1178,7 @@
     },
     {
       "hour": "13h",
-      "count": 0
+      "count": 1
     },
     {
       "hour": "14h",
@@ -1304,7 +1304,7 @@
     },
     {
       "date": "2026-12-01",
-      "count": 2
+      "count": 3
     }
   ],
   "top_keywords": [
@@ -1357,9 +1357,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-01T12:58:37+01:00",
+  "updated_at": "2026-12-01T13:19:17+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 65,
+      "label_positionnement": "Droite sécuritaire",
+      "justification_impartiale": "L'agenda éditorial met l'accent sur des faits divers judiciaires liés au terrorisme et à l'actualité politique locale (tribunal), orientant le prisme informationnel vers les questions d'ordre public, de justice et de sécurité, caractéristiques d'une ligne éditoriale axée à droite.",
+      "etude_lfi_et_partis": "Aucune mention directe de La France Insoumise, de Jean-Luc Mélenchon ou de la gauche n'est présente dans les bandeaux analysés à 00h39 et 13h18. Le traitement se focalise sur l'actualité judiciaire et l'arrivée de personnalités locales au tribunal.",
+      "resume_journee": "L'antenne est rythmée par l'actualité judiciaire, marquée par la condamnation à 16 ans de réclusion d'Émilie König pour association de malfaiteurs terroristes, une condamnation liée à l'incendie d'un lycée, ainsi que par la couverture de l'arrivée de Robert Ménard au tribunal.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et Justice",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "terrorisme",
+            "condamnation",
+            "justice",
+            "prison"
+          ]
+        },
+        {
+          "theme": "Actualité politique locale",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "tribunal",
+            "Robert Ménard"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Condamnation d'Émilie König à 16 ans de réclusion pour association de malfaiteurs terroristes",
+        "Arrivée de Robert Ménard au tribunal"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information privilégie le fait divers lourd et les affaires judiciaires à forte résonance sécuritaire, structure typique de la chaîne.",
+      "date": "2026-12-01 13:19",
+      "day_only": "2026-12-01",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 3,
+      "last_banner_id": "2026-12-01-00081",
+      "generated_at": "2026-12-01T13:19:17+01:00"
+    },
     {
       "score_axe_politique": 60,
       "label_positionnement": "Droite conservatrice et sécuritaire",
@@ -3405,58 +3445,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-11-17-00040",
       "generated_at": "2026-11-17T01:46:20+01:00"
-    },
-    {
-      "score_axe_politique": 35,
-      "label_positionnement": "Centre-droit à orientation factuelle",
-      "justification_impartiale": "Le contenu analysé se concentre majoritairement sur des sujets de société, de géopolitique internationale et de faits divers. L'absence de thématiques polémiques internes sur ces segments spécifiques limite le marquage idéologique habituel de la chaîne, orientant le traitement vers une information généraliste.",
-      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise, de la Gauche, du Gouvernement ou du Rassemblement National n'est relevée dans les bandeaux fournis. Le traitement est neutre et dénué de toute critique ou tribune partisane sur les créneaux horaires indiqués.",
-      "resume_journee": "La programmation se structure autour de l'actualité internationale (sommet Chine-USA-Russie, guerre en Ukraine), de faits de société (narcotrafic, infrastructures routières) et d'actualité sportive. Le ton demeure informatif et factuel.",
-      "themes_principaux": [
-        {
-          "theme": "Géopolitique internationale",
-          "occurrences": 3,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Ukraine",
-            "Chine",
-            "Russie",
-            "Sommet"
-          ]
-        },
-        {
-          "theme": "Faits divers et société",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Narcotrafic",
-            "Sous-marin",
-            "A13"
-          ]
-        },
-        {
-          "theme": "Économie et sport",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Banque",
-            "Revolut",
-            "FIFA"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Annonce d'un sommet trilatéral Xi-Trump-Poutine",
-        "Interception d'un sous-marin lié au narcotrafic",
-        "Fermeture prolongée de l'A13"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information privilégie les enjeux de sécurité globale et les infrastructures nationales, avec une mise en avant des relations diplomatiques entre grandes puissances.",
-      "date": "2026-11-16 17:59",
-      "day_only": "2026-11-16",
-      "model_used": "gemini-3.1-flash-lite",
-      "banners_analyzed": 5,
-      "last_banner_id": "2026-11-16-00039",
-      "generated_at": "2026-11-16T17:59:24+01:00"
     }
   ]
 }
