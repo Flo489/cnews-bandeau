@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 54,
-    "label": "Droite sécuritaire",
+    "score": 32,
+    "label": "Centre / Neutre",
     "right_themes_pct": 52,
     "neutral_themes_pct": 36,
     "left_themes_pct": 12,
     "methodology": "Indice calculé de manière impartiale sur 82 bandeaux distincts (203 échantillons pondérés par leur durée à l'antenne) : 52% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 36% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 44,
-    "ai_score": 65,
-    "ai_justification": "L'agenda éditorial met l'accent sur des faits divers judiciaires liés au terrorisme et à l'actualité politique locale (tribunal), orientant le prisme informationnel vers les questions d'ordre public, de justice et de sécurité, caractéristiques d'une ligne éditoriale axée à droite.",
-    "ai_parties_study": "Aucune mention directe de La France Insoumise, de Jean-Luc Mélenchon ou de la gauche n'est présente dans les bandeaux analysés à 00h39 et 13h18. Le traitement se focalise sur l'actualité judiciaire et l'arrivée de personnalités locales au tribunal."
+    "ai_score": 20,
+    "ai_justification": "L'unique bandeau disponible sur la période analysée concerne une information internationale factuelle relative au conflit en Ukraine, sans orientation partisane marquée ni cadrage idéologique manifeste. Ce traitement purement informatif ne permet pas de caractériser une inclinaison partisane prononcée pour cet échantillon réduit.",
+    "ai_parties_study": "Aucune mention de La France Insoumise, de Jean-Luc Mélenchon, de la Gauche, du Gouvernement ou de la Droite et du Rassemblement National n'est présente dans le bandeau analysé à 12:02:43."
   },
   "themes_breakdown": [
     {
@@ -1362,9 +1362,39 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-02T12:02:59+01:00",
+  "updated_at": "2026-12-02T19:22:04+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 20,
+      "label_positionnement": "Centre / Neutre",
+      "justification_impartiale": "L'unique bandeau disponible sur la période analysée concerne une information internationale factuelle relative au conflit en Ukraine, sans orientation partisane marquée ni cadrage idéologique manifeste. Ce traitement purement informatif ne permet pas de caractériser une inclinaison partisane prononcée pour cet échantillon réduit.",
+      "etude_lfi_et_partis": "Aucune mention de La France Insoumise, de Jean-Luc Mélenchon, de la Gauche, du Gouvernement ou de la Droite et du Rassemblement National n'est présente dans le bandeau analysé à 12:02:43.",
+      "resume_journee": "L'antenne s'est brièvement concentrée sur l'actualité internationale avec une alerte concernant une frappe russe ayant privé la ville ukrainienne de Tcherniguiv d'électricité.",
+      "themes_principaux": [
+        {
+          "theme": "Géopolitique / Conflit en Ukraine",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Ukraine",
+            "Tcherniguiv",
+            "frappe russe",
+            "électricité"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Frappe russe sur une infrastructure énergétique privant Tcherniguiv d'électricité"
+      ],
+      "observation_editoriale": "Échantillon extrêmement restreint (un seul bandeau analysé), ce qui limite la portée de l'analyse globale de la ligne éditoriale sur la journée.",
+      "date": "2026-12-02 19:22",
+      "day_only": "2026-12-02",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-02-00082",
+      "generated_at": "2026-12-02T19:22:04+01:00"
+    },
     {
       "score_axe_politique": 65,
       "label_positionnement": "Droite sécuritaire",
@@ -3410,46 +3440,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-11-17-00040",
       "generated_at": "2026-11-17T06:09:52+01:00"
-    },
-    {
-      "score_axe_politique": 50,
-      "label_positionnement": "Droite (Sécurité & Justice)",
-      "justification_impartiale": "L'unique bandeau capturé privilégie la rubrique des faits divers judiciaires lourds et les problématiques d'insécurité en milieu scolaire. Ce choix d'agenda axé sur la sévérité pénale et les menaces sécuritaires s'inscrit dans une ligne éditoriale orientée vers les thématiques d'ordre public.",
-      "etude_lfi_et_partis": "Aucun parti politique (LFI, la Gauche, le Gouvernement ou la Droite/RN) n'est mentionné dans ce bandeau à 01h46. Le traitement demeure strictement factuel et centré sur des événements judiciaires et sécuritaires.",
-      "resume_journee": "L'antenne relaie un verdict ou réquisitoire lourd dans l'affaire judiciaire du 'Martyre de l'A10' (20 ans de prison). En parallèle, le fil d'information fait état de perturbations sécuritaires au lycée Mandela de Nantes ayant entraîné la suspension des cours.",
-      "themes_principaux": [
-        {
-          "theme": "Justice & Faits divers",
-          "occurrences": 1,
-          "orientation": "neutre-droite",
-          "mots_cles": [
-            "martyre",
-            "prison",
-            "condamnation"
-          ]
-        },
-        {
-          "theme": "Sécurité & Éducation",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "menaces sécuritaires",
-            "lycée",
-            "suspension"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Vingt ans de prison requis ou prononcés contre la mère dans l'affaire du 'Martyre de l'A10'",
-        "Fermeture temporaire du lycée Mandela à Nantes en raison de menaces sécuritaires"
-      ],
-      "observation_editoriale": "Compte tenu du corpus réduit à un seul bandeau nocturne (01:46:02), la hiérarchisation de l'information s'articule autour de faits criminels et de la gestion du risque sécuritaire dans l'enseignement public.",
-      "date": "2026-11-17 01:46",
-      "day_only": "2026-11-17",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-11-17-00040",
-      "generated_at": "2026-11-17T01:46:20+01:00"
     }
   ]
 }
