@@ -1,17 +1,18 @@
 {
-  "total_unique_banners": 81,
+  "total_unique_banners": 82,
   "subject_banners_count": 71,
-  "ticker_banners_count": 72,
+  "ticker_banners_count": 73,
   "capture_metrics": {
-    "total_frames_checked": 285,
-    "accepted_frames": 201,
-    "rejected_ads_or_jingles": 84,
+    "total_frames_checked": 288,
+    "accepted_frames": 203,
+    "rejected_ads_or_jingles": 85,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 69,
       "empty_ocr_text": 3,
-      "no_cnews_banner_bar": 12
+      "no_cnews_banner_bar": 12,
+      "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-01T13:18:58.000+0100",
+    "last_run_at": "2026-12-02T12:02:46.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
@@ -20,7 +21,7 @@
     "right_themes_pct": 52,
     "neutral_themes_pct": 36,
     "left_themes_pct": 12,
-    "methodology": "Indice calculé de manière impartiale sur 81 bandeaux distincts (201 échantillons pondérés par leur durée à l'antenne) : 52% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 36% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 82 bandeaux distincts (203 échantillons pondérés par leur durée à l'antenne) : 52% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 36% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 44,
     "ai_score": 65,
     "ai_justification": "L'agenda éditorial met l'accent sur des faits divers judiciaires liés au terrorisme et à l'actualité politique locale (tribunal), orientant le prisme informationnel vers les questions d'ordre public, de justice et de sécurité, caractéristiques d'une ligne éditoriale axée à droite.",
@@ -30,49 +31,49 @@
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 11,
-      "weighted_share_pct": 34.3,
+      "weighted_share_pct": 34.0,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 17,
-      "weighted_share_pct": 19.4,
+      "weighted_share_pct": 19.2,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 22,
-      "weighted_share_pct": 14.4,
+      "weighted_share_pct": 14.3,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 4,
-      "weighted_share_pct": 12.4,
+      "weighted_share_pct": 12.3,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 17,
-      "weighted_share_pct": 11.4,
+      "weighted_share_pct": 11.3,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "International & Géopolitique",
-      "unique_banners": 8,
-      "weighted_share_pct": 4.5,
+      "unique_banners": 9,
+      "weighted_share_pct": 5.4,
       "color": "#475569",
       "orientation": "neutre"
     },
     {
       "theme": "Économie, Fiscalité & Carburants",
       "unique_banners": 2,
-      "weighted_share_pct": 3.5,
+      "weighted_share_pct": 3.4,
       "color": "#d97706",
       "orientation": "droite"
     }
@@ -1174,7 +1175,7 @@
     },
     {
       "hour": "12h",
-      "count": 1
+      "count": 2
     },
     {
       "hour": "13h",
@@ -1305,6 +1306,10 @@
     {
       "date": "2026-12-01",
       "count": 3
+    },
+    {
+      "date": "2026-12-02",
+      "count": 1
     }
   ],
   "top_keywords": [
@@ -1357,7 +1362,7 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-01T13:19:17+01:00",
+  "updated_at": "2026-12-02T12:02:59+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
     {

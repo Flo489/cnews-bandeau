@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-02-00082",
+    "date_local": "2026-12-02",
+    "first_seen": "2026-12-02T12:02:43+01:00",
+    "last_seen": "2026-12-02T12:02:46+01:00",
+    "sample_count": 2,
+    "ticker_text": "UKRAINE La ville de Tcherniguiv est «totalement privée d'électricité» à la suite d'une frappe russe sur une infrastructure énergétique.",
+    "subject_surtitre": "",
+    "subject_title": "",
+    "show_name": "100% FRONTIÈRES",
+    "source_id": "x3b68jn",
+    "primary_theme": "International & Géopolitique",
+    "orientation": "neutre",
+    "axis_score": 5,
+    "parties": []
+  },
+  {
     "id": "2026-12-01-00081",
     "date_local": "2026-12-01",
     "first_seen": "2026-12-01T13:18:58+01:00",
