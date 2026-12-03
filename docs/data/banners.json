@@ -1,5 +1,47 @@
 [
   {
+    "id": "2026-12-03-00084",
+    "date_local": "2026-12-03",
+    "first_seen": "2026-12-03T14:18:46+01:00",
+    "last_seen": "2026-12-03T14:18:46+01:00",
+    "sample_count": 1,
+    "ticker_text": "FLYDUBAI Un avion Flydubai a atterri en Israël, le premier depuis la suspension des vols après la tentative de détournement de début octobre.",
+    "subject_surtitre": "",
+    "subject_title": "",
+    "show_name": "POLICE-JUSTICE 24H EN FRANCE",
+    "source_id": "x3b68jn",
+    "primary_theme": "International & Géopolitique",
+    "orientation": "neutre",
+    "axis_score": 5,
+    "parties": []
+  },
+  {
+    "id": "2026-12-03-00083",
+    "date_local": "2026-12-03",
+    "first_seen": "2026-12-03T14:18:40+01:00",
+    "last_seen": "2026-12-03T14:18:40+01:00",
+    "sample_count": 1,
+    "ticker_text": "IA E. Macron appelle les entreprises à adopter L'IA en continuant à recruter des jeunes, renoncer à leur embauche serait «une énorme erreur».",
+    "subject_surtitre": "",
+    "subject_title": "",
+    "show_name": "POLICE-JUSTICE 24H EN FRANCE",
+    "source_id": "x3b68jn",
+    "primary_theme": "Politique & Partis",
+    "orientation": "neutre",
+    "axis_score": 15,
+    "parties": [
+      {
+        "party_id": "GOUV",
+        "party_name": "Gouvernement & Camp présidentiel",
+        "party_short": "Gouvernement / Macron",
+        "stance": "Neutre / Factuel",
+        "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence).",
+        "hour": "14h",
+        "excerpt": "IA E. Macron appelle les entreprises à adopter L'IA en continuant à recruter des jeunes, renoncer à leur embauche serait «une énorme erreur»."
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-00082",
     "date_local": "2026-12-02",
     "first_seen": "2026-12-02T12:02:43+01:00",

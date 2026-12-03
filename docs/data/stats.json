@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 82,
+  "total_unique_banners": 84,
   "subject_banners_count": 71,
-  "ticker_banners_count": 73,
+  "ticker_banners_count": 75,
   "capture_metrics": {
-    "total_frames_checked": 288,
-    "accepted_frames": 203,
+    "total_frames_checked": 290,
+    "accepted_frames": 205,
     "rejected_ads_or_jingles": 85,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 69,
@@ -12,61 +12,61 @@
       "no_cnews_banner_bar": 12,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-02T12:02:46.000+0100",
+    "last_run_at": "2026-12-03T14:18:46.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 32,
-    "label": "Centre / Neutre",
-    "right_themes_pct": 52,
-    "neutral_themes_pct": 36,
+    "score": 24,
+    "label": "Neutre / Factuel",
+    "right_themes_pct": 51,
+    "neutral_themes_pct": 37,
     "left_themes_pct": 12,
-    "methodology": "Indice calculé de manière impartiale sur 82 bandeaux distincts (203 échantillons pondérés par leur durée à l'antenne) : 52% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 36% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 84 bandeaux distincts (205 échantillons pondérés par leur durée à l'antenne) : 51% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 37% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 44,
-    "ai_score": 20,
-    "ai_justification": "L'unique bandeau disponible sur la période analysée concerne une information internationale factuelle relative au conflit en Ukraine, sans orientation partisane marquée ni cadrage idéologique manifeste. Ce traitement purement informatif ne permet pas de caractériser une inclinaison partisane prononcée pour cet échantillon réduit.",
-    "ai_parties_study": "Aucune mention de La France Insoumise, de Jean-Luc Mélenchon, de la Gauche, du Gouvernement ou de la Droite et du Rassemblement National n'est présente dans le bandeau analysé à 12:02:43."
+    "ai_score": 5,
+    "ai_justification": "Les bandeaux analysés se limitent à la retransmission d'informations factuelles concernant l'actualité économique et internationale. En l'absence de commentaires éditoriaux ou de cadrage partisan sur ces deux séquences, le positionnement est neutre.",
+    "ai_parties_study": "Aucune mention de La France Insoumise, de la gauche ou du Rassemblement National n'est présente dans ces deux bandeaux. Le gouvernement est mentionné à 14:18:40 via une déclaration factuelle d'Emmanuel Macron sur l'IA, sans tonalité critique ou laudative."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 11,
-      "weighted_share_pct": 34.0,
+      "weighted_share_pct": 33.7,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
-      "unique_banners": 17,
-      "weighted_share_pct": 19.2,
+      "unique_banners": 18,
+      "weighted_share_pct": 19.5,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 22,
-      "weighted_share_pct": 14.3,
+      "weighted_share_pct": 14.1,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 4,
-      "weighted_share_pct": 12.3,
+      "weighted_share_pct": 12.2,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 17,
-      "weighted_share_pct": 11.3,
+      "weighted_share_pct": 11.2,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "International & Géopolitique",
-      "unique_banners": 9,
-      "weighted_share_pct": 5.4,
+      "unique_banners": 10,
+      "weighted_share_pct": 5.9,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -207,10 +207,10 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 18,
-      "weighted_occurrences": 66,
+      "total_mentions": 19,
+      "weighted_occurrences": 67,
       "critique_count": 2,
-      "neutre_count": 16,
+      "neutre_count": 17,
       "tribune_count": 0,
       "active_hours": [
         "00h (1)",
@@ -218,6 +218,7 @@
         "03h (1)",
         "04h (1)",
         "08h (1)",
+        "14h (1)",
         "16h (1)",
         "19h (5)",
         "20h (3)",
@@ -320,6 +321,13 @@
           "hour": "03h",
           "stance": "Neutre / Factuel",
           "excerpt": "ISRAEL B. Netanyahou annonce qu'il rencontrera G. Eisenkot ce dimanche pour des négociations visant à former un gouvernement d'union.",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "14:18",
+          "hour": "14h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "IA E. Macron appelle les entreprises à adopter L'IA en continuant à recruter des jeunes, renoncer à leur embauche serait «une énorme erreur».",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
@@ -615,7 +623,7 @@
       "hour": "14h",
       "LFI": 0,
       "GAUCHE": 0,
-      "GOUV": 0,
+      "GOUV": 1,
       "LR": 0,
       "RN_DROITE_ID": 0,
       "critiques": {
@@ -1122,6 +1130,15 @@
       "stance": "Neutre / Factuel",
       "excerpt": "ME VINCENT BRENGARTH AVOCAT DE RIMA HASSAN — APOLOGIE DU TERRORISME : R. HASSAN JUGÉE COUPABLE",
       "reason": "Mention factuelle dans le fil d'information ou le titre."
+    },
+    {
+      "time": "14:18",
+      "hour": "14h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "IA E. Macron appelle les entreprises à adopter L'IA en continuant à recruter des jeunes, renoncer à leur embauche serait «une énorme erreur».",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
     }
   ],
   "hourly_distribution": [
@@ -1183,7 +1200,7 @@
     },
     {
       "hour": "14h",
-      "count": 3
+      "count": 5
     },
     {
       "hour": "15h",
@@ -1310,6 +1327,10 @@
     {
       "date": "2026-12-02",
       "count": 1
+    },
+    {
+      "date": "2026-12-03",
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1362,9 +1383,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-02T19:22:04+01:00",
+  "updated_at": "2026-12-03T14:19:00+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 5,
+      "label_positionnement": "Neutre / Factuel",
+      "justification_impartiale": "Les bandeaux analysés se limitent à la retransmission d'informations factuelles concernant l'actualité économique et internationale. En l'absence de commentaires éditoriaux ou de cadrage partisan sur ces deux séquences, le positionnement est neutre.",
+      "etude_lfi_et_partis": "Aucune mention de La France Insoumise, de la gauche ou du Rassemblement National n'est présente dans ces deux bandeaux. Le gouvernement est mentionné à 14:18:40 via une déclaration factuelle d'Emmanuel Macron sur l'IA, sans tonalité critique ou laudative.",
+      "resume_journee": "La séquence se concentre sur deux sujets distincts : une déclaration présidentielle sur l'intégration de l'intelligence artificielle dans le monde du travail et la reprise des liaisons aériennes entre Flydubai et Israël.",
+      "themes_principaux": [
+        {
+          "theme": "Économie et Technologie",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "IA",
+            "Macron",
+            "recrutement"
+          ]
+        },
+        {
+          "theme": "Géopolitique",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Flydubai",
+            "Israël",
+            "vols"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Appel d'Emmanuel Macron à l'adoption de l'IA couplée au recrutement des jeunes",
+        "Reprise des vols Flydubai vers Israël après une suspension liée à une tentative de détournement"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information suit un format de fil d'actualité classique, privilégiant la neutralité informative sur ces segments spécifiques.",
+      "date": "2026-12-03 14:19",
+      "day_only": "2026-12-03",
+      "model_used": "gemini-3.1-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-03-00084",
+      "generated_at": "2026-12-03T14:19:00+01:00"
+    },
     {
       "score_axe_politique": 20,
       "label_positionnement": "Centre / Neutre",
@@ -3400,46 +3461,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-17-00041",
       "generated_at": "2026-11-17T09:35:54+01:00"
-    },
-    {
-      "score_axe_politique": 55,
-      "label_positionnement": "Droite axe sécuritaire et faits divers",
-      "justification_impartiale": "Le traitement éditorial privilégie une affaire judiciaire dramatique à forte charge émotionnelle ainsi que des problèmes de menaces sécuritaires en milieu scolaire. L'accent mis sur la justice punitive et l'insécurité s'inscrit dans un cadre d'agenda-setting traditionnellement orienté à droite.",
-      "etude_lfi_et_partis": "Aucun parti politique (LFI, la Gauche, le Gouvernement ou le RN/Droite) n'est explicitement mentionné dans la séquence observée (01:46:02). L'attention est concentrée sur les thématiques judiciaires et d'ordre public.",
-      "resume_journee": "La séquence aborde la condamnation judiciaire à 20 ans de prison de la mère dans l'affaire du « Martyre de l'A10 ». En fil d'information, la chaîne fait état de menaces sécuritaires ayant entraîné la suspension des cours dans un lycée nantais.",
-      "themes_principaux": [
-        {
-          "theme": "Justice & Faits divers",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "martyre",
-            "prison",
-            "condamnation"
-          ]
-        },
-        {
-          "theme": "Sécurité & Éducation",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "menaces sécuritaires",
-            "lycée",
-            "suspension"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Procès du « Martyre de l'A10 » : 20 ans de prison réquis/prononcés contre la mère",
-        "Fermeture temporaire du lycée Mandela à Nantes suite à des menaces sécuritaires"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information met en avant des événements anxiogènes et judiciaires, reflétant une ligne axée sur le constat d'insécurité et la sévérité pénale.",
-      "date": "2026-11-17 06:09",
-      "day_only": "2026-11-17",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-11-17-00040",
-      "generated_at": "2026-11-17T06:09:52+01:00"
     }
   ]
 }
