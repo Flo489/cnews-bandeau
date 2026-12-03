@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 24,
-    "label": "Neutre / Factuel",
+    "score": 42,
+    "label": "Centre-droit modéré",
     "right_themes_pct": 51,
     "neutral_themes_pct": 37,
     "left_themes_pct": 12,
     "methodology": "Indice calculé de manière impartiale sur 84 bandeaux distincts (205 échantillons pondérés par leur durée à l'antenne) : 51% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 37% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 44,
-    "ai_score": 5,
-    "ai_justification": "Les bandeaux analysés se limitent à la retransmission d'informations factuelles concernant l'actualité économique et internationale. En l'absence de commentaires éditoriaux ou de cadrage partisan sur ces deux séquences, le positionnement est neutre.",
-    "ai_parties_study": "Aucune mention de La France Insoumise, de la gauche ou du Rassemblement National n'est présente dans ces deux bandeaux. Le gouvernement est mentionné à 14:18:40 via une déclaration factuelle d'Emmanuel Macron sur l'IA, sans tonalité critique ou laudative."
+    "ai_score": 40,
+    "ai_justification": "L'analyse des bandeaux montre un traitement factuel centré sur l'actualité économique et internationale, sans les thématiques identitaires ou sécuritaires habituelles de la chaîne. La citation d'Emmanuel Macron concernant l'emploi des jeunes et l'IA reflète une mise en avant institutionnelle neutre.",
+    "ai_parties_study": "La France Insoumise et les partis de gauche ne sont pas mentionnés dans ces extraits. Le Gouvernement est abordé à 14:18 de manière neutre à travers une déclaration d'Emmanuel Macron sur l'intelligence artificielle et l'emploi des jeunes, sans critique ni panégyrique."
   },
   "themes_breakdown": [
     {
@@ -1383,9 +1383,51 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-03T14:19:00+01:00",
+  "updated_at": "2026-12-03T23:12:10+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 40,
+      "label_positionnement": "Centre-droit modéré",
+      "justification_impartiale": "L'analyse des bandeaux montre un traitement factuel centré sur l'actualité économique et internationale, sans les thématiques identitaires ou sécuritaires habituelles de la chaîne. La citation d'Emmanuel Macron concernant l'emploi des jeunes et l'IA reflète une mise en avant institutionnelle neutre.",
+      "etude_lfi_et_partis": "La France Insoumise et les partis de gauche ne sont pas mentionnés dans ces extraits. Le Gouvernement est abordé à 14:18 de manière neutre à travers une déclaration d'Emmanuel Macron sur l'intelligence artificielle et l'emploi des jeunes, sans critique ni panégyrique.",
+      "resume_journee": "L'antenne a abordé des sujets institutionnels et internationaux, notamment l'appel d'Emmanuel Macron aux entreprises concernant l'intelligence artificielle et l'emploi des jeunes, ainsi que la reprise des vols de la compagnie Flydubai vers Israël.",
+      "themes_principaux": [
+        {
+          "theme": "Économie et Technologie",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "IA",
+            "entreprises",
+            "recrutement",
+            "jeunes"
+          ]
+        },
+        {
+          "theme": "International et Transport",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "Flydubai",
+            "Israël",
+            "vols",
+            "aviation"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Appel d'Emmanuel Macron aux entreprises sur l'adoption de l'IA et l'embauche des jeunes",
+        "Reprise des liaisons aériennes de Flydubai vers Israël après une suspension"
+      ],
+      "observation_editoriale": "La sélection des bandeaux reflète un traitement de l'information institutionnelle et internationale classique, exempt de tout cadrage polémique sur cette séquence temporelle très courte.",
+      "date": "2026-12-03 23:12",
+      "day_only": "2026-12-03",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-03-00084",
+      "generated_at": "2026-12-03T23:12:10+01:00"
+    },
     {
       "score_axe_politique": 5,
       "label_positionnement": "Neutre / Factuel",
@@ -3410,57 +3452,6 @@
       "banners_analyzed": 4,
       "last_banner_id": "2026-11-17-00043",
       "generated_at": "2026-11-17T18:53:42+01:00"
-    },
-    {
-      "score_axe_politique": 55,
-      "label_positionnement": "Droite",
-      "justification_impartiale": "Le positionnement reflète un équilibre entre des thématiques sociétales et sécuritaires axées sur l'ordre public (menaces sécuritaires en milieu scolaire, faits divers graves) et des préoccupations économiques plus transversales comme la vie chère dans la perspective présidentielle. L'utilisation de formulations drammatisantes ('Martyre de l'A10') et la mise en avant de la sécurité relèvent d'un cadrage traditionnellement associé à la droite conservatrice.",
-      "etude_lfi_et_partis": "Les partis politiques ne sont pas mentionnés explicitement de manière nominale à 09:35, bien que la thématique de la présidentielle englobe l'ensemble des forces politiques. La France Insoumise et la gauche ne font pas l'objet de critiques directes dans ces extraits précis, l'actualité étant polarisée autour des questions de sécurité, d'éducation (Nantes) et d'économie.",
-      "resume_journee": "La matinale aborde des sujets sécuritaires et judiciaires lourds, notamment un fait divers marquant sur l'axe A10 et des tensions menaçant la reprise des cours dans un lycée à Nantes. Par ailleurs, la question du pouvoir d'achat et de la vie chère s'impose comme un thème central des débats en vue de la présidentielle, complétée par une innovation technologique nationale dans l'intelligence artificielle.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et Faits divers",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "menaces sécuritaires",
-            "prison",
-            "lycée",
-            "martyre"
-          ]
-        },
-        {
-          "theme": "Économie et Pouvoir d'achat",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "vie chère",
-            "présidentielle",
-            "débats"
-          ]
-        },
-        {
-          "theme": "Innovation et Technologie",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "intelligence artificielle",
-            "OVHcloud",
-            "Olala"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Procès requis de 20 ans de prison suite aux événements sur l'A10",
-        "Suspension des cours au lycée Mandela à Nantes suite à des menaces sécuritaires"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information accorde une place importante aux faits divers anxiogènes et à la sécurité dès le début des flux d'information, tout en intégrant les grands marqueurs du débat politique à venir autour du pouvoir d'achat.",
-      "date": "2026-11-17 09:35",
-      "day_only": "2026-11-17",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-11-17-00041",
-      "generated_at": "2026-11-17T09:35:54+01:00"
     }
   ]
 }
