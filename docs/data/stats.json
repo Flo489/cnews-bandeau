@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 86,
-  "subject_banners_count": 73,
-  "ticker_banners_count": 76,
+  "total_unique_banners": 87,
+  "subject_banners_count": 74,
+  "ticker_banners_count": 77,
   "capture_metrics": {
-    "total_frames_checked": 292,
-    "accepted_frames": 207,
+    "total_frames_checked": 293,
+    "accepted_frames": 208,
     "rejected_ads_or_jingles": 85,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 69,
@@ -12,47 +12,47 @@
       "no_cnews_banner_bar": 12,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-04T09:20:19.000+0100",
+    "last_run_at": "2026-12-04T18:13:40.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 59,
-    "label": "Droite nationale et conservatrice",
-    "right_themes_pct": 51,
-    "neutral_themes_pct": 37,
+    "score": 54,
+    "label": "Droite conservatrice",
+    "right_themes_pct": 50,
+    "neutral_themes_pct": 38,
     "left_themes_pct": 12,
-    "methodology": "Indice calculé de manière impartiale sur 86 bandeaux distincts (207 échantillons pondérés par leur durée à l'antenne) : 51% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 37% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 87 bandeaux distincts (208 échantillons pondérés par leur durée à l'antenne) : 50% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 38% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 43,
-    "ai_score": 75,
-    "ai_justification": "L'agenda-setting repose exclusivement sur des thématiques phares de la droite et de la droite nationale : l'insécurité touchant un responsable politique (Jordan Bardella) et le contrôle des flux migratoires. Le cadrage met en cause l'autorité publique (le préfet) et valorise une statistique renforçant l'idée d'un consensus populaire pour la fermeté migratoire.",
-    "ai_parties_study": "À 09:20, le Rassemblement National (RN) est directement évoqué à travers son président Jordan Bardella sous un angle de victimisation et de remise en cause des autorités préfectorales. La France Insoumise (LFI) et les partis de gauche ne sont pas mentionnés dans ces séquences spécifiques, le traitement restant centré sur l'agenda sécuritaire et migratoire favorable à la droite."
+    "ai_score": 65,
+    "ai_justification": "L'agenda-setting s'articule autour des thématiques régaliennes de sécurité et d'immigration, notamment via l'agression d'un dirigeant politique et la citation sur le contrôle des flux migratoires. Le cadrage interroge l'efficacité des autorités locales (préfet) tout en exposant les contres-attaques du gouvernement.",
+    "ai_parties_study": "La France Insoumise (LFI) n'est pas mentionnée dans cet échantillon. Le Rassemblement National (RN) est abordé à 09:20 et 18:13 sous l'angle de la victimisation suite à l'agression de Jordan Bardella en Guadeloupe, puis à 18:13 par la critique émanant du ministre Jean-Noël Barrot (Gouvernement). Le Gouvernement apparaît également à 18:13 via une déclaration institutionnelle d'Emmanuel Macron."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 11,
-      "weighted_share_pct": 33.3,
+      "weighted_share_pct": 33.2,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
-      "unique_banners": 20,
-      "weighted_share_pct": 20.3,
+      "unique_banners": 21,
+      "weighted_share_pct": 20.7,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 22,
-      "weighted_share_pct": 14.0,
+      "weighted_share_pct": 13.9,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 4,
-      "weighted_share_pct": 12.1,
+      "weighted_share_pct": 12.0,
       "color": "#2563eb",
       "orientation": "gauche"
     },
@@ -207,10 +207,10 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 19,
-      "weighted_occurrences": 67,
+      "total_mentions": 20,
+      "weighted_occurrences": 68,
       "critique_count": 2,
-      "neutre_count": 17,
+      "neutre_count": 18,
       "tribune_count": 0,
       "active_hours": [
         "00h (1)",
@@ -220,6 +220,7 @@
         "08h (1)",
         "14h (1)",
         "16h (1)",
+        "18h (1)",
         "19h (5)",
         "20h (3)",
         "21h (2)"
@@ -329,6 +330,13 @@
           "stance": "Neutre / Factuel",
           "excerpt": "IA E. Macron appelle les entreprises à adopter L'IA en continuant à recruter des jeunes, renoncer à leur embauche serait «une énorme erreur».",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "18:13",
+          "hour": "18h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "LA AGRESSÉE EN GUADELOUPE À LA UNE L'ÉQUIPE DE J. BARDELLA AGRESSÉE EN — GUADELOUPE : J.-N. BARROT MET EN CAUSE LE RN",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
     },
@@ -350,16 +358,17 @@
       "party_name": "RN, Identité-Libertés & Droite identitaire",
       "party_short": "RN / Droite identitaire",
       "color": "#1e293b",
-      "total_mentions": 10,
-      "weighted_occurrences": 59,
+      "total_mentions": 11,
+      "weighted_occurrences": 60,
       "critique_count": 0,
-      "neutre_count": 6,
+      "neutre_count": 7,
       "tribune_count": 4,
       "active_hours": [
         "00h (1)",
         "08h (1)",
         "09h (3)",
         "16h (1)",
+        "18h (1)",
         "19h (4)"
       ],
       "excerpts": [
@@ -410,6 +419,13 @@
           "hour": "09h",
           "stance": "Neutre / Factuel",
           "excerpt": "J. BARDELLA AGRESSÉ, LE PRÉFET POINTÉ DU DOIGT",
+          "reason": "Mention factuelle dans le fil d'information ou le titre."
+        },
+        {
+          "time": "18:13",
+          "hour": "18h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "LA AGRESSÉE EN GUADELOUPE À LA UNE L'ÉQUIPE DE J. BARDELLA AGRESSÉE EN — GUADELOUPE : J.-N. BARROT MET EN CAUSE LE RN",
           "reason": "Mention factuelle dans le fil d'information ou le titre."
         }
       ]
@@ -690,9 +706,9 @@
       "hour": "18h",
       "LFI": 0,
       "GAUCHE": 0,
-      "GOUV": 0,
+      "GOUV": 1,
       "LR": 0,
-      "RN_DROITE_ID": 0,
+      "RN_DROITE_ID": 1,
       "critiques": {
         "LFI": 0,
         "GAUCHE": 0,
@@ -1164,6 +1180,24 @@
       "stance": "Neutre / Factuel",
       "excerpt": "J. BARDELLA AGRESSÉ, LE PRÉFET POINTÉ DU DOIGT",
       "reason": "Mention factuelle dans le fil d'information ou le titre."
+    },
+    {
+      "time": "18:13",
+      "hour": "18h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "LA AGRESSÉE EN GUADELOUPE À LA UNE L'ÉQUIPE DE J. BARDELLA AGRESSÉE EN — GUADELOUPE : J.-N. BARROT MET EN CAUSE LE RN",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "18:13",
+      "hour": "18h",
+      "party_id": "RN_DROITE_ID",
+      "party_short": "RN / Droite identitaire",
+      "stance": "Neutre / Factuel",
+      "excerpt": "LA AGRESSÉE EN GUADELOUPE À LA UNE L'ÉQUIPE DE J. BARDELLA AGRESSÉE EN — GUADELOUPE : J.-N. BARROT MET EN CAUSE LE RN",
+      "reason": "Mention factuelle dans le fil d'information ou le titre."
     }
   ],
   "hourly_distribution": [
@@ -1241,7 +1275,7 @@
     },
     {
       "hour": "18h",
-      "count": 2
+      "count": 3
     },
     {
       "hour": "19h",
@@ -1359,7 +1393,7 @@
     },
     {
       "date": "2026-12-04",
-      "count": 2
+      "count": 3
     }
   ],
   "top_keywords": [
@@ -1412,9 +1446,61 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-04T12:36:38+01:00",
+  "updated_at": "2026-12-04T18:13:59+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 65,
+      "label_positionnement": "Droite conservatrice",
+      "justification_impartiale": "L'agenda-setting s'articule autour des thématiques régaliennes de sécurité et d'immigration, notamment via l'agression d'un dirigeant politique et la citation sur le contrôle des flux migratoires. Le cadrage interroge l'efficacité des autorités locales (préfet) tout en exposant les contres-attaques du gouvernement.",
+      "etude_lfi_et_partis": "La France Insoumise (LFI) n'est pas mentionnée dans cet échantillon. Le Rassemblement National (RN) est abordé à 09:20 et 18:13 sous l'angle de la victimisation suite à l'agression de Jordan Bardella en Guadeloupe, puis à 18:13 par la critique émanant du ministre Jean-Noël Barrot (Gouvernement). Le Gouvernement apparaît également à 18:13 via une déclaration institutionnelle d'Emmanuel Macron.",
+      "resume_journee": "L'antenne se concentre sur les retombées politiques de l'agression de l'équipe de Jordan Bardella en Guadeloupe et la mise en cause des autorités administratives et du RN. En parallèle, l'information en fil d'affiche relaie des prises de position sur la régulation de l'immigration et un hommage national.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et violences contre les élus",
+          "occurrences": 3,
+          "orientation": "droite",
+          "mots_cles": [
+            "Bardella",
+            "agressé",
+            "Guadeloupe",
+            "préfet"
+          ]
+        },
+        {
+          "theme": "Immigration et contrôle des frontières",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "flux migratoires",
+            "reprise du contrôle",
+            "80% des Français"
+          ]
+        },
+        {
+          "theme": "Communication et réactions gouvernementales",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "J.-N. Barrot",
+            "E. Macron",
+            "Hommage"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Incidents en Guadeloupe visant l'équipe de Jordan Bardella et débat sur la responsabilité du préfet",
+        "Reprise de la citation de Ch. Rodwell affirmant que 80% des Français veulent contrôler les flux migratoires",
+        "Tensions entre le gouvernement (J.-N. Barrot) et le RN suite aux événements en Guadeloupe"
+      ],
+      "observation_editoriale": "Sur cet échantillon court, la hiérarchie de l'information favorise les sujets de tension sécuritaire et de politique régalienne, caractéristiques de la ligne éditoriale du média.",
+      "date": "2026-12-04 18:13",
+      "day_only": "2026-12-04",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 3,
+      "last_banner_id": "2026-12-04-00087",
+      "generated_at": "2026-12-04T18:13:59+01:00"
+    },
     {
       "score_axe_politique": 75,
       "label_positionnement": "Droite nationale et conservatrice",
@@ -3425,46 +3511,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-11-18-00044",
       "generated_at": "2026-11-19T05:20:08+01:00"
-    },
-    {
-      "score_axe_politique": 60,
-      "label_positionnement": "Droite conservatrice & identitaire",
-      "justification_impartiale": "L'analyse du bandeau met en avant une tribune accordée à Sébastien Chenu (RN) sur le progrès social ainsi qu'un débat prospectif sur une primaire à droite ou au centre-droit, illustrant un prisme éditorial centré sur les équilibres et figures de la droite et de l'extrême droite.",
-      "etude_lfi_et_partis": "À 08:59, mention de Sébastien Chenu (RN) sur un ton neutre ou valorisant via une citation directe. La France Insoumise et la gauche ne font l'objet d'aucune mention explicite dans ce segment matinal, tandis que des personnalités de droite (Lisnard, Retailleau) et du camp présidentiel (Attal) sont associées à un projet de primaire.",
-      "resume_journee": "La matinale aborde les perspectives politiques internes avec l'hypothèse d'une primaire entre David Lisnard, Bruno Retailleau et Gabriel Attal, ainsi qu'une prise de parole de Sébastien Chenu portant sur le plan social.",
-      "themes_principaux": [
-        {
-          "theme": "Vie politique et primaires",
-          "occurrences": 1,
-          "orientation": "centre-droite",
-          "mots_cles": [
-            "primaire",
-            "Lisnard",
-            "Retailleau",
-            "Attal"
-          ]
-        },
-        {
-          "theme": "Déclaration politique",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "progrès social",
-            "Chenu"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Hypothèse d'une primaire entre David Lisnard, Bruno Retailleau et Gabriel Attal",
-        "Citation de Sébastien Chenu sur le progrès social et la mobilisation sociétale"
-      ],
-      "observation_editoriale": "Le bandeau combine un sujet de stratégie politique interne à droite/centre avec la mise en avant d'une citation d'un cadre du Rassemblement National, confirmant l'orientation thématique de la chaîne vers les enjeux de la droite politique.",
-      "date": "2026-11-18 08:59",
-      "day_only": "2026-11-18",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-11-18-00044",
-      "generated_at": "2026-11-18T08:59:33+01:00"
     }
   ]
 }

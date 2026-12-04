@@ -1,5 +1,40 @@
 [
   {
+    "id": "2026-12-04-00087",
+    "date_local": "2026-12-04",
+    "first_seen": "2026-12-04T18:13:40+01:00",
+    "last_seen": "2026-12-04T18:13:40+01:00",
+    "sample_count": 1,
+    "ticker_text": "HOMMAGE A TRAPPES «La Nation rend hommage à Pengo Bossio Wangi et s'incline devant la douleur et la dignité de sa famille» (E. Macron sur X).",
+    "subject_surtitre": "LA AGRESSÉE EN GUADELOUPE À LA UNE L'ÉQUIPE DE J. BARDELLA AGRESSÉE EN",
+    "subject_title": "GUADELOUPE : J.-N. BARROT MET EN CAUSE LE RN",
+    "show_name": "LE18H",
+    "source_id": "x3b68jn",
+    "primary_theme": "Politique & Partis",
+    "orientation": "neutre",
+    "axis_score": 15,
+    "parties": [
+      {
+        "party_id": "GOUV",
+        "party_name": "Gouvernement & Camp présidentiel",
+        "party_short": "Gouvernement / Macron",
+        "stance": "Neutre / Factuel",
+        "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence).",
+        "hour": "18h",
+        "excerpt": "LA AGRESSÉE EN GUADELOUPE À LA UNE L'ÉQUIPE DE J. BARDELLA AGRESSÉE EN — GUADELOUPE : J.-N. BARROT MET EN CAUSE LE RN"
+      },
+      {
+        "party_id": "RN_DROITE_ID",
+        "party_name": "RN, Identité-Libertés & Droite identitaire",
+        "party_short": "RN / Droite identitaire",
+        "stance": "Neutre / Factuel",
+        "reason": "Mention factuelle dans le fil d'information ou le titre.",
+        "hour": "18h",
+        "excerpt": "LA AGRESSÉE EN GUADELOUPE À LA UNE L'ÉQUIPE DE J. BARDELLA AGRESSÉE EN — GUADELOUPE : J.-N. BARROT MET EN CAUSE LE RN"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-00086",
     "date_local": "2026-12-04",
     "first_seen": "2026-12-04T09:20:19+01:00",
