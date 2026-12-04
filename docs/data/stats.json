@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 56,
-    "label": "Droite conservatrice et sécuritaire",
+    "score": 59,
+    "label": "Droite nationale et conservatrice",
     "right_themes_pct": 51,
     "neutral_themes_pct": 37,
     "left_themes_pct": 12,
     "methodology": "Indice calculé de manière impartiale sur 86 bandeaux distincts (207 échantillons pondérés par leur durée à l'antenne) : 51% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 37% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 43,
-    "ai_score": 70,
-    "ai_justification": "Le choix des sujets observés à 09:20 relève d'un agenda centré sur la sécurité et la régulation migratoire, thèmes clés de la droite et du Rassemblement National. Le cadrage met en avant l'agression d'un responsable politique du RN tout en remettant en cause l'action de l'État via le préfet, complété par un chiffre soulignant une préoccupation populaire sur l'immigration.",
-    "ai_parties_study": "À 09:20:16 et 09:20:19, le traitement concerne principalement le Rassemblement National via l'évocation de Jordan Bardella sous un angle victimique et sécuritaire. La France Insoumise et la Gauche ne sont pas mentionnées dans cet extrait, tandis que le Gouvernement et ses représentants (le préfet) sont implicitement questionnés quant à l'efficacité de la protection assurée."
+    "ai_score": 75,
+    "ai_justification": "L'agenda-setting repose exclusivement sur des thématiques phares de la droite et de la droite nationale : l'insécurité touchant un responsable politique (Jordan Bardella) et le contrôle des flux migratoires. Le cadrage met en cause l'autorité publique (le préfet) et valorise une statistique renforçant l'idée d'un consensus populaire pour la fermeté migratoire.",
+    "ai_parties_study": "À 09:20, le Rassemblement National (RN) est directement évoqué à travers son président Jordan Bardella sous un angle de victimisation et de remise en cause des autorités préfectorales. La France Insoumise (LFI) et les partis de gauche ne sont pas mentionnés dans ces séquences spécifiques, le traitement restant centré sur l'agenda sécuritaire et migratoire favorable à la droite."
   },
   "themes_breakdown": [
     {
@@ -1412,9 +1412,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-04T09:20:37+01:00",
+  "updated_at": "2026-12-04T12:36:38+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 75,
+      "label_positionnement": "Droite nationale et conservatrice",
+      "justification_impartiale": "L'agenda-setting repose exclusivement sur des thématiques phares de la droite et de la droite nationale : l'insécurité touchant un responsable politique (Jordan Bardella) et le contrôle des flux migratoires. Le cadrage met en cause l'autorité publique (le préfet) et valorise une statistique renforçant l'idée d'un consensus populaire pour la fermeté migratoire.",
+      "etude_lfi_et_partis": "À 09:20, le Rassemblement National (RN) est directement évoqué à travers son président Jordan Bardella sous un angle de victimisation et de remise en cause des autorités préfectorales. La France Insoumise (LFI) et les partis de gauche ne sont pas mentionnés dans ces séquences spécifiques, le traitement restant centré sur l'agenda sécuritaire et migratoire favorable à la droite.",
+      "resume_journee": "L'antenne focalise son attention sur l'agression du leader du RN Jordan Bardella, en questionnant la responsabilité de l'État et du préfet. Ce sujet régalien est complété par une alerte d'actualité mettant en avant le souhait d'une majorité de Français de durcir le contrôle de l'immigration.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité & Violence contre les élus",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "Bardella",
+            "agressé",
+            "préfet"
+          ]
+        },
+        {
+          "theme": "Immigration & Flux migratoires",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "contrôle",
+            "flux",
+            "migratoires"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "J. Bardella agressé : mise en cause du préfet à 09:20:16",
+        "Fil info à 09:20:19 relayant l'affirmation de Ch. Rodwell selon laquelle 80% des Français réclament une reprise en main des flux migratoires"
+      ],
+      "observation_editoriale": "Le cadrage combine la victimisation d'une figure clé de l'opposition de droite avec la mise en cause de l'État régulateur (le préfet), soutenu en bas d'écran par un chiffre percutant sur la politique migratoire, illustrant une hiérarchie de l'information orientée sur les sujets régaliens.",
+      "date": "2026-12-04 12:36",
+      "day_only": "2026-12-04",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-04-00086",
+      "generated_at": "2026-12-04T12:36:38+01:00"
+    },
     {
       "score_axe_politique": 70,
       "label_positionnement": "Droite conservatrice et sécuritaire",
@@ -3425,54 +3465,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-11-18-00044",
       "generated_at": "2026-11-18T08:59:33+01:00"
-    },
-    {
-      "score_axe_politique": 65,
-      "label_positionnement": "Droite à droite radicale",
-      "justification_impartiale": "L'analyse des bandeaux révèle une focalisation sur des thématiques sécuritaires, identitaires et sociétales marquées, notamment par la critique des dérives progressistes à travers la dérision du wokisme et l'accent mis sur les menaces sécuritaires locales. Le choix des sujets privilégie une mise en avant de faits divers lourds et de polémiques culturelles caractéristiques de la ligne éditoriale de la chaîne.",
-      "etude_lfi_et_partis": "Les partis politiques et La France Insoumise ne font pas l'objet de mentions directes explicites dans les bandeaux analysés de cette période, l'accent étant plutôt mis sur des sujets sociétaux globaux et des polémiques culturelles sans intervention ciblée d'un responsable politique spécifique sur ces créneaux.",
-      "resume_journee": "La journée télévisuelle s'articule autour de faits divers sécuritaires graves, de débats sur le coût de la vie pour la présidentielle, ainsi que de critiques culturelles visant le wokisme. L'actualité internationale est également marquée par les tensions géopolitiques en Ukraine et au Moyen-Orient.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et faits divers",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "menaces sécuritaires",
-            "prison",
-            "lycée"
-          ]
-        },
-        {
-          "theme": "Économie et pouvoir d'achat",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "vie chère",
-            "présidentielle"
-          ]
-        },
-        {
-          "theme": "Polémiques sociétales et culturelles",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "wokisme",
-            "dérision"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "MARTYRE DE L'A10 : 20 ANS DE PRISON CONTRE LA MÈRE",
-        "MONSIEUR KONASS : LE WOKISME TOURNÉ EN DÉRISION"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information accorde une place importante aux sujets de société polarisants et à la sécurité, mêlant faits divers dramatiques et commentaires caustiques sur les évolutions culturelles contemporaines.",
-      "date": "2026-11-17 05:37",
-      "day_only": "2026-11-17",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 4,
-      "last_banner_id": "2026-11-17-00043",
-      "generated_at": "2026-11-18T05:37:43+01:00"
     }
   ]
 }
