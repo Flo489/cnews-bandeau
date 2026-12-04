@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 87,
-  "subject_banners_count": 74,
-  "ticker_banners_count": 77,
+  "total_unique_banners": 89,
+  "subject_banners_count": 76,
+  "ticker_banners_count": 79,
   "capture_metrics": {
-    "total_frames_checked": 293,
-    "accepted_frames": 208,
+    "total_frames_checked": 295,
+    "accepted_frames": 210,
     "rejected_ads_or_jingles": 85,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 69,
@@ -12,68 +12,68 @@
       "no_cnews_banner_bar": 12,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-04T18:13:40.000+0100",
+    "last_run_at": "2026-12-05T00:58:04.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 54,
-    "label": "Droite conservatrice",
+    "score": 42,
+    "label": "Centre-droit / Droite institutionnelle",
     "right_themes_pct": 50,
     "neutral_themes_pct": 38,
     "left_themes_pct": 12,
-    "methodology": "Indice calculé de manière impartiale sur 87 bandeaux distincts (208 échantillons pondérés par leur durée à l'antenne) : 50% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 38% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 89 bandeaux distincts (210 échantillons pondérés par leur durée à l'antenne) : 50% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 38% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 43,
-    "ai_score": 65,
-    "ai_justification": "L'agenda-setting s'articule autour des thématiques régaliennes de sécurité et d'immigration, notamment via l'agression d'un dirigeant politique et la citation sur le contrôle des flux migratoires. Le cadrage interroge l'efficacité des autorités locales (préfet) tout en exposant les contres-attaques du gouvernement.",
-    "ai_parties_study": "La France Insoumise (LFI) n'est pas mentionnée dans cet échantillon. Le Rassemblement National (RN) est abordé à 09:20 et 18:13 sous l'angle de la victimisation suite à l'agression de Jordan Bardella en Guadeloupe, puis à 18:13 par la critique émanant du ministre Jean-Noël Barrot (Gouvernement). Le Gouvernement apparaît également à 18:13 via une déclaration institutionnelle d'Emmanuel Macron."
+    "ai_score": 40,
+    "ai_justification": "Le choix du sujet principal met l'accent sur l'action régalienne du gouvernement et les forces de l'ordre (déplacement du ministre de l'Intérieur en commissariat). Les bandeaux secondaires couvrent la finance et l'économie internationale de manière purement factuelle, orientant le curseur vers une droite institutionnelle et sécuritaire.",
+    "ai_parties_study": "À 00h58, ni La France Insoumise (LFI), ni les partis de gauche ou de l'opposition de droite ne sont abordés dans les bandeaux capturés. L'antenne se consacre exclusivement à la couverture institutionnelle de l'exécutif (ministère de l'Intérieur) sur un ton informatif et factuel."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 11,
-      "weighted_share_pct": 33.2,
+      "weighted_share_pct": 32.9,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 21,
-      "weighted_share_pct": 20.7,
+      "weighted_share_pct": 20.5,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 22,
-      "weighted_share_pct": 13.9,
+      "weighted_share_pct": 13.8,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 4,
-      "weighted_share_pct": 12.0,
+      "weighted_share_pct": 11.9,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 17,
-      "weighted_share_pct": 11.1,
+      "unique_banners": 19,
+      "weighted_share_pct": 11.9,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 10,
-      "weighted_share_pct": 5.8,
+      "weighted_share_pct": 5.7,
       "color": "#475569",
       "orientation": "neutre"
     },
     {
       "theme": "Économie, Fiscalité & Carburants",
       "unique_banners": 2,
-      "weighted_share_pct": 3.4,
+      "weighted_share_pct": 3.3,
       "color": "#d97706",
       "orientation": "droite"
     }
@@ -207,13 +207,13 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 20,
-      "weighted_occurrences": 68,
+      "total_mentions": 22,
+      "weighted_occurrences": 70,
       "critique_count": 2,
-      "neutre_count": 18,
+      "neutre_count": 20,
       "tribune_count": 0,
       "active_hours": [
-        "00h (1)",
+        "00h (3)",
         "02h (3)",
         "03h (1)",
         "04h (1)",
@@ -337,6 +337,13 @@
           "stance": "Neutre / Factuel",
           "excerpt": "LA AGRESSÉE EN GUADELOUPE À LA UNE L'ÉQUIPE DE J. BARDELLA AGRESSÉE EN — GUADELOUPE : J.-N. BARROT MET EN CAUSE LE RN",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "00:58",
+          "hour": "00h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "LAURENT NUNEZ MINISTRE DE L'INTÉRIEUR — L. NUNEZ EN VISITE DANS UN COMMISSARIAT DE MELUN",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
     },
@@ -436,7 +443,7 @@
       "hour": "00h",
       "LFI": 0,
       "GAUCHE": 0,
-      "GOUV": 1,
+      "GOUV": 3,
       "LR": 0,
       "RN_DROITE_ID": 1,
       "critiques": {
@@ -1198,12 +1205,30 @@
       "stance": "Neutre / Factuel",
       "excerpt": "LA AGRESSÉE EN GUADELOUPE À LA UNE L'ÉQUIPE DE J. BARDELLA AGRESSÉE EN — GUADELOUPE : J.-N. BARROT MET EN CAUSE LE RN",
       "reason": "Mention factuelle dans le fil d'information ou le titre."
+    },
+    {
+      "time": "00:58",
+      "hour": "00h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "LAURENT NUNEZ MINISTRE DE L'INTÉRIEUR — L. NUNEZ EN VISITE DANS UN COMMISSARIAT DE MELUN",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "00:58",
+      "hour": "00h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "LAURENT NUNEZ MINISTRE DE L'INTÉRIEUR — L. NUNEZ EN VISITE DANS UN COMMISSARIAT DE MELUN",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
     }
   ],
   "hourly_distribution": [
     {
       "hour": "00h",
-      "count": 6
+      "count": 8
     },
     {
       "hour": "01h",
@@ -1394,6 +1419,10 @@
     {
       "date": "2026-12-04",
       "count": 3
+    },
+    {
+      "date": "2026-12-05",
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1446,9 +1475,50 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-04T18:13:59+01:00",
+  "updated_at": "2026-12-05T00:58:22+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 40,
+      "label_positionnement": "Centre-droit / Droite institutionnelle",
+      "justification_impartiale": "Le choix du sujet principal met l'accent sur l'action régalienne du gouvernement et les forces de l'ordre (déplacement du ministre de l'Intérieur en commissariat). Les bandeaux secondaires couvrent la finance et l'économie internationale de manière purement factuelle, orientant le curseur vers une droite institutionnelle et sécuritaire.",
+      "etude_lfi_et_partis": "À 00h58, ni La France Insoumise (LFI), ni les partis de gauche ou de l'opposition de droite ne sont abordés dans les bandeaux capturés. L'antenne se consacre exclusivement à la couverture institutionnelle de l'exécutif (ministère de l'Intérieur) sur un ton informatif et factuel.",
+      "resume_journee": "La séquence analysée est dominée par la visite du ministre de l'Intérieur Laurent Nuñez dans un commissariat à Melun. Le fil d'information défilant apporte des brèves d'actualité économique globale, abordant la nomination de Christine Lagarde au Forum Économique mondial et la baisse du Bitcoin.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité & Forces de l'ordre",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "commissariat",
+            "ministre de l'intérieur",
+            "Laurent Nuñez"
+          ]
+        },
+        {
+          "theme": "Économie & Finance",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Christine Lagarde",
+            "Forum Économique mondial",
+            "bitcoin",
+            "cryptomonnaies"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Deplacement de Laurent Nuñez dans un commissariat de Melun",
+        "Election de Christine Lagarde au WEF et chute du Bitcoin sous les 50 000 dollars"
+      ],
+      "observation_editoriale": "Sur cet extrait nocturne très court, l'agenda-setting privilégie le suivi de l'actualité régalienne et policière en titre principal, complété par un traitement factuel et sans commentaire de l'actualité économique en fil info.",
+      "date": "2026-12-05 00:58",
+      "day_only": "2026-12-05",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-05-00089",
+      "generated_at": "2026-12-05T00:58:22+01:00"
+    },
     {
       "score_axe_politique": 65,
       "label_positionnement": "Droite conservatrice",
@@ -3471,46 +3541,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-19-00046",
       "generated_at": "2026-11-19T05:26:52+01:00"
-    },
-    {
-      "score_axe_politique": 60,
-      "label_positionnement": "Droite conservatrice",
-      "justification_impartiale": "Le positionnement reflète l'orientation éditoriale de la chaîne à travers la mise en avant de figures politiques classées à droite et au centre-droit (David Lisnard, Bruno Retailleau, Gabriel Attal) ainsi qu'une citation valorisant le discours de Sébastien Chenu (Rassemblement national).",
-      "etude_lfi_et_partis": "La France Insoumise (LFI) n'est pas mentionnée dans ce bandeau matinal. Le Rassemblement national est mis en avant via une citation de Sébastien Chenu à 08:59 diffusée sur CNews/Europe 1, axée sur un propos social formulé par un cadre du parti. Les Républicains et Renaissance sont également représentés à travers l'ébauche d'une hypothétique primaire entre David Lisnard, Bruno Retailleau et Gabriel Attal.",
-      "resume_journee": "La matinale aborde les recompositions politiques en vue d'une potentielle primaire entre figures de droite et du centre, tout en relayant la prise de parole d'un responsable politique du Rassemblement national sur les questions sociales.",
-      "themes_principaux": [
-        {
-          "theme": "Vie politique et alliances",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "primaire",
-            "Lisnard",
-            "Retailleau",
-            "Attal"
-          ]
-        },
-        {
-          "theme": "Progrès social et discours politique",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "progrès social",
-            "Chenu"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Évocation d'une primaire potentielle entre David Lisnard, Bruno Retailleau et Gabriel Attal",
-        "Citation de Sébastien Chenu sur le progrès social et la mobilisation de la société"
-      ],
-      "observation_editoriale": "Le choix des sujets de la matinale se concentre sur la stratégie politique interne aux partis de gouvernement et d'opposition de droite, articulant débat programmatique et recompositions électorales.",
-      "date": "2026-11-18 05:20",
-      "day_only": "2026-11-18",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-11-18-00044",
-      "generated_at": "2026-11-19T05:20:08+01:00"
     }
   ]
 }
