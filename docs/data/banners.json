@@ -1,5 +1,57 @@
 [
   {
+    "id": "2026-12-04-00086",
+    "date_local": "2026-12-04",
+    "first_seen": "2026-12-04T09:20:19+01:00",
+    "last_seen": "2026-12-04T09:20:19+01:00",
+    "sample_count": 1,
+    "ticker_text": "DERNIERE MINUTE «80% des Francais demandent une reprise du contrôle de ces flux [migratoires]» (Ch. Rodwell sur CNEWS/EUROPE 1).",
+    "subject_surtitre": "",
+    "subject_title": "J. BARDELLA AGRESSÉ, LE PRÉFET POINTÉ DU DOIGT",
+    "show_name": "L'HEURE DES PROS",
+    "source_id": "x3b68jn",
+    "primary_theme": "Politique & Partis",
+    "orientation": "neutre",
+    "axis_score": 15,
+    "parties": [
+      {
+        "party_id": "RN_DROITE_ID",
+        "party_name": "RN, Identité-Libertés & Droite identitaire",
+        "party_short": "RN / Droite identitaire",
+        "stance": "Neutre / Factuel",
+        "reason": "Mention factuelle dans le fil d'information ou le titre.",
+        "hour": "09h",
+        "excerpt": "J. BARDELLA AGRESSÉ, LE PRÉFET POINTÉ DU DOIGT"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-00085",
+    "date_local": "2026-12-04",
+    "first_seen": "2026-12-04T09:20:16+01:00",
+    "last_seen": "2026-12-04T09:20:16+01:00",
+    "sample_count": 1,
+    "ticker_text": "",
+    "subject_surtitre": "",
+    "subject_title": "J. BARDELLA AGRESSÉ, LE PRÉFET POINTÉ DU DOIGT",
+    "show_name": "L'HEURE DES PROS",
+    "source_id": "x3b68jn",
+    "primary_theme": "Politique & Partis",
+    "orientation": "neutre",
+    "axis_score": 15,
+    "parties": [
+      {
+        "party_id": "RN_DROITE_ID",
+        "party_name": "RN, Identité-Libertés & Droite identitaire",
+        "party_short": "RN / Droite identitaire",
+        "stance": "Neutre / Factuel",
+        "reason": "Mention factuelle dans le fil d'information ou le titre.",
+        "hour": "09h",
+        "excerpt": "J. BARDELLA AGRESSÉ, LE PRÉFET POINTÉ DU DOIGT"
+      }
+    ]
+  },
+  {
     "id": "2026-12-03-00084",
     "date_local": "2026-12-03",
     "first_seen": "2026-12-03T14:18:46+01:00",

@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 84,
-  "subject_banners_count": 71,
-  "ticker_banners_count": 75,
+  "total_unique_banners": 86,
+  "subject_banners_count": 73,
+  "ticker_banners_count": 76,
   "capture_metrics": {
-    "total_frames_checked": 290,
-    "accepted_frames": 205,
+    "total_frames_checked": 292,
+    "accepted_frames": 207,
     "rejected_ads_or_jingles": 85,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 69,
@@ -12,61 +12,61 @@
       "no_cnews_banner_bar": 12,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-03T14:18:46.000+0100",
+    "last_run_at": "2026-12-04T09:20:19.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 42,
-    "label": "Centre-droit modéré",
+    "score": 56,
+    "label": "Droite conservatrice et sécuritaire",
     "right_themes_pct": 51,
     "neutral_themes_pct": 37,
     "left_themes_pct": 12,
-    "methodology": "Indice calculé de manière impartiale sur 84 bandeaux distincts (205 échantillons pondérés par leur durée à l'antenne) : 51% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 37% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
-    "deterministic_score": 44,
-    "ai_score": 40,
-    "ai_justification": "L'analyse des bandeaux montre un traitement factuel centré sur l'actualité économique et internationale, sans les thématiques identitaires ou sécuritaires habituelles de la chaîne. La citation d'Emmanuel Macron concernant l'emploi des jeunes et l'IA reflète une mise en avant institutionnelle neutre.",
-    "ai_parties_study": "La France Insoumise et les partis de gauche ne sont pas mentionnés dans ces extraits. Le Gouvernement est abordé à 14:18 de manière neutre à travers une déclaration d'Emmanuel Macron sur l'intelligence artificielle et l'emploi des jeunes, sans critique ni panégyrique."
+    "methodology": "Indice calculé de manière impartiale sur 86 bandeaux distincts (207 échantillons pondérés par leur durée à l'antenne) : 51% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 37% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "deterministic_score": 43,
+    "ai_score": 70,
+    "ai_justification": "Le choix des sujets observés à 09:20 relève d'un agenda centré sur la sécurité et la régulation migratoire, thèmes clés de la droite et du Rassemblement National. Le cadrage met en avant l'agression d'un responsable politique du RN tout en remettant en cause l'action de l'État via le préfet, complété par un chiffre soulignant une préoccupation populaire sur l'immigration.",
+    "ai_parties_study": "À 09:20:16 et 09:20:19, le traitement concerne principalement le Rassemblement National via l'évocation de Jordan Bardella sous un angle victimique et sécuritaire. La France Insoumise et la Gauche ne sont pas mentionnées dans cet extrait, tandis que le Gouvernement et ses représentants (le préfet) sont implicitement questionnés quant à l'efficacité de la protection assurée."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 11,
-      "weighted_share_pct": 33.7,
+      "weighted_share_pct": 33.3,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
-      "unique_banners": 18,
-      "weighted_share_pct": 19.5,
+      "unique_banners": 20,
+      "weighted_share_pct": 20.3,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 22,
-      "weighted_share_pct": 14.1,
+      "weighted_share_pct": 14.0,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 4,
-      "weighted_share_pct": 12.2,
+      "weighted_share_pct": 12.1,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 17,
-      "weighted_share_pct": 11.2,
+      "weighted_share_pct": 11.1,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 10,
-      "weighted_share_pct": 5.9,
+      "weighted_share_pct": 5.8,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -350,15 +350,15 @@
       "party_name": "RN, Identité-Libertés & Droite identitaire",
       "party_short": "RN / Droite identitaire",
       "color": "#1e293b",
-      "total_mentions": 8,
-      "weighted_occurrences": 57,
+      "total_mentions": 10,
+      "weighted_occurrences": 59,
       "critique_count": 0,
-      "neutre_count": 4,
+      "neutre_count": 6,
       "tribune_count": 4,
       "active_hours": [
         "00h (1)",
         "08h (1)",
-        "09h (1)",
+        "09h (3)",
         "16h (1)",
         "19h (4)"
       ],
@@ -403,6 +403,13 @@
           "hour": "00h",
           "stance": "Neutre / Factuel",
           "excerpt": "POUTIQUE «Je pense qu'il faut supprimer l'Arcom» (Éric Zemmour sur CNEWS).",
+          "reason": "Mention factuelle dans le fil d'information ou le titre."
+        },
+        {
+          "time": "09:20",
+          "hour": "09h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "J. BARDELLA AGRESSÉ, LE PRÉFET POINTÉ DU DOIGT",
           "reason": "Mention factuelle dans le fil d'information ou le titre."
         }
       ]
@@ -550,7 +557,7 @@
       "GAUCHE": 0,
       "GOUV": 0,
       "LR": 0,
-      "RN_DROITE_ID": 1,
+      "RN_DROITE_ID": 3,
       "critiques": {
         "LFI": 0,
         "GAUCHE": 0,
@@ -1139,6 +1146,24 @@
       "stance": "Neutre / Factuel",
       "excerpt": "IA E. Macron appelle les entreprises à adopter L'IA en continuant à recruter des jeunes, renoncer à leur embauche serait «une énorme erreur».",
       "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "09:20",
+      "hour": "09h",
+      "party_id": "RN_DROITE_ID",
+      "party_short": "RN / Droite identitaire",
+      "stance": "Neutre / Factuel",
+      "excerpt": "J. BARDELLA AGRESSÉ, LE PRÉFET POINTÉ DU DOIGT",
+      "reason": "Mention factuelle dans le fil d'information ou le titre."
+    },
+    {
+      "time": "09:20",
+      "hour": "09h",
+      "party_id": "RN_DROITE_ID",
+      "party_short": "RN / Droite identitaire",
+      "stance": "Neutre / Factuel",
+      "excerpt": "J. BARDELLA AGRESSÉ, LE PRÉFET POINTÉ DU DOIGT",
+      "reason": "Mention factuelle dans le fil d'information ou le titre."
     }
   ],
   "hourly_distribution": [
@@ -1180,7 +1205,7 @@
     },
     {
       "hour": "09h",
-      "count": 3
+      "count": 5
     },
     {
       "hour": "10h",
@@ -1331,6 +1356,10 @@
     {
       "date": "2026-12-03",
       "count": 2
+    },
+    {
+      "date": "2026-12-04",
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1383,9 +1412,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-03T23:12:10+01:00",
+  "updated_at": "2026-12-04T09:20:37+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 70,
+      "label_positionnement": "Droite conservatrice et sécuritaire",
+      "justification_impartiale": "Le choix des sujets observés à 09:20 relève d'un agenda centré sur la sécurité et la régulation migratoire, thèmes clés de la droite et du Rassemblement National. Le cadrage met en avant l'agression d'un responsable politique du RN tout en remettant en cause l'action de l'État via le préfet, complété par un chiffre soulignant une préoccupation populaire sur l'immigration.",
+      "etude_lfi_et_partis": "À 09:20:16 et 09:20:19, le traitement concerne principalement le Rassemblement National via l'évocation de Jordan Bardella sous un angle victimique et sécuritaire. La France Insoumise et la Gauche ne sont pas mentionnées dans cet extrait, tandis que le Gouvernement et ses représentants (le préfet) sont implicitement questionnés quant à l'efficacité de la protection assurée.",
+      "resume_journee": "Les séquences analysées mettent l'accent sur l'insécurité touchant les personnalités politiques à la suite de l'agression de Jordan Bardella. En parallèle, le fil d'information insiste sur la thématique du contrôle de l'immigration en citant des statistiques sur l'opinion publique.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et ordre public",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "agressé",
+            "Bardella",
+            "préfet"
+          ]
+        },
+        {
+          "theme": "Immigration et contrôle des flux",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "flux migratoires",
+            "reprise du contrôle",
+            "Français"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Mise en cause du préfet suite à l'agression de Jordan Bardella (09:20:16)",
+        "Citation de Ch. Rodwell (Europe 1/CNews) affirmant que 80% des Français demandent le contrôle des flux migratoires (09:20:19)"
+      ],
+      "observation_editoriale": "La juxtaposition simultanée du débat sur l'agression d'un chef de parti de droite et d'une alerte en fil info sur l'immigration traduit une hiérarchisation de l'information alignée sur les thématiques régaliennes.",
+      "date": "2026-12-04 09:20",
+      "day_only": "2026-12-04",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-04-00086",
+      "generated_at": "2026-12-04T09:20:37+01:00"
+    },
     {
       "score_axe_politique": 40,
       "label_positionnement": "Centre-droit modéré",
@@ -3404,54 +3473,6 @@
       "banners_analyzed": 4,
       "last_banner_id": "2026-11-17-00043",
       "generated_at": "2026-11-18T05:37:43+01:00"
-    },
-    {
-      "score_axe_politique": 65,
-      "label_positionnement": "Droite à droite radicale",
-      "justification_impartiale": "L'analyse des bandeaux montre une surreprésentation des thématiques liées à l'insécurité, au fait divers dramatique et aux critiques culturelles ciblant le progressisme (« wokisme »). Les formulations et le choix des sujets privilégient un prisme sécuritaire et sociétal ancré à droite.",
-      "etude_lfi_et_partis": "La France Insoumise (LFI) et les partis de gauche ne font l'objet d'aucune mention directe dans ces extraits, l'antenne se concentrant sur des sujets sociétaux, culturels et sécuritaires. Les acteurs politiques traditionnels sont peu mis en avant, au profit de débats sur les mœurs et la sécurité.",
-      "resume_journee": "L'antenne a alterné entre faits divers judiciaires lourds, enjeux économiques autour du pouvoir d'achat en vue de l'élection présidentielle, et débats culturels axés sur la critique des dérives du wokisme. Des sujets internationaux majeurs comme la guerre en Ukraine et les tensions au Moyen-Orient ont également rythmé le fil d'actualité.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et faits divers",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "prison",
-            "menaces sécuritaires",
-            "lycée"
-          ]
-        },
-        {
-          "theme": "Économie et pouvoir d'achat",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "vie chère",
-            "présidentielle"
-          ]
-        },
-        {
-          "theme": "Débat culturel et sociétal",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "wokisme",
-            "dérision"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Procès suite au drame de l'A10 avec une réquisition de 20 ans de réclusion.",
-        "Débat sur le wokisme à travers la formule humoristique « Monsieur Konass »."
-      ],
-      "observation_editoriale": "La hiérarchie de l'information accorde une place importante aux sujets sociétaux clivants et aux faits divers à forte charge émotionnelle, illustrant une stratégie d'agenda-setting centrée sur les préoccupations identitaires et sécuritaires.",
-      "date": "2026-11-17 18:53",
-      "day_only": "2026-11-17",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 4,
-      "last_banner_id": "2026-11-17-00043",
-      "generated_at": "2026-11-17T18:53:42+01:00"
     }
   ]
 }
