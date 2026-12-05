@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 42,
-    "label": "Centre-droit / Droite institutionnelle",
+    "score": 22,
+    "label": "Centre / Neutre institutionnel",
     "right_themes_pct": 50,
     "neutral_themes_pct": 38,
     "left_themes_pct": 12,
     "methodology": "Indice calculé de manière impartiale sur 89 bandeaux distincts (210 échantillons pondérés par leur durée à l'antenne) : 50% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 38% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 43,
-    "ai_score": 40,
-    "ai_justification": "Le choix du sujet principal met l'accent sur l'action régalienne du gouvernement et les forces de l'ordre (déplacement du ministre de l'Intérieur en commissariat). Les bandeaux secondaires couvrent la finance et l'économie internationale de manière purement factuelle, orientant le curseur vers une droite institutionnelle et sécuritaire.",
-    "ai_parties_study": "À 00h58, ni La France Insoumise (LFI), ni les partis de gauche ou de l'opposition de droite ne sont abordés dans les bandeaux capturés. L'antenne se consacre exclusivement à la couverture institutionnelle de l'exécutif (ministère de l'Intérieur) sur un ton informatif et factuel."
+    "ai_score": 0,
+    "ai_justification": "L'échantillon analysé se compose exclusivement du suivi institutionnel d'un déplacement officiel du ministre de l'Intérieur dans un commissariat et d'annonces économiques internationales dans le fil d'information. Les formulations adoptent un ton descriptif et factuel sans adjectif polarisant ni cadrage orienté.",
+    "ai_parties_study": "Dans les deux bandeaux répertoriés (entre 00:58:01 et 00:58:04), aucune mention n'est faite de La France Insoumise, de la gauche parlementaire ou des partis d'opposition (RN/Droite). Seul le gouvernement est représenté à travers la couverture factuelle d'un déplacement officiel du ministre de l'Intérieur, Laurent Nuñez, sans commentaire éditorial ni controverse partisane."
   },
   "themes_breakdown": [
     {
@@ -1475,9 +1475,51 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-05T00:58:22+01:00",
+  "updated_at": "2026-12-05T05:35:02+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 0,
+      "label_positionnement": "Centre / Neutre institutionnel",
+      "justification_impartiale": "L'échantillon analysé se compose exclusivement du suivi institutionnel d'un déplacement officiel du ministre de l'Intérieur dans un commissariat et d'annonces économiques internationales dans le fil d'information. Les formulations adoptent un ton descriptif et factuel sans adjectif polarisant ni cadrage orienté.",
+      "etude_lfi_et_partis": "Dans les deux bandeaux répertoriés (entre 00:58:01 et 00:58:04), aucune mention n'est faite de La France Insoumise, de la gauche parlementaire ou des partis d'opposition (RN/Droite). Seul le gouvernement est représenté à travers la couverture factuelle d'un déplacement officiel du ministre de l'Intérieur, Laurent Nuñez, sans commentaire éditorial ni controverse partisane.",
+      "resume_journee": "La séquence observée est dominée par l'actualité sécuritaire et institutionnelle avec la visite du ministre de l'Intérieur dans un commissariat de Seine-et-Marne. En parallèle, le bandeau déroulant rapporte des faits économiques internationaux relatifs à la gouvernance financière et aux marchés de cryptomonnaies.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité / Vie institutionnelle",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Laurent Nuñez",
+            "ministre de l'Intérieur",
+            "commissariat",
+            "Melun"
+          ]
+        },
+        {
+          "theme": "Économie internationale",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Christine Lagarde",
+            "Forum Économique mondial",
+            "cryptomonnaies",
+            "bitcoin"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Visite ministérielle de Laurent Nuñez au commissariat de Melun",
+        "Élection de Christine Lagarde à la présidence de la fondation du Forum Économique mondial"
+      ],
+      "observation_editoriale": "Le cadrage repose sur une hiérarchie classique de l'information institutionnelle en plateau principal (déplacement ministériel lié à l'ordre public) complétée par un flux continu de dépêches économiques internationales factuelles.",
+      "date": "2026-12-05 05:35",
+      "day_only": "2026-12-05",
+      "model_used": "gemini-3.8-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-05-00089",
+      "generated_at": "2026-12-05T05:35:02+01:00"
+    },
     {
       "score_axe_politique": 40,
       "label_positionnement": "Centre-droit / Droite institutionnelle",
@@ -3490,57 +3532,6 @@
       "banners_analyzed": 4,
       "last_banner_id": "2026-11-19-00048",
       "generated_at": "2026-11-19T14:48:36+01:00"
-    },
-    {
-      "score_axe_politique": 55,
-      "label_positionnement": "Droite sécuritaire",
-      "justification_impartiale": "L'analyse des bandeaux met en avant des thématiques sécuritaires à travers l'invitation d'un représentant syndical policier et le traitement de manifestations, tout en abordant les tractations à gauche sous un angle potentiellement critique. Le choix des sujets privilégie l'ordre public et les dynamiques politiques polarisantes.",
-      "etude_lfi_et_partis": "À 05:26, le fil info mentionne La France Insoumise (LFI) et Jean-Luc Mélenchon via une citation de Marine Tondelier se disant 'prête' à une coalition, un sujet abordé de manière factuelle mais soulignant les alliances à gauche. Les forces de police et leurs syndicats ont une tribune directe via Fabien Vanhemelryck (Alliance Police Nationale).",
-      "resume_journee": "La matinale aborde principalement le mécontentement des forces de l'ordre suite à une manifestation à Beauvau, ainsi que les actualités géopolitiques internationales et les recompositions politiques à gauche en vue d'une coalition autour de Jean-Luc Mélenchon.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et Forces de l'ordre",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "policiers",
-            "colère",
-            "manifestation",
-            "Alliance Police"
-          ]
-        },
-        {
-          "theme": "Vie politique et alliances à gauche",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "coalition",
-            "Mélenchon",
-            "Tondelier"
-          ]
-        },
-        {
-          "theme": "International et géopolitique",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Ukraine",
-            "Crimée",
-            "Russie"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Manifestation des policiers en colère devant le ministère de l'Intérieur à Beauvau avec l'intervention de Fabien Vanhemelryck.",
-        "Mention d'une coalition potentielle autour de la candidature de Jean-Luc Mélenchon évoquée par Marine Tondelier."
-      ],
-      "observation_editoriale": "La hiérarchie de l'information accorde une place importante aux problématiques régaliennes et sécuritaires en début de tranche, associées à un traitement des dynamiques de la gauche politique dans le fil d'actualité continu.",
-      "date": "2026-11-19 05:26",
-      "day_only": "2026-11-19",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-11-19-00046",
-      "generated_at": "2026-11-19T05:26:52+01:00"
     }
   ]
 }
