@@ -1,5 +1,57 @@
 [
   {
+    "id": "2026-12-05-00094",
+    "date_local": "2026-12-05",
+    "first_seen": "2026-12-05T23:49:58+01:00",
+    "last_seen": "2026-12-05T23:49:58+01:00",
+    "sample_count": 1,
+    "ticker_text": "FORMULE1 Le pilote francais Isack Hadjar (Red Bull) s'élancera ce dimanche en pole position du Grand Prix d'Abou Dhabi.",
+    "subject_surtitre": "JEAN-LUC MÉLENCHON CANDIDAT LFI À L'ÉLECTION PRÉSIDENTIELLE",
+    "subject_title": "\"UN ÉTAT D'ALERTE SOCIALE\"",
+    "show_name": "",
+    "source_id": "x3b68jn",
+    "primary_theme": "Politique & Partis",
+    "orientation": "neutre",
+    "axis_score": 40,
+    "parties": [
+      {
+        "party_id": "LFI",
+        "party_name": "La France Insoumise (LFI)",
+        "party_short": "LFI (France Insoumise)",
+        "stance": "Critique / Polémique",
+        "reason": "Citation ironique ou angle critique sur la candidature / les prises de position de LFI.",
+        "hour": "23h",
+        "excerpt": "JEAN-LUC MÉLENCHON CANDIDAT LFI À L'ÉLECTION PRÉSIDENTIELLE — \"UN ÉTAT D'ALERTE SOCIALE\""
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-00093",
+    "date_local": "2026-12-05",
+    "first_seen": "2026-12-05T23:49:55+01:00",
+    "last_seen": "2026-12-05T23:49:55+01:00",
+    "sample_count": 1,
+    "ticker_text": "ETATS-UNIS L'exécution de Nidal Hasan est «un acte de justice rendu aux 13 victimes» selon Donald Trump.",
+    "subject_surtitre": "JEAN-LUC MÉLENCHON CANDIDAT LFI À L'ÉLECTION PRÉSIDENTIELLE",
+    "subject_title": "\"UN ÉTAT D'ALERTE SOCIALE\"",
+    "show_name": "",
+    "source_id": "x3b68jn",
+    "primary_theme": "Politique & Partis",
+    "orientation": "neutre",
+    "axis_score": 40,
+    "parties": [
+      {
+        "party_id": "LFI",
+        "party_name": "La France Insoumise (LFI)",
+        "party_short": "LFI (France Insoumise)",
+        "stance": "Critique / Polémique",
+        "reason": "Citation ironique ou angle critique sur la candidature / les prises de position de LFI.",
+        "hour": "23h",
+        "excerpt": "JEAN-LUC MÉLENCHON CANDIDAT LFI À L'ÉLECTION PRÉSIDENTIELLE — \"UN ÉTAT D'ALERTE SOCIALE\""
+      }
+    ]
+  },
+  {
     "id": "2026-12-05-00092",
     "date_local": "2026-12-05",
     "first_seen": "2026-12-05T17:33:07+01:00",

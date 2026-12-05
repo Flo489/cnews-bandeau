@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 92,
-  "subject_banners_count": 79,
-  "ticker_banners_count": 82,
+  "total_unique_banners": 94,
+  "subject_banners_count": 81,
+  "ticker_banners_count": 84,
   "capture_metrics": {
-    "total_frames_checked": 299,
-    "accepted_frames": 214,
+    "total_frames_checked": 301,
+    "accepted_frames": 216,
     "rejected_ads_or_jingles": 85,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 69,
@@ -12,54 +12,54 @@
       "no_cnews_banner_bar": 12,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-05T17:33:07.000+0100",
+    "last_run_at": "2026-12-05T23:49:58.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 54,
-    "label": "Droite à droite radicale",
-    "right_themes_pct": 50,
-    "neutral_themes_pct": 38,
+    "score": 44,
+    "label": "Centre-droit à droite sécuritaire et éditoriale",
+    "right_themes_pct": 49,
+    "neutral_themes_pct": 39,
     "left_themes_pct": 12,
-    "methodology": "Indice calculé de manière impartiale sur 92 bandeaux distincts (214 échantillons pondérés par leur durée à l'antenne) : 50% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 38% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 94 bandeaux distincts (216 échantillons pondérés par leur durée à l'antenne) : 49% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 39% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 42,
-    "ai_score": 65,
-    "ai_justification": "L'agenda éditorial privilégie les questions sécuritaires et régaliennes (visite du ministre de l'Intérieur, interrogations sur la sécurité lors des banquets) ainsi que l'auto-référencement sur la défense de la chaîne par des acteurs médiatiques. Le cadrage dramatisé de certains faits divers et débats renforce ce positionnement.",
-    "ai_parties_study": "Aucune mention directe ni critique explicite de La France Insoumise ou de Jean-Luc Mélenchon dans ces extraits précis. Le gouvernement est représenté par la figure régalienne du ministre de l'Intérieur (Laurent Nuñez) à travers un traitement institutionnel à 00:58."
+    "ai_score": 45,
+    "ai_justification": "Le traitement des thèmes fait la part belle aux sujets sécuritaires et d'ordre public (visite du ministre de l'Intérieur en commissariat, sécurité lors des rassemblements festifs) combinés à une séquence d'auto-défense médiale (soutien d'un cofondateur de RSF à la chaîne). L'opposition de gauche est représentée en fin de soirée avec une citation directe de Jean-Luc Mélenchon sans altération ni ironie explicite sur le bandeau.",
+    "ai_parties_study": "Le gouvernement est traité de façon factuelle et institutionnelle en début de journée (00h58, visite de Laurent Nuñez en commissariat). La France Insoumise et Jean-Luc Mélenchon sont abordés en fin de soirée (23h49) en lui attribuant directement la parole (« Un état d'alerte sociale »), avec un ton neutre de reprise de citation. La droite et le gouvernement bénéficient d'une visibilité axée sur l'action républicaine et la sécurité publique."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 11,
-      "weighted_share_pct": 32.2,
+      "weighted_share_pct": 31.9,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
-      "unique_banners": 21,
-      "weighted_share_pct": 20.1,
+      "unique_banners": 23,
+      "weighted_share_pct": 20.8,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 23,
-      "weighted_share_pct": 14.0,
+      "weighted_share_pct": 13.9,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 20,
-      "weighted_share_pct": 12.1,
+      "weighted_share_pct": 12.0,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 4,
-      "weighted_share_pct": 11.7,
+      "weighted_share_pct": 11.6,
       "color": "#2563eb",
       "orientation": "gauche"
     },
@@ -73,7 +73,7 @@
     {
       "theme": "Économie, Fiscalité & Carburants",
       "unique_banners": 2,
-      "weighted_share_pct": 3.3,
+      "weighted_share_pct": 3.2,
       "color": "#d97706",
       "orientation": "droite"
     }
@@ -84,9 +84,9 @@
       "party_name": "La France Insoumise (LFI)",
       "party_short": "LFI (France Insoumise)",
       "color": "#c2410c",
-      "total_mentions": 7,
-      "weighted_occurrences": 11,
-      "critique_count": 1,
+      "total_mentions": 9,
+      "weighted_occurrences": 13,
+      "critique_count": 3,
       "neutre_count": 6,
       "tribune_count": 0,
       "active_hours": [
@@ -94,7 +94,7 @@
         "05h (1)",
         "11h (2)",
         "20h (2)",
-        "23h (1)"
+        "23h (3)"
       ],
       "excerpts": [
         {
@@ -145,6 +145,13 @@
           "stance": "Neutre / Factuel",
           "excerpt": "ME VINCENT BRENGARTH AVOCAT DE RIMA HASSAN — APOLOGIE DU TERRORISME : R. HASSAN JUGÉE COUPABLE",
           "reason": "Mention factuelle dans le fil d'information ou le titre."
+        },
+        {
+          "time": "23:49",
+          "hour": "23h",
+          "stance": "Critique / Polémique",
+          "excerpt": "JEAN-LUC MÉLENCHON CANDIDAT LFI À L'ÉLECTION PRÉSIDENTIELLE — \"UN ÉTAT D'ALERTE SOCIALE\"",
+          "reason": "Citation ironique ou angle critique sur la candidature / les prises de position de LFI."
         }
       ]
     },
@@ -786,13 +793,13 @@
     },
     {
       "hour": "23h",
-      "LFI": 1,
+      "LFI": 3,
       "GAUCHE": 1,
       "GOUV": 0,
       "LR": 0,
       "RN_DROITE_ID": 0,
       "critiques": {
-        "LFI": 0,
+        "LFI": 2,
         "GAUCHE": 0,
         "GOUV": 0,
         "LR": 0,
@@ -1223,6 +1230,24 @@
       "stance": "Neutre / Factuel",
       "excerpt": "LAURENT NUNEZ MINISTRE DE L'INTÉRIEUR — L. NUNEZ EN VISITE DANS UN COMMISSARIAT DE MELUN",
       "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "23:49",
+      "hour": "23h",
+      "party_id": "LFI",
+      "party_short": "LFI (France Insoumise)",
+      "stance": "Critique / Polémique",
+      "excerpt": "JEAN-LUC MÉLENCHON CANDIDAT LFI À L'ÉLECTION PRÉSIDENTIELLE — \"UN ÉTAT D'ALERTE SOCIALE\"",
+      "reason": "Citation ironique ou angle critique sur la candidature / les prises de position de LFI."
+    },
+    {
+      "time": "23:49",
+      "hour": "23h",
+      "party_id": "LFI",
+      "party_short": "LFI (France Insoumise)",
+      "stance": "Critique / Polémique",
+      "excerpt": "JEAN-LUC MÉLENCHON CANDIDAT LFI À L'ÉLECTION PRÉSIDENTIELLE — \"UN ÉTAT D'ALERTE SOCIALE\"",
+      "reason": "Citation ironique ou angle critique sur la candidature / les prises de position de LFI."
     }
   ],
   "hourly_distribution": [
@@ -1320,7 +1345,7 @@
     },
     {
       "hour": "23h",
-      "count": 4
+      "count": 6
     }
   ],
   "daily_counts": [
@@ -1422,7 +1447,7 @@
     },
     {
       "date": "2026-12-05",
-      "count": 5
+      "count": 7
     }
   ],
   "top_keywords": [
@@ -1475,9 +1500,61 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-05T17:33:24+01:00",
+  "updated_at": "2026-12-05T23:50:20+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 45,
+      "label_positionnement": "Centre-droit à droite sécuritaire et éditoriale",
+      "justification_impartiale": "Le traitement des thèmes fait la part belle aux sujets sécuritaires et d'ordre public (visite du ministre de l'Intérieur en commissariat, sécurité lors des rassemblements festifs) combinés à une séquence d'auto-défense médiale (soutien d'un cofondateur de RSF à la chaîne). L'opposition de gauche est représentée en fin de soirée avec une citation directe de Jean-Luc Mélenchon sans altération ni ironie explicite sur le bandeau.",
+      "etude_lfi_et_partis": "Le gouvernement est traité de façon factuelle et institutionnelle en début de journée (00h58, visite de Laurent Nuñez en commissariat). La France Insoumise et Jean-Luc Mélenchon sont abordés en fin de soirée (23h49) en lui attribuant directement la parole (« Un état d'alerte sociale »), avec un ton neutre de reprise de citation. La droite et le gouvernement bénéficient d'une visibilité axée sur l'action républicaine et la sécurité publique.",
+      "resume_journee": "La journée d'information s'articule autour des questions d'ordre public et de sécurité intérieure, illustrées par la visite du ministre de l'Intérieur et un débat sur la tranquillité publique. L'antenne consacre également une séquence aux libertés de la presse en relayant un soutien envers CNews, avant d'aborder les revendications sociales portées par Jean-Luc Mélenchon en fin de soirée.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et Ordre Public",
+          "occurrences": 4,
+          "orientation": "droite",
+          "mots_cles": [
+            "commissariat",
+            "Laurent Nuñez",
+            "homicide",
+            "faire la fête en paix"
+          ]
+        },
+        {
+          "theme": "Médias et Liberté d'expression",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "RSF",
+            "défense de CNews"
+          ]
+        },
+        {
+          "theme": "Social et Opposition politique",
+          "occurrences": 2,
+          "orientation": "gauche",
+          "mots_cles": [
+            "Jean-Luc Mélenchon",
+            "LFI",
+            "alerte sociale"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Visite ministérielle de Laurent Nuñez dans un commissariat de Melun",
+        "Débat sécuritaire : 'Banquets : peut-on encore faire la fête en paix ?'",
+        "Intervention de Rémy Loury (RSF) prenant la défense de la chaîne CNews",
+        "Prise de parole de Jean-Luc Mélenchon invoquant 'un état d'alerte sociale'"
+      ],
+      "observation_editoriale": "La hiérarchie des sujets reflète une orientation prioritaire vers la sécurité et la tranquillité publique en journée, tout en maintenant une ouverture pluraliste le soir avec le relais explicite des positions de La France Insoumise.",
+      "date": "2026-12-05 23:50",
+      "day_only": "2026-12-05",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 7,
+      "last_banner_id": "2026-12-05-00094",
+      "generated_at": "2026-12-05T23:50:20+01:00"
+    },
     {
       "score_axe_politique": 65,
       "label_positionnement": "Droite à droite radicale",
@@ -3501,47 +3578,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-20-00050",
       "generated_at": "2026-11-20T12:10:43+01:00"
-    },
-    {
-      "score_axe_politique": 60,
-      "label_positionnement": "Droite conservatrice",
-      "justification_impartiale": "Le choix des sujets privilégie les thématiques sécuritaires (policiers blessés) et met l'accent sur les divisions de la gauche liées à Jean-Luc Mélenchon. Ce cadrage, combinant fait divers/sécurité et traitement critique des aliances de gauche, est caractéristique d'une ligne éditoriale orientée à droite.",
-      "etude_lfi_et_partis": "À 03:54, La France Insoumise et Jean-Luc Mélenchon sont cités de manière indirecte via le fil info, qui rapporte la démission de Yannick Jadot des Écologistes en protestation contre la main tendue de Marine Tondelier à LFI, soulignant les tensions et rejets suscités par le parti insoumis à gauche.",
-      "resume_journee": "L'actualité traitée est axée sur des violences subies par les forces de l'ordre lors d'un événement à Goussainville. Sur le plan politique, le fil d'information met en lumière les répercussions et divergences internes chez Les Écologistes face à La France Insoumise.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et forces de l'ordre",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "policiers blessés",
-            "Goussainville",
-            "faits divers"
-          ]
-        },
-        {
-          "theme": "Recompositions politiques à gauche",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "Jadot",
-            "Mélenchon",
-            "Écologistes",
-            "divisions"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Des policiers blessés à Goussainville (Val-d'Oise)",
-        "Yannick Jadot quitte Les Écologistes en raison d'un rapprochement avec Jean-Luc Mélenchon"
-      ],
-      "observation_editoriale": "Le sujet principal du plateau est consacré à une atteinte aux forces de l'ordre (sécurité), tandis que l'actualité politique est traitée en fil défilant sous l'angle du conflit d'alliances à gauche.",
-      "date": "2026-11-20 05:07",
-      "day_only": "2026-11-20",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-11-20-00049",
-      "generated_at": "2026-11-20T05:07:53+01:00"
     }
   ]
 }
