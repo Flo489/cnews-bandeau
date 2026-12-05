@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-05-00091",
+    "date_local": "2026-12-05",
+    "first_seen": "2026-12-05T08:28:58+01:00",
+    "last_seen": "2026-12-05T08:29:01+01:00",
+    "sample_count": 2,
+    "ticker_text": "ETATS-UNIS Le patron de Nvidia, Jensen Huang, témoignera à nouveau devant le Congrès le 10 décembre, à huis clos.",
+    "subject_surtitre": "",
+    "subject_title": "BANQUETS : PEUT-ON ENCORE FAIRE LA FÊTE EN PAIX?",
+    "show_name": "LA MATINALE WEEK-END",
+    "source_id": "x3b68jn",
+    "primary_theme": "International & Géopolitique",
+    "orientation": "neutre",
+    "axis_score": 5,
+    "parties": []
+  },
+  {
+    "id": "2026-12-05-00090",
+    "date_local": "2026-12-05",
+    "first_seen": "2026-12-05T08:28:55+01:00",
+    "last_seen": "2026-12-05T08:28:55+01:00",
+    "sample_count": 1,
+    "ticker_text": "HOMICIDE Un homme d'une vingtaine d'années a été mortellement it blessé par balle vendredi après-midi à Marseille (préfecture de police).",
+    "subject_surtitre": "",
+    "subject_title": "BANQUETS : PEUT-ON ENCORE FAIRE LA FÊTE EN PAIX?",
+    "show_name": "LA MATINALE WEEK-END",
+    "source_id": "x3b68jn",
+    "primary_theme": "Sécurité, Justice & Ordre public",
+    "orientation": "droite",
+    "axis_score": 65,
+    "parties": []
+  },
+  {
     "id": "2026-12-05-00089",
     "date_local": "2026-12-05",
     "first_seen": "2026-12-05T00:58:04+01:00",
