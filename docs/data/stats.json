@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 91,
-  "subject_banners_count": 78,
-  "ticker_banners_count": 81,
+  "total_unique_banners": 92,
+  "subject_banners_count": 79,
+  "ticker_banners_count": 82,
   "capture_metrics": {
-    "total_frames_checked": 298,
-    "accepted_frames": 213,
+    "total_frames_checked": 299,
+    "accepted_frames": 214,
     "rejected_ads_or_jingles": 85,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 69,
@@ -12,42 +12,49 @@
       "no_cnews_banner_bar": 12,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-05T08:29:01.000+0100",
+    "last_run_at": "2026-12-05T17:33:07.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 52,
-    "label": "Droite (orientation sécurité et ordre public)",
+    "score": 54,
+    "label": "Droite à droite radicale",
     "right_themes_pct": 50,
     "neutral_themes_pct": 38,
     "left_themes_pct": 12,
-    "methodology": "Indice calculé de manière impartiale sur 91 bandeaux distincts (213 échantillons pondérés par leur durée à l'antenne) : 50% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 38% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
-    "deterministic_score": 43,
-    "ai_score": 60,
-    "ai_justification": "Le choix de l'agenda met fortement l'accent sur les thématiques régaliennes et la sécurité (visite d'un ministre dans un commissariat, homicide à Marseille, interrogation sur la sécurité des banquets). Le cadrage du débat ('peut-on encore faire la fête en paix ?') s'inscrit dans un registre d'inquiétude sécuritaire caractéristique d'une ligne éditoriale conservatrice.",
-    "ai_parties_study": "Aucune mention explicite de La France Insoumise (LFI), de la Gauche ou du Rassemblement National n'est présente dans cet extrait. Le Gouvernement est abordé sous un angle institutionnel et régalien à 00:58 à travers le suivi factuel du déplacement du ministre de l'Intérieur Laurent Nuñez dans un commissariat."
+    "methodology": "Indice calculé de manière impartiale sur 92 bandeaux distincts (214 échantillons pondérés par leur durée à l'antenne) : 50% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 38% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "deterministic_score": 42,
+    "ai_score": 65,
+    "ai_justification": "L'agenda éditorial privilégie les questions sécuritaires et régaliennes (visite du ministre de l'Intérieur, interrogations sur la sécurité lors des banquets) ainsi que l'auto-référencement sur la défense de la chaîne par des acteurs médiatiques. Le cadrage dramatisé de certains faits divers et débats renforce ce positionnement.",
+    "ai_parties_study": "Aucune mention directe ni critique explicite de La France Insoumise ou de Jean-Luc Mélenchon dans ces extraits précis. Le gouvernement est représenté par la figure régalienne du ministre de l'Intérieur (Laurent Nuñez) à travers un traitement institutionnel à 00:58."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 11,
-      "weighted_share_pct": 32.4,
+      "weighted_share_pct": 32.2,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 21,
-      "weighted_share_pct": 20.2,
+      "weighted_share_pct": 20.1,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 23,
-      "weighted_share_pct": 14.1,
+      "weighted_share_pct": 14.0,
       "color": "#dc2626",
       "orientation": "droite"
+    },
+    {
+      "theme": "Actualité générale & Société",
+      "unique_banners": 20,
+      "weighted_share_pct": 12.1,
+      "color": "#64748b",
+      "orientation": "neutre"
     },
     {
       "theme": "Social, Éducation & Services publics",
@@ -57,16 +64,9 @@
       "orientation": "gauche"
     },
     {
-      "theme": "Actualité générale & Société",
-      "unique_banners": 19,
-      "weighted_share_pct": 11.7,
-      "color": "#64748b",
-      "orientation": "neutre"
-    },
-    {
       "theme": "International & Géopolitique",
       "unique_banners": 11,
-      "weighted_share_pct": 6.6,
+      "weighted_share_pct": 6.5,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -1296,7 +1296,7 @@
     },
     {
       "hour": "17h",
-      "count": 2
+      "count": 3
     },
     {
       "hour": "18h",
@@ -1422,7 +1422,7 @@
     },
     {
       "date": "2026-12-05",
-      "count": 4
+      "count": 5
     }
   ],
   "top_keywords": [
@@ -1475,9 +1475,61 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-05T08:29:24+01:00",
+  "updated_at": "2026-12-05T17:33:24+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 65,
+      "label_positionnement": "Droite à droite radicale",
+      "justification_impartiale": "L'agenda éditorial privilégie les questions sécuritaires et régaliennes (visite du ministre de l'Intérieur, interrogations sur la sécurité lors des banquets) ainsi que l'auto-référencement sur la défense de la chaîne par des acteurs médiatiques. Le cadrage dramatisé de certains faits divers et débats renforce ce positionnement.",
+      "etude_lfi_et_partis": "Aucune mention directe ni critique explicite de La France Insoumise ou de Jean-Luc Mélenchon dans ces extraits précis. Le gouvernement est représenté par la figure régalienne du ministre de l'Intérieur (Laurent Nuñez) à travers un traitement institutionnel à 00:58.",
+      "resume_journee": "La journée télévisuelle s'articule autour de l'actualité sécuritaire et régalienne (visite de Laurent Nuñez à Melun, faits divers à Marseille), de questions sociétales sur la sécurité des événements festifs et de la défense institutionnelle de la chaîne par RSF.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et Intérieur",
+          "occurrences": 3,
+          "orientation": "droite",
+          "mots_cles": [
+            "commissariat",
+            "ministre",
+            "homicide",
+            "banquets"
+          ]
+        },
+        {
+          "theme": "Médias et Libertés",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "RSF",
+            "CNews",
+            "défense"
+          ]
+        },
+        {
+          "theme": "Économie et International",
+          "occurrences": 3,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Forum Économique",
+            "bitcoin",
+            "Nvidia"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Visite du ministre de l'Intérieur Laurent Nuñez dans un commissariat de Melun",
+        "Débat sur la sécurité des banquets ('Peut-on encore faire la fête en paix ?')",
+        "Prise de position des cofondateurs de RSF pour la défense de CNews"
+      ],
+      "observation_editoriale": "La hiérarchisation de l'information accorde une place importante aux thématiques régaliennes et sécuritaires, complétées par des sujets d'actualité économique et des éléments d'auto-promotion concernant la ligne éditoriale de la chaîne.",
+      "date": "2026-12-05 17:33",
+      "day_only": "2026-12-05",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 5,
+      "last_banner_id": "2026-12-05-00092",
+      "generated_at": "2026-12-05T17:33:24+01:00"
+    },
     {
       "score_axe_politique": 60,
       "label_positionnement": "Droite (orientation sécurité et ordre public)",
@@ -3490,47 +3542,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-11-20-00049",
       "generated_at": "2026-11-20T05:07:53+01:00"
-    },
-    {
-      "score_axe_politique": 55,
-      "label_positionnement": "Droite (Sécurité & Focalisation sur les divisions de la Gauche)",
-      "justification_impartiale": "Le sujet principal en plateau traite d'un fait divers sécuritaire (policiers blessés), un thème privilégié par la droite. Le fil d'information met en avant les fractures internes de la gauche dues à la figure de Jean-Luc Mélenchon, ce qui correspond à un cadrage éditorial orienté à droite.",
-      "etude_lfi_et_partis": "À 03:54, le fil info rapporte le départ d'Yannick Jadot des Écologistes suite à la main tendue de Marine Tondelier à Jean-Luc Mélenchon (LFI). Le traitement souligne les tensions au sein de la gauche causées par la figure de Mélenchon, sans intervention directe du RN ou du Gouvernement dans ce bandeau.",
-      "resume_journee": "L'unique bandeau analysé traite en direct d'un incident sécuritaire avec des policiers blessés dans le Val-d'Oise. Le fil d'actualité fait état des démissions et désaccords stratégiques à gauche en vue des prochaines échéances politiques.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et forces de l'ordre",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "policiers",
-            "blessés",
-            "Goussainville"
-          ]
-        },
-        {
-          "theme": "Vie politique et divisions à gauche",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Jadot",
-            "Mélenchon",
-            "Écologistes",
-            "Tondelier"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Duplex à Goussainville : faits d'agression sur des policiers",
-        "Départ de Yannick Jadot d'EELV lié aux relations avec LFI"
-      ],
-      "observation_editoriale": "La juxtaposition d'un fait divers d'atteinte aux forces de l'ordre et d'une brève sur les fractures de la gauche illustre la double grille de lecture sécuritaire et politique de la chaîne.",
-      "date": "2026-11-20 03:54",
-      "day_only": "2026-11-20",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-11-20-00049",
-      "generated_at": "2026-11-20T03:54:39+01:00"
     }
   ]
 }
