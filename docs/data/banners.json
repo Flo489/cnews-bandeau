@@ -1,5 +1,47 @@
 [
   {
+    "id": "2026-12-06-00096",
+    "date_local": "2026-12-06",
+    "first_seen": "2026-12-06T04:39:07+01:00",
+    "last_seen": "2026-12-06T04:39:07+01:00",
+    "sample_count": 1,
+    "ticker_text": "ETATS-UNIS Nidal Hasan a été fusillé au Texas pour le meurtre de soldats américains (officiel).",
+    "subject_surtitre": "",
+    "subject_title": "L'ÉTAU SE RESSERRE AUTOUR DE R. ARNAULT",
+    "show_name": "",
+    "source_id": "x3b68jn",
+    "primary_theme": "International & Géopolitique",
+    "orientation": "neutre",
+    "axis_score": 5,
+    "parties": []
+  },
+  {
+    "id": "2026-12-06-00095",
+    "date_local": "2026-12-06",
+    "first_seen": "2026-12-06T04:39:04+01:00",
+    "last_seen": "2026-12-06T04:39:04+01:00",
+    "sample_count": 1,
+    "ticker_text": "POLIAUE «Ne croyez pas ceux qui ont dit qu'on allit faire je ne sais quelle menace à Noël, comme si nous en étions capables» (Jean-Luc Mélenchon).",
+    "subject_surtitre": "",
+    "subject_title": "",
+    "show_name": "L'EDITION DE LA NUIT",
+    "source_id": "x3b68jn",
+    "primary_theme": "Politique & Partis",
+    "orientation": "neutre",
+    "axis_score": 15,
+    "parties": [
+      {
+        "party_id": "LFI",
+        "party_name": "La France Insoumise (LFI)",
+        "party_short": "LFI (France Insoumise)",
+        "stance": "Neutre / Factuel",
+        "reason": "Mention factuelle dans le fil d'information ou le titre.",
+        "hour": "04h",
+        "excerpt": "POLIAUE «Ne croyez pas ceux qui ont dit qu'on allit faire je ne sais quelle menace à Noël, comme si nous en étions capables» (Jean-Luc Mélenchon)."
+      }
+    ]
+  },
+  {
     "id": "2026-12-05-00094",
     "date_local": "2026-12-05",
     "first_seen": "2026-12-05T23:49:58+01:00",
