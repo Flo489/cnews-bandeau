@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 51,
-    "label": "Droite conservatrice",
+    "score": 38,
+    "label": "Centre-droit / Ligne éditoriale critique de la gauche radicale",
     "right_themes_pct": 49,
     "neutral_themes_pct": 40,
     "left_themes_pct": 11,
     "methodology": "Indice calculé de manière impartiale sur 96 bandeaux distincts (218 échantillons pondérés par leur durée à l'antenne) : 49% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 40% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 42,
-    "ai_score": 60,
-    "ai_justification": "L'agenda éditorial privilégie les controverses visant la gauche radicale (LFI), avec une métaphore dramatisante ('l'étau se resserre') appliquée au député Raphaël Arnault. La sélection des sujets montre une focalisation sur les sujets de justice, de sécurité et la mise en cause des figures de La France Insoumise.",
-    "ai_parties_study": "À 04:39:04, une citation directe de Jean-Luc Mélenchon est diffusée en fil info, où le chef de LFI se défend d'éventuelles menaces de blocage pour les fêtes de Noël. À 04:39:07, le titre de débat ciblant le député LFI Raphaël Arnault adopte une tonalité dramatique et défavorable ('l'étau se resserre'), axant le traitement sur la pression judiciaire ou politique pesant sur l'élu."
+    "ai_score": 35,
+    "ai_justification": "L'échantillon analysé, bien que limité à deux bandeaux consécutifs, met l'accent sur les controverses entourant La France Insoumise. Le cadrage associe une citation défensive de Jean-Luc Mélenchon à un titre de débat au registre dramatisant ciblant le député Raphaël Arnault, caractéristique d'un agenda médiatique centré sur les polémiques de la gauche radicale.",
+    "ai_parties_study": "La France Insoumise est l'unique force politique mentionnée dans cet extrait. À 04:39:04, Jean-Luc Mélenchon est cité textuellement sur un ton factuel pour démentir des menaces supposées liées à la période de Noël. À 04:39:07, le cadrage devient critique et accusatoire envers le député LFI Raphaël Arnault avec la formule « L'étau se resserre », suggérant une mise en cause judiciaire ou politique sans contradiction immédiate visible sur le bandeau."
   },
   "themes_breakdown": [
     {
@@ -1521,9 +1521,51 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-06T04:39:25+01:00",
+  "updated_at": "2026-12-06T05:07:54+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 35,
+      "label_positionnement": "Centre-droit / Ligne éditoriale critique de la gauche radicale",
+      "justification_impartiale": "L'échantillon analysé, bien que limité à deux bandeaux consécutifs, met l'accent sur les controverses entourant La France Insoumise. Le cadrage associe une citation défensive de Jean-Luc Mélenchon à un titre de débat au registre dramatisant ciblant le député Raphaël Arnault, caractéristique d'un agenda médiatique centré sur les polémiques de la gauche radicale.",
+      "etude_lfi_et_partis": "La France Insoumise est l'unique force politique mentionnée dans cet extrait. À 04:39:04, Jean-Luc Mélenchon est cité textuellement sur un ton factuel pour démentir des menaces supposées liées à la période de Noël. À 04:39:07, le cadrage devient critique et accusatoire envers le député LFI Raphaël Arnault avec la formule « L'étau se resserre », suggérant une mise en cause judiciaire ou politique sans contradiction immédiate visible sur le bandeau.",
+      "resume_journee": "Les séquences observées portent principalement sur la controverse politique autour de figures de La France Insoumise. Le flux d'actualité alterne entre la défense publique de Jean-Luc Mélenchon et la focalisation sur la situation du député Raphaël Arnault, complétée par une brève de justice internationale relative à une exécution militaire aux États-Unis.",
+      "themes_principaux": [
+        {
+          "theme": "Affaires et polémiques politiques",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "R. Arnault",
+            "étau",
+            "Mélenchon",
+            "menace"
+          ]
+        },
+        {
+          "theme": "Justice internationale",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Nidal Hasan",
+            "fusillé",
+            "Texas",
+            "soldats"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Cadrage offensif sur le député Raphaël Arnault (« L'étau se resserre »)",
+        "Citation directe de Jean-Luc Mélenchon contestant des accusations de blocage ou menace pour Noël"
+      ],
+      "observation_editoriale": "L'échantillon très court (deux bandeaux diffusés à quelques secondes d'intervalle) montre une concentration exclusive sur la gauche radicale dans le volet politique national, oscillant entre retranscription littérale de propos défensifs et titrage incisif orienté vers la mise en cause personnelle.",
+      "date": "2026-12-06 05:07",
+      "day_only": "2026-12-06",
+      "model_used": "gemini-3.8-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-06-00096",
+      "generated_at": "2026-12-06T05:07:54+01:00"
+    },
     {
       "score_axe_politique": 60,
       "label_positionnement": "Droite conservatrice",
@@ -3538,56 +3580,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-11-21-00053",
       "generated_at": "2026-11-21T01:49:38+01:00"
-    },
-    {
-      "score_axe_politique": 65,
-      "label_positionnement": "Droite conservatrice et sécuritaire",
-      "justification_impartiale": "L'agenda éditorial privilégie les thématiques régaliennes (sécurité publique, législation favorable aux forces de l'ordre et faits divers) tout en mettant l'accent sur les divisions ou figures controversées de la gauche. La couverture factuelle des affaires judiciaires concernant d'autres partis (RN) vient équilibrer un traitement principalement axé sur l'ordre et la sécurité.",
-      "etude_lfi_et_partis": "La France Insoumise et la gauche sont abordées à 03:54:17 sous l'angle des divisions internes (départ de Y. Jadot en réaction au rapprochement avec J.-L. Mélenchon) et à 20:08:23 via le suivi d'une personnalité controversée (R. Hassan). Le Rassemblement National est cité à 12:10:20 sur un ton factuel lié à une enquête judiciaire pour fuite d'informations.",
-      "resume_journee": "La couverture s'articule autour des affaires de sécurité et d'actions policières, du suivi législatif sur l'usage des armes par les forces de l'ordre, ainsi que de l'actualité des partis de gauche et de la justice.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et Forces de l'ordre",
-          "occurrences": 3,
-          "orientation": "droite",
-          "mots_cles": [
-            "policiers blessés",
-            "usage des armes",
-            "procès"
-          ]
-        },
-        {
-          "theme": "Recompositions et Tensions à Gauche",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "Mélenchon",
-            "Jadot",
-            "R. Hassan"
-          ]
-        },
-        {
-          "theme": "Justice et Politiques publiques",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "enquête judiciaire",
-            "RN",
-            "préfet"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Adoption définitive par le Parlement de la présomption d'usage légal des armes par les forces de l'ordre.",
-        "Annonce de Yannick Jadot quittant Les Écologistes en raison du rapprochement avec Jean-Luc Mélenchon."
-      ],
-      "observation_editoriale": "La hiérarchie de l'information met en avant la continuité des sujets sécuritaires et de faits divers tout au long de la journée, structurant le débat autour de l'autorité et des fractures politiques.",
-      "date": "2026-11-20 20:08",
-      "day_only": "2026-11-20",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 4,
-      "last_banner_id": "2026-11-20-00052",
-      "generated_at": "2026-11-20T20:08:37+01:00"
     }
   ]
 }
