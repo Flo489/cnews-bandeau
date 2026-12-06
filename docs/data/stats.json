@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 96,
-  "subject_banners_count": 82,
-  "ticker_banners_count": 86,
+  "total_unique_banners": 97,
+  "subject_banners_count": 83,
+  "ticker_banners_count": 87,
   "capture_metrics": {
-    "total_frames_checked": 303,
-    "accepted_frames": 218,
+    "total_frames_checked": 305,
+    "accepted_frames": 220,
     "rejected_ads_or_jingles": 85,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 69,
@@ -12,61 +12,61 @@
       "no_cnews_banner_bar": 12,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-06T04:39:07.000+0100",
+    "last_run_at": "2026-12-06T13:40:04.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 38,
-    "label": "Centre-droit / Ligne éditoriale critique de la gauche radicale",
+    "score": 54,
+    "label": "Droite conservatrice et identitaire",
     "right_themes_pct": 49,
     "neutral_themes_pct": 40,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 96 bandeaux distincts (218 échantillons pondérés par leur durée à l'antenne) : 49% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 40% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 97 bandeaux distincts (220 échantillons pondérés par leur durée à l'antenne) : 49% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 40% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 42,
-    "ai_score": 35,
-    "ai_justification": "L'échantillon analysé, bien que limité à deux bandeaux consécutifs, met l'accent sur les controverses entourant La France Insoumise. Le cadrage associe une citation défensive de Jean-Luc Mélenchon à un titre de débat au registre dramatisant ciblant le député Raphaël Arnault, caractéristique d'un agenda médiatique centré sur les polémiques de la gauche radicale.",
-    "ai_parties_study": "La France Insoumise est l'unique force politique mentionnée dans cet extrait. À 04:39:04, Jean-Luc Mélenchon est cité textuellement sur un ton factuel pour démentir des menaces supposées liées à la période de Noël. À 04:39:07, le cadrage devient critique et accusatoire envers le député LFI Raphaël Arnault avec la formule « L'étau se resserre », suggérant une mise en cause judiciaire ou politique sans contradiction immédiate visible sur le bandeau."
+    "ai_score": 65,
+    "ai_justification": "L'agenda éditorial met l'accent sur les mis en cause judiciaires ou politiques à la gauche de l'échiquier (Raphaël Arnault) et consacre un débat à la thématique religieuse chrétienne avec un ecclésiastique. Le traitement s'inscrit dans une ligne conservatrice axée sur la critique des figures de LFI et la défense de la culture chrétienne.",
+    "ai_parties_study": "La France Insoumise est traitée sous un angle critique ou défensif entre 04:39:04 et 04:39:07. Une citation de Jean-Luc Mélenchon répondant aux accusations de perturbations pour Noël est diffusée au fil info (04:39:04), immédiatement suivie d'un titre de débat anxiogène ciblant le député LFI Raphaël Arnault (« L'étau se resserre autour de R. Arnault » à 04:39:07). Les partis de gouvernement ou la droite ne sont pas directement abordés dans cet extrait."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
-      "unique_banners": 11,
-      "weighted_share_pct": 31.7,
+      "unique_banners": 12,
+      "weighted_share_pct": 32.3,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 24,
-      "weighted_share_pct": 21.1,
+      "weighted_share_pct": 20.9,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 23,
-      "weighted_share_pct": 13.8,
+      "weighted_share_pct": 13.6,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 20,
-      "weighted_share_pct": 11.9,
+      "weighted_share_pct": 11.8,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 4,
-      "weighted_share_pct": 11.5,
+      "weighted_share_pct": 11.4,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 12,
-      "weighted_share_pct": 6.9,
+      "weighted_share_pct": 6.8,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -222,10 +222,10 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 22,
-      "weighted_occurrences": 70,
+      "total_mentions": 23,
+      "weighted_occurrences": 72,
       "critique_count": 2,
-      "neutre_count": 20,
+      "neutre_count": 21,
       "tribune_count": 0,
       "active_hours": [
         "00h (3)",
@@ -233,6 +233,7 @@
         "03h (1)",
         "04h (1)",
         "08h (1)",
+        "13h (1)",
         "14h (1)",
         "16h (1)",
         "18h (1)",
@@ -358,6 +359,13 @@
           "hour": "00h",
           "stance": "Neutre / Factuel",
           "excerpt": "LAURENT NUNEZ MINISTRE DE L'INTÉRIEUR — L. NUNEZ EN VISITE DANS UN COMMISSARIAT DE MELUN",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "13:40",
+          "hour": "13h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "ISRAEL Le gouvernement israélien a annoncé que son armée avait tué le chef militaire du Hamas lors d'une frappe à Gaza dans la nuit.",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
@@ -653,7 +661,7 @@
       "hour": "13h",
       "LFI": 0,
       "GAUCHE": 0,
-      "GOUV": 0,
+      "GOUV": 1,
       "LR": 0,
       "RN_DROITE_ID": 0,
       "critiques": {
@@ -1265,6 +1273,15 @@
       "stance": "Neutre / Factuel",
       "excerpt": "POLIAUE «Ne croyez pas ceux qui ont dit qu'on allit faire je ne sais quelle menace à Noël, comme si nous en étions capables» (Jean-Luc Mélenchon).",
       "reason": "Mention factuelle dans le fil d'information ou le titre."
+    },
+    {
+      "time": "13:40",
+      "hour": "13h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "ISRAEL Le gouvernement israélien a annoncé que son armée avait tué le chef militaire du Hamas lors d'une frappe à Gaza dans la nuit.",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
     }
   ],
   "hourly_distribution": [
@@ -1322,7 +1339,7 @@
     },
     {
       "hour": "13h",
-      "count": 1
+      "count": 2
     },
     {
       "hour": "14h",
@@ -1468,7 +1485,7 @@
     },
     {
       "date": "2026-12-06",
-      "count": 2
+      "count": 3
     }
   ],
   "top_keywords": [
@@ -1521,9 +1538,63 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-06T05:07:54+01:00",
+  "updated_at": "2026-12-06T13:40:31+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 65,
+      "label_positionnement": "Droite conservatrice et identitaire",
+      "justification_impartiale": "L'agenda éditorial met l'accent sur les mis en cause judiciaires ou politiques à la gauche de l'échiquier (Raphaël Arnault) et consacre un débat à la thématique religieuse chrétienne avec un ecclésiastique. Le traitement s'inscrit dans une ligne conservatrice axée sur la critique des figures de LFI et la défense de la culture chrétienne.",
+      "etude_lfi_et_partis": "La France Insoumise est traitée sous un angle critique ou défensif entre 04:39:04 et 04:39:07. Une citation de Jean-Luc Mélenchon répondant aux accusations de perturbations pour Noël est diffusée au fil info (04:39:04), immédiatement suivie d'un titre de débat anxiogène ciblant le député LFI Raphaël Arnault (« L'étau se resserre autour de R. Arnault » à 04:39:07). Les partis de gouvernement ou la droite ne sont pas directement abordés dans cet extrait.",
+      "resume_journee": "L'antenne alterne entre le suivi judiciaire de figures de la gauche radicale française, la couverture des affaires internationales de défense/sécurité (Israël/Hamas, États-Unis) et un sujet d'histoire et de société axé sur les persécutions des chrétiens.",
+      "themes_principaux": [
+        {
+          "theme": "Justice & LFI",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "étau",
+            "R. Arnault",
+            "Mélenchon",
+            "menace"
+          ]
+        },
+        {
+          "theme": "Religion & Culture chrétienne",
+          "occurrences": 1,
+          "orientation": "droite conservatrice",
+          "mots_cles": [
+            "chrétiens",
+            "persécutions",
+            "prêtre",
+            "diocèse"
+          ]
+        },
+        {
+          "theme": "International & Sécurité",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Hamas",
+            "Israël",
+            "États-Unis",
+            "fusillé"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Pression politique et judiciaire sur Raphaël Arnault (LFI)",
+        "Débat sur les persécutions historiques et contemporaines des chrétiens avec un prêtre",
+        "Réponse de Jean-Luc Mélenchon aux rumeurs de menaces sur les fêtes de Noël"
+      ],
+      "observation_editoriale": "On observe un cadrage incisif sur la gauche radicale combiné à un thème identitaire/religieux traditionnel, complété au fil info par de l'actualité internationale factuelle et sécuritaire.",
+      "date": "2026-12-06 13:40",
+      "day_only": "2026-12-06",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 3,
+      "last_banner_id": "2026-12-06-00097",
+      "generated_at": "2026-12-06T13:40:31+01:00"
+    },
     {
       "score_axe_politique": 35,
       "label_positionnement": "Centre-droit / Ligne éditoriale critique de la gauche radicale",
@@ -3552,34 +3623,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-11-21-00053",
       "generated_at": "2026-11-21T05:07:07+01:00"
-    },
-    {
-      "score_axe_politique": 0,
-      "label_positionnement": "Neutre / Magazine & Société",
-      "justification_impartiale": "L'unique bandeau capturé porte sur un sujet d'actualité événementielle et agricole lié au Salon de l'Agriculture. En l'absence de cadrage partisan ou d'évocation de thèmes clivants, le positionnement est factuel et neutre.",
-      "etude_lfi_et_partis": "Aucune formation politique (La France Insoumise, la Gauche, le Gouvernement ou la Droite/RN) n'est mentionnée ou abordée dans la séquence capturée à 01h49.",
-      "resume_journee": "L'unique extrait analysé présente les préparatifs du Salon de l'Agriculture sous un angle populaire et descriptif. Le sujet est centré sur la présentation de l'un des animaux vedettes de l'événement.",
-      "themes_principaux": [
-        {
-          "theme": "Agriculture et Événementiel",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Salon de l'agriculture",
-            "Seraffine"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Salon de l'Agriculture : focus sur la préparation de la vache Seraffine"
-      ],
-      "observation_editoriale": "Analyse basée sur un échantillon très réduit d'un seul bandeau diffusé en tranche nocturne (01h49), relevant du registre magazine.",
-      "date": "2026-11-21 01:49",
-      "day_only": "2026-11-21",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-11-21-00053",
-      "generated_at": "2026-11-21T01:49:38+01:00"
     }
   ]
 }

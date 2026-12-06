@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-06-00097",
+    "date_local": "2026-12-06",
+    "first_seen": "2026-12-06T13:40:01+01:00",
+    "last_seen": "2026-12-06T13:40:04+01:00",
+    "sample_count": 2,
+    "ticker_text": "ISRAEL Le gouvernement israélien a annoncé que son armée avait tué le chef militaire du Hamas lors d'une frappe à Gaza dans la nuit.",
+    "subject_surtitre": "ABBE FRÉDERIC FAGOT PRETRE DU DIOCESE DE VANNES (56)",
+    "subject_title": "PERSECUTIONS : COMMENT LES CHRÉTIENS ONT-ILS TENU ?",
+    "show_name": "EN QUÉTE D'ESPRIT",
+    "source_id": "x3b68jn",
+    "primary_theme": "Identité, Religion & Immigration",
+    "orientation": "droite",
+    "axis_score": 80,
+    "parties": [
+      {
+        "party_id": "GOUV",
+        "party_name": "Gouvernement & Camp présidentiel",
+        "party_short": "Gouvernement / Macron",
+        "stance": "Neutre / Factuel",
+        "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence).",
+        "hour": "13h",
+        "excerpt": "ISRAEL Le gouvernement israélien a annoncé que son armée avait tué le chef militaire du Hamas lors d'une frappe à Gaza dans la nuit."
+      }
+    ]
+  },
+  {
     "id": "2026-12-06-00096",
     "date_local": "2026-12-06",
     "first_seen": "2026-12-06T04:39:07+01:00",
