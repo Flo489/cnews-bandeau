@@ -1,13 +1,13 @@
 {
-  "total_frames_checked": 311,
-  "accepted_frames": 220,
-  "rejected_ads_or_jingles": 91,
+  "total_frames_checked": 314,
+  "accepted_frames": 222,
+  "rejected_ads_or_jingles": 92,
   "rejected_reasons": {
-    "no_cnews_logo_ad_or_jingle": 75,
+    "no_cnews_logo_ad_or_jingle": 76,
     "empty_ocr_text": 3,
     "no_cnews_banner_bar": 12,
     "logo_ocr_mismatch": 1
   },
-  "last_run_at": "2026-12-07T03:27:16.000+0100",
-  "last_status": "filtered:no_cnews_logo_ad_or_jingle"
+  "last_run_at": "2026-12-07T13:00:01.000+0100",
+  "last_status": "broadcast_captured"
 }

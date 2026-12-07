@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-07-00098",
+    "date_local": "2026-12-07",
+    "first_seen": "2026-12-07T12:59:58+01:00",
+    "last_seen": "2026-12-07T13:00:01+01:00",
+    "sample_count": 2,
+    "ticker_text": "PRÉSIDENTIELLE G. Attal reconnait que la primaire à droite et au centre est compromise.",
+    "subject_surtitre": "",
+    "subject_title": "",
+    "show_name": "POLICE-JUSTICE 24H EN FRANCE",
+    "source_id": "x3b68jn",
+    "primary_theme": "Politique & Partis",
+    "orientation": "neutre",
+    "axis_score": 15,
+    "parties": [
+      {
+        "party_id": "GOUV",
+        "party_name": "Gouvernement & Camp présidentiel",
+        "party_short": "Gouvernement / Macron",
+        "stance": "Neutre / Factuel",
+        "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence).",
+        "hour": "12h",
+        "excerpt": "PRÉSIDENTIELLE G. Attal reconnait que la primaire à droite et au centre est compromise."
+      }
+    ]
+  },
+  {
     "id": "2026-12-06-00097",
     "date_local": "2026-12-06",
     "first_seen": "2026-12-06T13:40:01+01:00",

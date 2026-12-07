@@ -1,65 +1,65 @@
 {
-  "total_unique_banners": 97,
+  "total_unique_banners": 98,
   "subject_banners_count": 83,
-  "ticker_banners_count": 87,
+  "ticker_banners_count": 88,
   "capture_metrics": {
-    "total_frames_checked": 311,
-    "accepted_frames": 220,
-    "rejected_ads_or_jingles": 91,
+    "total_frames_checked": 314,
+    "accepted_frames": 222,
+    "rejected_ads_or_jingles": 92,
     "rejected_reasons": {
-      "no_cnews_logo_ad_or_jingle": 75,
+      "no_cnews_logo_ad_or_jingle": 76,
       "empty_ocr_text": 3,
       "no_cnews_banner_bar": 12,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-07T03:27:16.000+0100",
-    "last_status": "filtered:no_cnews_logo_ad_or_jingle"
+    "last_run_at": "2026-12-07T13:00:01.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 54,
-    "label": "Droite conservatrice & identitaire",
+    "score": 28,
+    "label": "Centre-droit / Factuel",
     "right_themes_pct": 49,
     "neutral_themes_pct": 40,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 97 bandeaux distincts (220 échantillons pondérés par leur durée à l'antenne) : 49% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 40% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 98 bandeaux distincts (222 échantillons pondérés par leur durée à l'antenne) : 49% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 40% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 42,
-    "ai_score": 65,
-    "ai_justification": "L'agenda éditorial privilégie des thèmes ancrés à droite comme les affaires judiciaires/sécuritaires touchant la gauche radicale et les questions religieuses ou identitaires (persécutions des chrétiens). Le cadrage des titres de débat adopte une formulation dramatisante (« l'étau se resserre ») vis-à-vis des figures politiques de La France Insoumise.",
-    "ai_parties_study": "La France Insoumise est abordée à 04:39 sous un angle défensif et judiciaire : d'abord via une citation directe de Jean-Luc Mélenchon réfutant des accusations de menaces durant la période de Noël (04:39:04), puis via un titre de débat ciblant le député Raphaël Arnault (04:39:07) suggérant une pression judiciaire accrue (« L'étau se resserre »). Les autres partis traditionnels ou le gouvernement ne sont pas explicitement cités dans cet échantillon."
+    "ai_score": 15,
+    "ai_justification": "L'unique bandeau analysé concerne une déclaration factuelle sur la stratégie interne de la droite et du centre en vue de la présidentielle. Le cadrage est informatif et descriptif, sans surenchère lexicale ni parti pris idéologique apparent sur cet extrait très court.",
+    "ai_parties_study": "À 12:59:58, le bandeau aborde la droite, le centre et le camp présidentiel via la déclaration de Gabriel Attal. La France Insoumise (LFI) et les autres forces de gauche ne sont pas mentionnées dans cette capture unique. Le ton employé est purement factuel."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 12,
-      "weighted_share_pct": 32.3,
+      "weighted_share_pct": 32.0,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
-      "unique_banners": 24,
-      "weighted_share_pct": 20.9,
+      "unique_banners": 25,
+      "weighted_share_pct": 21.6,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 23,
-      "weighted_share_pct": 13.6,
+      "weighted_share_pct": 13.5,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 20,
-      "weighted_share_pct": 11.8,
+      "weighted_share_pct": 11.7,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 4,
-      "weighted_share_pct": 11.4,
+      "weighted_share_pct": 11.3,
       "color": "#2563eb",
       "orientation": "gauche"
     },
@@ -222,10 +222,10 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 23,
-      "weighted_occurrences": 72,
+      "total_mentions": 24,
+      "weighted_occurrences": 74,
       "critique_count": 2,
-      "neutre_count": 21,
+      "neutre_count": 22,
       "tribune_count": 0,
       "active_hours": [
         "00h (3)",
@@ -233,6 +233,7 @@
         "03h (1)",
         "04h (1)",
         "08h (1)",
+        "12h (1)",
         "13h (1)",
         "14h (1)",
         "16h (1)",
@@ -366,6 +367,13 @@
           "hour": "13h",
           "stance": "Neutre / Factuel",
           "excerpt": "ISRAEL Le gouvernement israélien a annoncé que son armée avait tué le chef militaire du Hamas lors d'une frappe à Gaza dans la nuit.",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "12:59",
+          "hour": "12h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "PRÉSIDENTIELLE G. Attal reconnait que la primaire à droite et au centre est compromise.",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
@@ -646,7 +654,7 @@
       "hour": "12h",
       "LFI": 0,
       "GAUCHE": 0,
-      "GOUV": 0,
+      "GOUV": 1,
       "LR": 0,
       "RN_DROITE_ID": 0,
       "critiques": {
@@ -1282,6 +1290,15 @@
       "stance": "Neutre / Factuel",
       "excerpt": "ISRAEL Le gouvernement israélien a annoncé que son armée avait tué le chef militaire du Hamas lors d'une frappe à Gaza dans la nuit.",
       "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "12:59",
+      "hour": "12h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "PRÉSIDENTIELLE G. Attal reconnait que la primaire à droite et au centre est compromise.",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
     }
   ],
   "hourly_distribution": [
@@ -1335,7 +1352,7 @@
     },
     {
       "hour": "12h",
-      "count": 2
+      "count": 3
     },
     {
       "hour": "13h",
@@ -1486,6 +1503,10 @@
     {
       "date": "2026-12-06",
       "count": 3
+    },
+    {
+      "date": "2026-12-07",
+      "count": 1
     }
   ],
   "top_keywords": [
@@ -1495,7 +1516,7 @@
     },
     {
       "keyword": "droite",
-      "count": 12
+      "count": 13
     },
     {
       "keyword": "racisme",
@@ -1538,9 +1559,40 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-07T05:23:59+01:00",
+  "updated_at": "2026-12-07T13:00:14+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 15,
+      "label_positionnement": "Centre-droit / Factuel",
+      "justification_impartiale": "L'unique bandeau analysé concerne une déclaration factuelle sur la stratégie interne de la droite et du centre en vue de la présidentielle. Le cadrage est informatif et descriptif, sans surenchère lexicale ni parti pris idéologique apparent sur cet extrait très court.",
+      "etude_lfi_et_partis": "À 12:59:58, le bandeau aborde la droite, le centre et le camp présidentiel via la déclaration de Gabriel Attal. La France Insoumise (LFI) et les autres forces de gauche ne sont pas mentionnées dans cette capture unique. Le ton employé est purement factuel.",
+      "resume_journee": "La séquence capturée traite de l'actualité politique institutionnelle et des alliances pour la prochaine élection présidentielle. Elle met en avant les constats de Gabriel Attal quant aux blocages d'une primaire à droite et au centre.",
+      "themes_principaux": [
+        {
+          "theme": "Vie politique & Élection présidentielle",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "PRÉSIDENTIELLE",
+            "G. Attal",
+            "primaire",
+            "droite",
+            "centre"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Constat de Gabriel Attal sur l'impasse de la primaire à droite et au centre"
+      ],
+      "observation_editoriale": "Échantillon composé d'un unique bandeau fil info à caractère strictement évènementiel et politique, ne permettant pas de caractériser une ligne éditoriale globale sur la tranche.",
+      "date": "2026-12-07 13:00",
+      "day_only": "2026-12-07",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-07-00098",
+      "generated_at": "2026-12-07T13:00:14+01:00"
+    },
     {
       "score_axe_politique": 65,
       "label_positionnement": "Droite conservatrice & identitaire",
@@ -3599,55 +3651,6 @@
       "banners_analyzed": 3,
       "last_banner_id": "2026-11-21-00055",
       "generated_at": "2026-11-21T22:36:55+01:00"
-    },
-    {
-      "score_axe_politique": 75,
-      "label_positionnement": "Droite souverainiste et nationale",
-      "justification_impartiale": "L'analyse des bandeaux révèle une focalisation sur des figures politiques de droite radicale et souverainiste, notamment l'annonce de la campagne présidentielle d'Éric Zemmour à Toulon, combinée à des sujets de valorisation du terroir et de l'agriculture. Ce choix d'agenda-setting privilégie des thématiques identitaires et politiques ancrées à l'extrême droite et à la droite conservatrice.",
-      "etude_lfi_et_partis": "À 16:58:02, l'antenne accorde une visibilité directe à Éric Zemmour pour le lancement de sa campagne présidentielle de 2027 à Toulon, agissant comme une tribune pour ce candidat. Aucune mention critique, positive ou neutre n'est relevée à l'égard de La France Insoumise (LFI) ou de la gauche sur les échantillons de cette plage horaire, l'actualité institutionnelle se limitant à une dépêche sur le budget de l'UE impliquant l'Élysée.",
-      "resume_journee": "L'antenne a couvert la préparation du Salon de l'agriculture à travers une séquence dédiée au cheval Seraffine, ainsi que le lancement officiel de la campagne présidentielle 2027 d'Éric Zemmour à Toulon, complété par un fil info sur les négociations budgétaires européennes.",
-      "themes_principaux": [
-        {
-          "theme": "Élection présidentielle 2027",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "Zemmour",
-            "campagne",
-            "Toulon",
-            "présidentielle"
-          ]
-        },
-        {
-          "theme": "Agriculture et Tradition",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "Salon de l'agriculture",
-            "Seraffine"
-          ]
-        },
-        {
-          "theme": "Politique européenne",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "Budget UE",
-            "Élysée"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Éric Zemmour lance sa campagne pour l'élection présidentielle 2027 à Toulon",
-        "Préparatifs du Salon de l'agriculture avec la mise en avant de Seraffine"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information accorde une place importante aux échéances électorales nationales anticipées et aux figures de la droite souverainiste, tout en intégrant des rendez-vous culturels et agricoles populaires.",
-      "date": "2026-11-21 16:58",
-      "day_only": "2026-11-21",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-11-21-00054",
-      "generated_at": "2026-11-21T16:58:20+01:00"
     }
   ]
 }
