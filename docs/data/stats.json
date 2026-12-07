@@ -17,15 +17,15 @@
   },
   "political_cursor": {
     "score": 54,
-    "label": "Droite conservatrice et identitaire",
+    "label": "Droite conservatrice & identitaire",
     "right_themes_pct": 49,
     "neutral_themes_pct": 40,
     "left_themes_pct": 11,
     "methodology": "Indice calculé de manière impartiale sur 97 bandeaux distincts (220 échantillons pondérés par leur durée à l'antenne) : 49% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 40% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 42,
     "ai_score": 65,
-    "ai_justification": "L'agenda éditorial met l'accent sur les mis en cause judiciaires ou politiques à la gauche de l'échiquier (Raphaël Arnault) et consacre un débat à la thématique religieuse chrétienne avec un ecclésiastique. Le traitement s'inscrit dans une ligne conservatrice axée sur la critique des figures de LFI et la défense de la culture chrétienne.",
-    "ai_parties_study": "La France Insoumise est traitée sous un angle critique ou défensif entre 04:39:04 et 04:39:07. Une citation de Jean-Luc Mélenchon répondant aux accusations de perturbations pour Noël est diffusée au fil info (04:39:04), immédiatement suivie d'un titre de débat anxiogène ciblant le député LFI Raphaël Arnault (« L'étau se resserre autour de R. Arnault » à 04:39:07). Les partis de gouvernement ou la droite ne sont pas directement abordés dans cet extrait."
+    "ai_justification": "L'agenda éditorial privilégie des thèmes ancrés à droite comme les affaires judiciaires/sécuritaires touchant la gauche radicale et les questions religieuses ou identitaires (persécutions des chrétiens). Le cadrage des titres de débat adopte une formulation dramatisante (« l'étau se resserre ») vis-à-vis des figures politiques de La France Insoumise.",
+    "ai_parties_study": "La France Insoumise est abordée à 04:39 sous un angle défensif et judiciaire : d'abord via une citation directe de Jean-Luc Mélenchon réfutant des accusations de menaces durant la période de Noël (04:39:04), puis via un titre de débat ciblant le député Raphaël Arnault (04:39:07) suggérant une pression judiciaire accrue (« L'étau se resserre »). Les autres partis traditionnels ou le gouvernement ne sont pas explicitement cités dans cet échantillon."
   },
   "themes_breakdown": [
     {
@@ -1538,9 +1538,63 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-07T03:27:23+01:00",
+  "updated_at": "2026-12-07T05:23:59+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 65,
+      "label_positionnement": "Droite conservatrice & identitaire",
+      "justification_impartiale": "L'agenda éditorial privilégie des thèmes ancrés à droite comme les affaires judiciaires/sécuritaires touchant la gauche radicale et les questions religieuses ou identitaires (persécutions des chrétiens). Le cadrage des titres de débat adopte une formulation dramatisante (« l'étau se resserre ») vis-à-vis des figures politiques de La France Insoumise.",
+      "etude_lfi_et_partis": "La France Insoumise est abordée à 04:39 sous un angle défensif et judiciaire : d'abord via une citation directe de Jean-Luc Mélenchon réfutant des accusations de menaces durant la période de Noël (04:39:04), puis via un titre de débat ciblant le député Raphaël Arnault (04:39:07) suggérant une pression judiciaire accrue (« L'étau se resserre »). Les autres partis traditionnels ou le gouvernement ne sont pas explicitement cités dans cet échantillon.",
+      "resume_journee": "L'antenne alterne entre le suivi de polémiques politiques entourant des figures de la gauche insoumise et des thématiques socio-culturelles axées sur l'histoire et le christianisme. Les fil info relaient également des actualités internationales sécuritaires et géopolitiques (États-Unis, Israël/Gaza).",
+      "themes_principaux": [
+        {
+          "theme": "Affaires et polémiques LFI",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "Mélenchon",
+            "R. Arnault",
+            "l'étau se resserre",
+            "menace"
+          ]
+        },
+        {
+          "theme": "Religion et faits de société",
+          "occurrences": 1,
+          "orientation": "droite conservatrice",
+          "mots_cles": [
+            "Chrétiens",
+            "Persécutions",
+            "Prêtre",
+            "Diocèse"
+          ]
+        },
+        {
+          "theme": "International et sécurité",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "États-Unis",
+            "Israël",
+            "Hamas",
+            "Texas"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Titre de débat sur Raphaël Arnault (« L'étau se resserre ») à 04:39:07",
+        "Débat thématique sur la persécution des chrétiens avec un prêtre à 13:40:01",
+        "Citation de Jean-Luc Mélenchon réagissant aux polémiques de fin d'année à 04:39:04"
+      ],
+      "observation_editoriale": "On observe une hiérarchisation axée sur le suivi des controverses individuelles à gauche en début de matinée, combinée à l'invitation d'intervenants religieux en journée pour traiter de thématiques identitaires et spirituelles.",
+      "date": "2026-12-06 05:23",
+      "day_only": "2026-12-06",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 3,
+      "last_banner_id": "2026-12-06-00097",
+      "generated_at": "2026-12-07T05:23:59+01:00"
+    },
     {
       "score_axe_politique": 65,
       "label_positionnement": "Droite conservatrice et identitaire",
@@ -3594,35 +3648,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-21-00054",
       "generated_at": "2026-11-21T16:58:20+01:00"
-    },
-    {
-      "score_axe_politique": 5,
-      "label_positionnement": "Neutre / Information générale",
-      "justification_impartiale": "L'unique bandeau disponible traite d'un sujet sociétal et culturel général consacré au Salon de l'Agriculture et à son égérie animale. En l'absence de cadrage polémique ou de traitement sécuritaire/fiscal sur cet extrait, le positionnement s'établit au centre neutre.",
-      "etude_lfi_et_partis": "Aucun parti politique (ni La France Insoumise, ni la Gauche, ni le Gouvernement, ni la Droite/RN) n'est mentionné ou abordé dans cet unique bandeau capturé à 01:49:20.",
-      "resume_journee": "L'antenne aborde la préparation du Salon de l'Agriculture à travers un sujet 'magazine' centré sur l'animal égérie de l'édition. Il s'agit d'un traitement d'information générale et patrimoniale sans dimension partisane apparente.",
-      "themes_principaux": [
-        {
-          "theme": "Agriculture et Événementiel",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Salon de l'agriculture",
-            "Seraffine",
-            "élevage"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Préparatifs du Salon de l'Agriculture et présentation de Seraffine (01:49:20)"
-      ],
-      "observation_editoriale": "Échantillon très restreint (un seul bandeau) relevé en tranche nocturne/matinale, portant sur un sujet d'actualité douce ('soft news') lié au patrimoine agricole.",
-      "date": "2026-11-21 05:07",
-      "day_only": "2026-11-21",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-11-21-00053",
-      "generated_at": "2026-11-21T05:07:07+01:00"
     }
   ]
 }
