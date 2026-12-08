@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-08-00101",
+    "date_local": "2026-12-08",
+    "first_seen": "2026-12-08T13:49:25+01:00",
+    "last_seen": "2026-12-08T13:49:31+01:00",
+    "sample_count": 3,
+    "ticker_text": "ALLEMAGNE Le candidat du parti d'extrême droite AFD, Ulrich Siegmund, a été élu à la tête de l'exécutif de Saxe-Anhalt.",
+    "subject_surtitre": "",
+    "subject_title": "",
+    "show_name": "POLICE- JUSTICE 24H EN FRANCE",
+    "source_id": "x5idxxp",
+    "primary_theme": "Politique & Partis",
+    "orientation": "neutre",
+    "axis_score": 15,
+    "parties": [
+      {
+        "party_id": "RN_DROITE_ID",
+        "party_name": "RN, Identité-Libertés & Droite identitaire",
+        "party_short": "RN / Droite identitaire",
+        "stance": "Neutre / Factuel",
+        "reason": "Mention factuelle dans le fil d'information ou le titre.",
+        "hour": "13h",
+        "excerpt": "ALLEMAGNE Le candidat du parti d'extrême droite AFD, Ulrich Siegmund, a été élu à la tête de l'exécutif de Saxe-Anhalt."
+      }
+    ]
+  },
+  {
     "id": "2026-12-08-00100",
     "date_local": "2026-12-08",
     "first_seen": "2026-12-08T02:51:49+01:00",
