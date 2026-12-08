@@ -1,5 +1,47 @@
 [
   {
+    "id": "2026-12-08-00100",
+    "date_local": "2026-12-08",
+    "first_seen": "2026-12-08T02:51:49+01:00",
+    "last_seen": "2026-12-08T02:51:49+01:00",
+    "sample_count": 1,
+    "ticker_text": "UNIVERSITES Le ministre de l'enseignement supérieur P. Baptiste annonce 15 millions de repas à 1 euro supplémentaires en 2027 par rapport à 2026.",
+    "subject_surtitre": "",
+    "subject_title": "",
+    "show_name": "L'EDITION DE LA NUIT",
+    "source_id": "x3b68jn",
+    "primary_theme": "Social, Éducation & Services publics",
+    "orientation": "gauche",
+    "axis_score": -60,
+    "parties": [
+      {
+        "party_id": "GOUV",
+        "party_name": "Gouvernement & Camp présidentiel",
+        "party_short": "Gouvernement / Macron",
+        "stance": "Neutre / Factuel",
+        "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence).",
+        "hour": "02h",
+        "excerpt": "UNIVERSITES Le ministre de l'enseignement supérieur P. Baptiste annonce 15 millions de repas à 1 euro supplémentaires en 2027 par rapport à 2026."
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-00099",
+    "date_local": "2026-12-08",
+    "first_seen": "2026-12-08T02:51:43+01:00",
+    "last_seen": "2026-12-08T02:51:46+01:00",
+    "sample_count": 2,
+    "ticker_text": "DISPARIMON Le tueur en série Francis Heaulme est mort en détention à l'âge de 67 ans.",
+    "subject_surtitre": "",
+    "subject_title": "",
+    "show_name": "L'EDITION DE LA NUIT",
+    "source_id": "x3b68jn",
+    "primary_theme": "Sécurité, Justice & Ordre public",
+    "orientation": "droite",
+    "axis_score": 65,
+    "parties": []
+  },
+  {
     "id": "2026-12-07-00098",
     "date_local": "2026-12-07",
     "first_seen": "2026-12-07T12:59:58+01:00",

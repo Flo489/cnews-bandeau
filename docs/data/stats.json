@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 98,
+  "total_unique_banners": 100,
   "subject_banners_count": 83,
-  "ticker_banners_count": 88,
+  "ticker_banners_count": 90,
   "capture_metrics": {
-    "total_frames_checked": 314,
-    "accepted_frames": 222,
+    "total_frames_checked": 317,
+    "accepted_frames": 225,
     "rejected_ads_or_jingles": 92,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 76,
@@ -12,68 +12,68 @@
       "no_cnews_banner_bar": 12,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-07T13:00:01.000+0100",
+    "last_run_at": "2026-12-08T02:51:49.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 28,
-    "label": "Centre-droit / Factuel",
+    "score": 26,
+    "label": "Neutre / Information factuelle",
     "right_themes_pct": 49,
-    "neutral_themes_pct": 40,
-    "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 98 bandeaux distincts (222 échantillons pondérés par leur durée à l'antenne) : 49% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 40% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "neutral_themes_pct": 39,
+    "left_themes_pct": 12,
+    "methodology": "Indice calculé de manière impartiale sur 100 bandeaux distincts (225 échantillons pondérés par leur durée à l'antenne) : 49% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 39% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 42,
-    "ai_score": 15,
-    "ai_justification": "L'unique bandeau analysé concerne une déclaration factuelle sur la stratégie interne de la droite et du centre en vue de la présidentielle. Le cadrage est informatif et descriptif, sans surenchère lexicale ni parti pris idéologique apparent sur cet extrait très court.",
-    "ai_parties_study": "À 12:59:58, le bandeau aborde la droite, le centre et le camp présidentiel via la déclaration de Gabriel Attal. La France Insoumise (LFI) et les autres forces de gauche ne sont pas mentionnées dans cette capture unique. Le ton employé est purement factuel."
+    "ai_score": 10,
+    "ai_justification": "L'échantillon très court (deux bandeaux 'fil info' nocturnes) présente un traitement strictement descriptif et factuel de l'actualité. La présence d'un sujet de fait divers/justice (décès d'un tueur en série) et d'un sujet social/gouvernemental (repas étudiants à 1 euro) équilibre l'agenda sans cadrage idéologique ou polémique décelable.",
+    "ai_parties_study": "Aucune mention ni critique de La France Insoumise (LFI), de Jean-Luc Mélenchon ou de la Gauche n'est présente dans cet extrait. Le Gouvernement est mentionné de façon neutre à 02:51:49 à travers l'annonce factuelle du ministre de l'Enseignement supérieur P. Baptiste concernant une mesure sociale."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 12,
-      "weighted_share_pct": 32.0,
+      "weighted_share_pct": 31.6,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 25,
-      "weighted_share_pct": 21.6,
+      "weighted_share_pct": 21.3,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
-      "unique_banners": 23,
-      "weighted_share_pct": 13.5,
+      "unique_banners": 24,
+      "weighted_share_pct": 14.2,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
-      "theme": "Actualité générale & Société",
-      "unique_banners": 20,
-      "weighted_share_pct": 11.7,
-      "color": "#64748b",
-      "orientation": "neutre"
-    },
-    {
       "theme": "Social, Éducation & Services publics",
-      "unique_banners": 4,
-      "weighted_share_pct": 11.3,
+      "unique_banners": 5,
+      "weighted_share_pct": 11.6,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
+      "theme": "Actualité générale & Société",
+      "unique_banners": 20,
+      "weighted_share_pct": 11.6,
+      "color": "#64748b",
+      "orientation": "neutre"
+    },
+    {
       "theme": "International & Géopolitique",
       "unique_banners": 12,
-      "weighted_share_pct": 6.8,
+      "weighted_share_pct": 6.7,
       "color": "#475569",
       "orientation": "neutre"
     },
     {
       "theme": "Économie, Fiscalité & Carburants",
       "unique_banners": 2,
-      "weighted_share_pct": 3.2,
+      "weighted_share_pct": 3.1,
       "color": "#d97706",
       "orientation": "droite"
     }
@@ -222,14 +222,14 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 24,
-      "weighted_occurrences": 74,
+      "total_mentions": 25,
+      "weighted_occurrences": 75,
       "critique_count": 2,
-      "neutre_count": 22,
+      "neutre_count": 23,
       "tribune_count": 0,
       "active_hours": [
         "00h (3)",
-        "02h (3)",
+        "02h (4)",
         "03h (1)",
         "04h (1)",
         "08h (1)",
@@ -375,6 +375,13 @@
           "stance": "Neutre / Factuel",
           "excerpt": "PRÉSIDENTIELLE G. Attal reconnait que la primaire à droite et au centre est compromise.",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "02:51",
+          "hour": "02h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "UNIVERSITES Le ministre de l'enseignement supérieur P. Baptiste annonce 15 millions de repas à 1 euro supplémentaires en 2027 par rapport à 2026.",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
     },
@@ -504,7 +511,7 @@
       "hour": "02h",
       "LFI": 0,
       "GAUCHE": 0,
-      "GOUV": 3,
+      "GOUV": 4,
       "LR": 0,
       "RN_DROITE_ID": 0,
       "critiques": {
@@ -1299,6 +1306,15 @@
       "stance": "Neutre / Factuel",
       "excerpt": "PRÉSIDENTIELLE G. Attal reconnait que la primaire à droite et au centre est compromise.",
       "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "02:51",
+      "hour": "02h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "UNIVERSITES Le ministre de l'enseignement supérieur P. Baptiste annonce 15 millions de repas à 1 euro supplémentaires en 2027 par rapport à 2026.",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
     }
   ],
   "hourly_distribution": [
@@ -1312,7 +1328,7 @@
     },
     {
       "hour": "02h",
-      "count": 7
+      "count": 9
     },
     {
       "hour": "03h",
@@ -1507,6 +1523,10 @@
     {
       "date": "2026-12-07",
       "count": 1
+    },
+    {
+      "date": "2026-12-08",
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1559,9 +1579,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-07T13:00:14+01:00",
+  "updated_at": "2026-12-08T02:51:59+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 10,
+      "label_positionnement": "Neutre / Information factuelle",
+      "justification_impartiale": "L'échantillon très court (deux bandeaux 'fil info' nocturnes) présente un traitement strictement descriptif et factuel de l'actualité. La présence d'un sujet de fait divers/justice (décès d'un tueur en série) et d'un sujet social/gouvernemental (repas étudiants à 1 euro) équilibre l'agenda sans cadrage idéologique ou polémique décelable.",
+      "etude_lfi_et_partis": "Aucune mention ni critique de La France Insoumise (LFI), de Jean-Luc Mélenchon ou de la Gauche n'est présente dans cet extrait. Le Gouvernement est mentionné de façon neutre à 02:51:49 à travers l'annonce factuelle du ministre de l'Enseignement supérieur P. Baptiste concernant une mesure sociale.",
+      "resume_journee": "L'actualité dans cet extrait de fil info est marquée par le décès du tueur en série Francis Heaulme en détention et par l'annonce gouvernementale d'une hausse des repas universitaires à 1 euro pour 2027.",
+      "themes_principaux": [
+        {
+          "theme": "Justice / Faits divers",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "tueur en série",
+            "Francis Heaulme",
+            "détention"
+          ]
+        },
+        {
+          "theme": "Social / Éducation",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "universités",
+            "ministre",
+            "repas à 1 euro"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Mort en détention du tueur en série Francis Heaulme à 67 ans (02:51:43)",
+        "Annonce par le ministre P. Baptiste de 15 millions de repas universitaires à 1€ supplémentaires d'ici 2027 (02:51:49)"
+      ],
+      "observation_editoriale": "L'échantillon nocturne analysé se compose exclusivement de dépêches d'actualité en continu ('Fil info'), caractérisées par un ton purement informatif sans débat ni plateau d'intervenants.",
+      "date": "2026-12-08 02:51",
+      "day_only": "2026-12-08",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-08-00100",
+      "generated_at": "2026-12-08T02:51:59+01:00"
+    },
     {
       "score_axe_politique": 15,
       "label_positionnement": "Centre-droit / Factuel",
@@ -3591,66 +3651,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-22-00057",
       "generated_at": "2026-11-22T02:35:44+01:00"
-    },
-    {
-      "score_axe_politique": 45,
-      "label_positionnement": "Droite conservatrice et souverainiste",
-      "justification_impartiale": "Le score s'explique par la mise en avant de l'actualité politique d'Éric Zemmour (droite nationale/Reconquête) à 16h58 et un cadrage anxiogène du mouvement étudiant/lycéen ('crainte d'une année blanche') à 22h36. L'agenda est tempéré par des sujets institutionnels (budget européen) et généraux (agriculture, météo).",
-      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise ou de Jean-Luc Mélenchon sur cet échantillon. La droite souverainiste et d'extrême droite est directement traitée à 16:58:02 avec le lancement de campagne d'Éric Zemmour. La gauche protestataire est abordée de manière indirecte à 22:36:41 à travers le prisme des blocages universitaires et lycéens, qualifiés par le risque 'd'une année blanche'. Le gouvernement (Élysée) apparaît factuellement dans le fil info à 16:58:02 sur la négociation du budget européen.",
-      "resume_journee": "L'antenne a traité du lancement de campagne d'Éric Zemmour pour la présidentielle 2027 à Toulon et des perturbations liées aux blocages dans les lycées et universités. En parallèle, des sujets sociétaux et institutionnels ont été relayés, notamment la préparation du Salon de l'Agriculture et les réserves de la France sur le budget de l'UE.",
-      "themes_principaux": [
-        {
-          "theme": "Présidentielle 2027 & Droite nationale",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "Zemmour",
-            "campagne",
-            "Toulon",
-            "Présidentielle 2027"
-          ]
-        },
-        {
-          "theme": "Éducation & Mouvements sociaux",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "facs",
-            "lycées bloqués",
-            "année blanche"
-          ]
-        },
-        {
-          "theme": "Agriculture & Vie quotidienne",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Salon de l'agriculture",
-            "Seraffine"
-          ]
-        },
-        {
-          "theme": "Politique européenne & Diplomatie",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Budget UE",
-            "Paris",
-            "Élysée"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "E. ZEMMOUR LANCE SA CAMPAGNE A TOULON",
-        "FACS/LYCÉES BLOQUÉS : LA CRAINTE D'UNE ANNÉE BLANCHE"
-      ],
-      "observation_editoriale": "La sélection de bandeaux montre un traitement centré sur le lancement de campagne à droite ainsi qu'un cadrage focalisé sur les conséquences néfastes potentielles des contestations scolaires et universitaires.",
-      "date": "2026-11-21 22:36",
-      "day_only": "2026-11-21",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 3,
-      "last_banner_id": "2026-11-21-00055",
-      "generated_at": "2026-11-21T22:36:55+01:00"
     }
   ]
 }
