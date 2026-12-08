@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 26,
-    "label": "Neutre / Information factuelle",
+    "score": 21,
+    "label": "Neutre / Factuel",
     "right_themes_pct": 49,
     "neutral_themes_pct": 39,
     "left_themes_pct": 12,
     "methodology": "Indice calculé de manière impartiale sur 100 bandeaux distincts (225 échantillons pondérés par leur durée à l'antenne) : 49% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 39% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 42,
-    "ai_score": 10,
-    "ai_justification": "L'échantillon très court (deux bandeaux 'fil info' nocturnes) présente un traitement strictement descriptif et factuel de l'actualité. La présence d'un sujet de fait divers/justice (décès d'un tueur en série) et d'un sujet social/gouvernemental (repas étudiants à 1 euro) équilibre l'agenda sans cadrage idéologique ou polémique décelable.",
-    "ai_parties_study": "Aucune mention ni critique de La France Insoumise (LFI), de Jean-Luc Mélenchon ou de la Gauche n'est présente dans cet extrait. Le Gouvernement est mentionné de façon neutre à 02:51:49 à travers l'annonce factuelle du ministre de l'Enseignement supérieur P. Baptiste concernant une mesure sociale."
+    "ai_score": 0,
+    "ai_justification": "Les deux bandeaux analysés relèvent de la brève d'actualité factuelle sans cadrage idéologique ou partisan visible. L'un traite d'un fait divers judiciaire (décès de Francis Heaulme) et l'autre d'une mesure sociale gouvernementale (repas étudiants à 1 euro), garantissant une neutralité de traitement.",
+    "ai_parties_study": "La France Insoumise (LFI), Jean-Luc Mélenchon et les partis d'opposition ne sont pas mentionnés dans ces séquences. Le gouvernement est abordé de manière factuelle et institutionnelle à 02:51:49 à travers l'annonce du ministre de l'Enseignement supérieur P. Baptiste."
   },
   "themes_breakdown": [
     {
@@ -1579,9 +1579,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-08T02:51:59+01:00",
+  "updated_at": "2026-12-08T09:23:45+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 0,
+      "label_positionnement": "Neutre / Factuel",
+      "justification_impartiale": "Les deux bandeaux analysés relèvent de la brève d'actualité factuelle sans cadrage idéologique ou partisan visible. L'un traite d'un fait divers judiciaire (décès de Francis Heaulme) et l'autre d'une mesure sociale gouvernementale (repas étudiants à 1 euro), garantissant une neutralité de traitement.",
+      "etude_lfi_et_partis": "La France Insoumise (LFI), Jean-Luc Mélenchon et les partis d'opposition ne sont pas mentionnés dans ces séquences. Le gouvernement est abordé de manière factuelle et institutionnelle à 02:51:49 à travers l'annonce du ministre de l'Enseignement supérieur P. Baptiste.",
+      "resume_journee": "L'antenne relaye dans son fil info l'annonce du décès du tueur en série Francis Heaulme en détention à 67 ans. Sur le plan des politiques publiques, l'accent est mis sur la reconduction et l'extension du dispositif des repas à 1 euro pour les étudiants d'ici 2027.",
+      "themes_principaux": [
+        {
+          "theme": "Justice / Faits divers",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "tueur en série",
+            "Francis Heaulme",
+            "détention"
+          ]
+        },
+        {
+          "theme": "Social / Enseignement supérieur",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "ministre",
+            "repas à 1 euro",
+            "université"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Mort en détention du tueur en série Francis Heaulme à 67 ans",
+        "Annonce de 15 millions de repas à 1 euro supplémentaires pour les étudiants en 2027"
+      ],
+      "observation_editoriale": "Sur cette très courte séquence du fil info, la hiérarchie de l'information respecte une stricte neutralité d'agence de presse, combinant faits divers d'intérêt national et annonces gouvernementales à portée sociale.",
+      "date": "2026-12-08 09:23",
+      "day_only": "2026-12-08",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-08-00100",
+      "generated_at": "2026-12-08T09:23:45+01:00"
+    },
     {
       "score_axe_politique": 10,
       "label_positionnement": "Neutre / Information factuelle",
@@ -3608,49 +3648,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-22-00057",
       "generated_at": "2026-11-22T04:19:30+01:00"
-    },
-    {
-      "score_axe_politique": 35,
-      "label_positionnement": "Droite libérale et conservatrice",
-      "justification_impartiale": "Le choix des sujets combine un débat économique axé sur la finance de marché (hausse des taux) et des brèves politiques centrées sur la droite (David Lisnard/LR) et l'extrême droite (RN). L'absence de sujets sociaux ou portés par la gauche oriente la sélection éditoriale vers le centre-droit et la droite.",
-      "etude_lfi_et_partis": "La France Insoumise (LFI) et la gauche ne sont pas abordées dans ces séquences. La droite modérée/LR est représentée à 02:35:24 via une citation offensive de David Lisnard visant les macronistes, tandis que le Rassemblement National (RN) est évoqué à 02:35:27 sur un mode factuel et institutionnel à travers l'affaire judiciaire impliquant le préfet H. Moutouh.",
-      "resume_journee": "L'antenne propose un débat d'analyse économique sur les opportunités liées à la hausse des taux d'intérêt. En parallèle, le fil d'information traite des manœuvres politiques en vue de la présidentielle à droite et des développements judiciaires touchant l'administration d'État et le RN.",
-      "themes_principaux": [
-        {
-          "theme": "Économie et Marchés financiers",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "hausse des taux",
-            "obligation",
-            "aubaine"
-          ]
-        },
-        {
-          "theme": "Vie politique et Affaires",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "présidentielle",
-            "primaire",
-            "macronistes",
-            "RN",
-            "préfet"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Débat économique : la hausse des taux obligataires vue comme une opportunité ou un risque.",
-        "Appel de David Lisnard (LR) à une primaire pour éliminer le bloc macroniste.",
-        "Mise en retrait du préfet H. Moutouh lié à une enquête pour fuites au profit du RN."
-      ],
-      "observation_editoriale": "La structure d'affichage différencie nettement le titre principal du débat (sujet macroéconomique neutre) et le bandeau d'actualité défilant (brèves politiques plus polémiques ou factuelles).",
-      "date": "2026-11-22 02:35",
-      "day_only": "2026-11-22",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-11-22-00057",
-      "generated_at": "2026-11-22T02:35:44+01:00"
     }
   ]
 }
