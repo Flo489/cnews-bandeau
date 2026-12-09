@@ -16,16 +16,16 @@
     "last_status": "filtered:no_cnews_logo_ad_or_jingle"
   },
   "political_cursor": {
-    "score": 44,
-    "label": "Droite libérale-conservatrice",
+    "score": 21,
+    "label": "Neutre & Factuel",
     "right_themes_pct": 48,
     "neutral_themes_pct": 41,
     "left_themes_pct": 11,
     "methodology": "Indice calculé de manière impartiale sur 101 bandeaux distincts (228 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 42,
-    "ai_score": 45,
-    "ai_justification": "Le positionnement est déterminé par une sélection de sujets mêlant faits divers criminels, gestion gouvernementale et actualité politique internationale marquée par la montée des droites radicales. L'agenda-setting privilégie une information factuelle sur les institutions et la sécurité, sans recours explicite à un vocabulaire militant dans ces bandeaux spécifiques.",
-    "ai_parties_study": "LFI et la gauche ne sont pas mentionnés dans ces bandeaux. Le gouvernement est cité de manière neutre via une mesure sociale (13:49:25). L'élection d'un candidat de l'AfD en Allemagne est traitée comme une information factuelle internationale, sans commentaire éditorial explicite dans le texte du bandeau."
+    "ai_score": 0,
+    "ai_justification": "L'échantillon analysé se compose exclusivement de brèves d'information factuelles (fil info). Les thèmes abordés couvrent la justice/faits divers, une annonce sociale du gouvernement et de la politique internationale sans cadrage orienté ni jugement de valeur.",
+    "ai_parties_study": "La France Insoumise (LFI) et la gauche française ne sont pas mentionnées dans cet extrait. Le gouvernement est cité de façon neutre à 02:51:49 concernant une mesure pour les étudiants, et le parti d'extrême droite allemand AfD est mentionné factuellement à 13:49:25 à l'occasion d'un résultat électoral."
   },
   "themes_breakdown": [
     {
@@ -1596,9 +1596,61 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-09T00:52:17+01:00",
+  "updated_at": "2026-12-09T08:47:11+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 0,
+      "label_positionnement": "Neutre & Factuel",
+      "justification_impartiale": "L'échantillon analysé se compose exclusivement de brèves d'information factuelles (fil info). Les thèmes abordés couvrent la justice/faits divers, une annonce sociale du gouvernement et de la politique internationale sans cadrage orienté ni jugement de valeur.",
+      "etude_lfi_et_partis": "La France Insoumise (LFI) et la gauche française ne sont pas mentionnées dans cet extrait. Le gouvernement est cité de façon neutre à 02:51:49 concernant une mesure pour les étudiants, et le parti d'extrême droite allemand AfD est mentionné factuellement à 13:49:25 à l'occasion d'un résultat électoral.",
+      "resume_journee": "L'antenne a relayé l'actualité judiciaire avec le décès du tueur en série Francis Heaulme, les annonces gouvernementales relatives aux repas étudiants à 1 euro, ainsi que les résultats des élections régionales en Allemagne.",
+      "themes_principaux": [
+        {
+          "theme": "Justice / Faits divers",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Francis Heaulme",
+            "tueur en série",
+            "détention"
+          ]
+        },
+        {
+          "theme": "Social / Enseignement supérieur",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "ministre",
+            "repas à 1 euro",
+            "universités"
+          ]
+        },
+        {
+          "theme": "International / Élections",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Allemagne",
+            "extrême droite",
+            "AfD",
+            "élection"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Mort en détention du tueur en série Francis Heaulme à 67 ans",
+        "Annonce de 15 millions de repas étudiants à 1 euro supplémentaires par le ministre P. Baptiste",
+        "Élection du candidat AfD Ulrich Siegmund en Saxe-Anhalt (Allemagne)"
+      ],
+      "observation_editoriale": "Format 'Fil info' purement factuel et descriptif, ne présentant pas de parti pris idéologique apparent sur la séquence observée.",
+      "date": "2026-12-08 08:47",
+      "day_only": "2026-12-08",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 3,
+      "last_banner_id": "2026-12-08-00101",
+      "generated_at": "2026-12-09T08:47:11+01:00"
+    },
     {
       "score_axe_politique": 45,
       "label_positionnement": "Droite libérale-conservatrice",
@@ -3630,47 +3682,6 @@
       "banners_analyzed": 4,
       "last_banner_id": "2026-11-22-00059",
       "generated_at": "2026-11-22T23:17:25+01:00"
-    },
-    {
-      "score_axe_politique": 55,
-      "label_positionnement": "Droite conservatrice",
-      "justification_impartiale": "La ligne éditoriale privilégie des thématiques liées à la stratégie électorale de la droite et des figures conservatrices comme Éric Zemmour ou David Lisnard. Le cadrage met en avant des dynamiques de sélection politique et des enjeux institutionnels, reflétant une focalisation sur les courants de droite et du centre-droit.",
-      "etude_lfi_et_partis": "La France Insoumise n'est pas mentionnée dans ces bandeaux. Le Gouvernement est évoqué indirectement via la volonté de David Lisnard d'éliminer les macronistes. Le RN est cité dans le cadre d'une enquête sur des fuites administratives, tandis que la droite est représentée par les stratégies de candidature de Lisnard et Zemmour.",
-      "resume_journee": "La séquence se concentre sur les manœuvres politiques en vue de la présidentielle et sur des questions de gouvernance administrative. Les débats portent sur les stratégies de sélection des candidats et les tensions au sein des institutions préfectorales.",
-      "themes_principaux": [
-        {
-          "theme": "Stratégie électorale",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "primaire",
-            "présidentielle",
-            "macronistes"
-          ]
-        },
-        {
-          "theme": "Actualité institutionnelle",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "préfet",
-            "RN",
-            "enquête"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Appel de David Lisnard à une primaire pour éliminer les macronistes",
-        "Démission du préfet H. Moutouh liée à une enquête sur des fuites vers le RN",
-        "Mise en avant de la stratégie de primaire d'Éric Zemmour"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information privilégie les enjeux de pouvoir et les dynamiques partisanes au détriment de sujets de société ou d'actualité internationale, avec une mise en avant marquée des figures de l'opposition de droite.",
-      "date": "2026-11-22 09:50",
-      "day_only": "2026-11-22",
-      "model_used": "gemini-3.1-flash-lite",
-      "banners_analyzed": 3,
-      "last_banner_id": "2026-11-22-00058",
-      "generated_at": "2026-11-22T09:50:33+01:00"
     }
   ]
 }
