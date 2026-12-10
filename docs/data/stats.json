@@ -17,15 +17,15 @@
   },
   "political_cursor": {
     "score": 50,
-    "label": "Droite conservatrice",
+    "label": "Droite sécuritaire & régalienne",
     "right_themes_pct": 48,
     "neutral_themes_pct": 41,
     "left_themes_pct": 11,
     "methodology": "Indice calculé de manière impartiale sur 105 bandeaux distincts (233 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 41,
     "ai_score": 60,
-    "ai_justification": "Le thème principal du débat met l'accent sur la récidive dans le trafic de stupéfiants, qualifiée explicitement de 'problème majeur', ce qui relève d'un cadrage axé sur la sécurité et la sévérité pénale. Les faits d'actualité associés dans le fil d'information relèvent de la chronique judiciaire et de la géopolitique internationale, traitées sous un angle factuel.",
-    "ai_parties_study": "La France Insoumise (LFI) et la Droite/RN ne sont pas directement mentionnées dans ces séquences. À 01:39:40, le Parti Socialiste (PS) est évoqué à travers l'agression d'une de ses élues (Julie Martinez), un fait traité sous un angle purement factuel et judiciaire (mise en examen du suspect)."
+    "ai_justification": "L'agenda-setting est concentré sur les thématiques régaliennes, la lutte contre la criminalité et la récidive pénale, présentées comme des enjeux prioritaires. Le framing met fortement l'accent sur l'insécurité et les violences, ce qui s'inscrit dans les priorités traditionnelles de la droite.",
+    "ai_parties_study": "La France Insoumise (LFI) et Jean-Luc Mélenchon ne sont pas mentionnés dans cet extrait. Le Parti Socialiste (PS) est évoqué au fil info à 01:39:40 de façon factuelle à travers la mise en examen du suspect de l'agression de l'élue Julie Martinez."
   },
   "themes_breakdown": [
     {
@@ -1621,9 +1621,50 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-10T01:39:56+01:00",
+  "updated_at": "2026-12-10T12:23:25+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 60,
+      "label_positionnement": "Droite sécuritaire & régalienne",
+      "justification_impartiale": "L'agenda-setting est concentré sur les thématiques régaliennes, la lutte contre la criminalité et la récidive pénale, présentées comme des enjeux prioritaires. Le framing met fortement l'accent sur l'insécurité et les violences, ce qui s'inscrit dans les priorités traditionnelles de la droite.",
+      "etude_lfi_et_partis": "La France Insoumise (LFI) et Jean-Luc Mélenchon ne sont pas mentionnés dans cet extrait. Le Parti Socialiste (PS) est évoqué au fil info à 01:39:40 de façon factuelle à travers la mise en examen du suspect de l'agression de l'élue Julie Martinez.",
+      "resume_journee": "Le sujet central du débat porte sur le trafic de stupéfiants sous le prisme de la récidive pénale. Le fil d'information traite d'une part de la suite judiciaire liée à l'agression d'une élue locale, et d'autre part des déclarations du Premier ministre israélien concernant l'Iran.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité & Justice",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "récidive",
+            "stupéfiants",
+            "violences",
+            "mis en examen"
+          ]
+        },
+        {
+          "theme": "International & Géopolitique",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Israël",
+            "Netanyahou",
+            "Iran"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "TRAFIC DE STUPÉFIANTS : LA RÉCIDIVE, PROBLEME MAJEUR",
+        "VIOLENCES : Le suspect de l'agression de Julie Martinez, une élue PS enceinte de plusieurs mois, a été mis en examen."
+      ],
+      "observation_editoriale": "La hiérarchisation de l'information privilégie un sujet de fond centré sur la justice pénale en titre principal, associé à des brefs d'actualité faits divers et internationaux en bas d'écran.",
+      "date": "2026-12-10 12:23",
+      "day_only": "2026-12-10",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-10-00105",
+      "generated_at": "2026-12-10T12:23:25+01:00"
+    },
     {
       "score_axe_politique": 60,
       "label_positionnement": "Droite conservatrice",
@@ -3669,36 +3710,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-11-24-00061",
       "generated_at": "2026-11-24T00:56:47+01:00"
-    },
-    {
-      "score_axe_politique": 10,
-      "label_positionnement": "Centre / Institutionnel",
-      "justification_impartiale": "L'unique bandeau analysé restitue une citation directe du président du CRIF appelant à l'union des partis républicains face à la perspective d'un second tour jugé mortifère. Le cadrage demeure institutionnel et centré sur la vie politique nationale sans parti pris éditorial explicite sur cet extrait unique.",
-      "etude_lfi_et_partis": "À 03:55:09, la déclaration du président du CRIF Yonathan Arfi évoque le besoin de dialogue entre les « partis républicains ». Aucune mention directe de LFI, du gouvernement ou du RN n'est formulée explicitement dans le bandeau, bien que la notion d'arc républicain renvoie implicitement au débat sur l'exclusion des forces jugées radicales.",
-      "resume_journee": "Le sujet traité concerne la convention du CRIF et les déclarations de son président quant au paysage électoral à venir. L'accent est mis sur l'appel au rassemblement politique pour éviter la polarisation des futurs scrutins.",
-      "themes_principaux": [
-        {
-          "theme": "Vie politique & Élections",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "CRIF",
-            "partis républicains",
-            "deuxième tour",
-            "Yonathan Arfi"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Appel du président du CRIF Yonathan Arfi au dialogue entre partis républicains à l'approche des échéances électorales."
-      ],
-      "observation_editoriale": "En raison du faible nombre de bandeaux fournis (1 seul fait d'actualité relayé sur le fil info à 03:55:09), l'analyse reflète uniquement le traitement ponctuel d'une déclaration publique brute.",
-      "date": "2026-11-23 04:52",
-      "day_only": "2026-11-23",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-11-23-00060",
-      "generated_at": "2026-11-23T04:52:15+01:00"
     }
   ]
 }
