@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 105,
-  "subject_banners_count": 86,
-  "ticker_banners_count": 95,
+  "total_unique_banners": 108,
+  "subject_banners_count": 89,
+  "ticker_banners_count": 98,
   "capture_metrics": {
-    "total_frames_checked": 326,
-    "accepted_frames": 233,
+    "total_frames_checked": 329,
+    "accepted_frames": 236,
     "rejected_ads_or_jingles": 93,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 77,
@@ -12,68 +12,68 @@
       "no_cnews_banner_bar": 12,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-10T01:39:43.000+0100",
+    "last_run_at": "2026-12-10T15:53:13.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 50,
-    "label": "Droite sécuritaire & régalienne",
+    "score": 48,
+    "label": "Droite conservatrice",
     "right_themes_pct": 48,
     "neutral_themes_pct": 41,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 105 bandeaux distincts (233 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 108 bandeaux distincts (236 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 41,
-    "ai_score": 60,
-    "ai_justification": "L'agenda-setting est concentré sur les thématiques régaliennes, la lutte contre la criminalité et la récidive pénale, présentées comme des enjeux prioritaires. Le framing met fortement l'accent sur l'insécurité et les violences, ce qui s'inscrit dans les priorités traditionnelles de la droite.",
-    "ai_parties_study": "La France Insoumise (LFI) et Jean-Luc Mélenchon ne sont pas mentionnés dans cet extrait. Le Parti Socialiste (PS) est évoqué au fil info à 01:39:40 de façon factuelle à travers la mise en examen du suspect de l'agression de l'élue Julie Martinez."
+    "ai_score": 55,
+    "ai_justification": "Le choix des thèmes prioritaires conjugue des angles d'approche sécuritaires (récidive liée au trafic de stupéfiants) et des sujets économiques axés sur la consommation et l'impact de l'inflation à Noël. Le cadrage sur la récidive reflète une ligne éditoriale traditionnellement ancrée à droite sur les enjeux de justice et de sécurité.",
+    "ai_parties_study": "Aucune mention explicite de La France Insoumise (LFI) ou de Jean-Luc Mélenchon n'a été observée dans cet échantillon. Le Parti Socialiste est mentionné de manière factuelle à 01:39:40 via l'agression d'une élue PS, tandis que l'action présidentielle d'Emmanuel Macron est rapportée de façon neutre sur les questions de Défense à 15:53:07 et 15:53:10."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 12,
-      "weighted_share_pct": 30.5,
+      "weighted_share_pct": 30.1,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
-      "unique_banners": 26,
-      "weighted_share_pct": 21.9,
+      "unique_banners": 27,
+      "weighted_share_pct": 22.0,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 25,
-      "weighted_share_pct": 14.2,
+      "weighted_share_pct": 14.0,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 21,
-      "weighted_share_pct": 11.6,
+      "weighted_share_pct": 11.4,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 5,
-      "weighted_share_pct": 11.2,
+      "weighted_share_pct": 11.0,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 14,
-      "weighted_share_pct": 7.7,
+      "weighted_share_pct": 7.6,
       "color": "#475569",
       "orientation": "neutre"
     },
     {
       "theme": "Économie, Fiscalité & Carburants",
-      "unique_banners": 2,
-      "weighted_share_pct": 3.0,
+      "unique_banners": 4,
+      "weighted_share_pct": 3.8,
       "color": "#d97706",
       "orientation": "droite"
     }
@@ -222,10 +222,10 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 26,
-      "weighted_occurrences": 76,
+      "total_mentions": 28,
+      "weighted_occurrences": 78,
       "critique_count": 2,
-      "neutre_count": 24,
+      "neutre_count": 26,
       "tribune_count": 0,
       "active_hours": [
         "00h (3)",
@@ -237,6 +237,7 @@
         "12h (1)",
         "13h (1)",
         "14h (1)",
+        "15h (2)",
         "16h (1)",
         "18h (1)",
         "19h (5)",
@@ -390,6 +391,13 @@
           "stance": "Neutre / Factuel",
           "excerpt": "ISRAEL Le Premier ministre sortant Benjamin Netanyahou a de nouveau appelé à renverser le pouvoir iranien afin de protéger Israël.",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "15:53",
+          "hour": "15h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "DEFENSE E. Macron appelle à accentuer «l'effort existentiel» de transformation des armées face à la «révolution technologique».",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
     },
@@ -411,16 +419,17 @@
       "party_name": "RN, Identité-Libertés & Droite identitaire",
       "party_short": "RN / Droite identitaire",
       "color": "#1e293b",
-      "total_mentions": 12,
-      "weighted_occurrences": 63,
+      "total_mentions": 13,
+      "weighted_occurrences": 64,
       "critique_count": 0,
-      "neutre_count": 8,
+      "neutre_count": 9,
       "tribune_count": 4,
       "active_hours": [
         "00h (1)",
         "08h (1)",
         "09h (3)",
         "13h (1)",
+        "15h (1)",
         "16h (1)",
         "18h (1)",
         "19h (4)"
@@ -487,6 +496,13 @@
           "hour": "13h",
           "stance": "Neutre / Factuel",
           "excerpt": "ALLEMAGNE Le candidat du parti d'extrême droite AFD, Ulrich Siegmund, a été élu à la tête de l'exécutif de Saxe-Anhalt.",
+          "reason": "Mention factuelle dans le fil d'information ou le titre."
+        },
+        {
+          "time": "15:53",
+          "hour": "15h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "ALLEMAGNE L'extrême droite allemande lance en Saxe-Anhalt une procédure pour résilier les contrats de l'audiovisuel public.",
           "reason": "Mention factuelle dans le fil d'information ou le titre."
         }
       ]
@@ -722,9 +738,9 @@
       "hour": "15h",
       "LFI": 0,
       "GAUCHE": 0,
-      "GOUV": 0,
+      "GOUV": 2,
       "LR": 0,
-      "RN_DROITE_ID": 0,
+      "RN_DROITE_ID": 1,
       "critiques": {
         "LFI": 0,
         "GAUCHE": 0,
@@ -1349,6 +1365,33 @@
       "stance": "Neutre / Factuel",
       "excerpt": "ISRAEL Le Premier ministre sortant Benjamin Netanyahou a de nouveau appelé à renverser le pouvoir iranien afin de protéger Israël.",
       "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "15:53",
+      "hour": "15h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "DEFENSE E. Macron appelle à accentuer «l'effort existentiel» de transformation des armées face à la «révolution technologique».",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "15:53",
+      "hour": "15h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "DEFENSE E. Macron appelle à accentuer «l'effort existentiel» de transformation des armées face à la «révolution technologique».",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "15:53",
+      "hour": "15h",
+      "party_id": "RN_DROITE_ID",
+      "party_short": "RN / Droite identitaire",
+      "stance": "Neutre / Factuel",
+      "excerpt": "ALLEMAGNE L'extrême droite allemande lance en Saxe-Anhalt une procédure pour résilier les contrats de l'audiovisuel public.",
+      "reason": "Mention factuelle dans le fil d'information ou le titre."
     }
   ],
   "hourly_distribution": [
@@ -1414,7 +1457,7 @@
     },
     {
       "hour": "15h",
-      "count": 1
+      "count": 4
     },
     {
       "hour": "16h",
@@ -1568,7 +1611,7 @@
     },
     {
       "date": "2026-12-10",
-      "count": 2
+      "count": 5
     }
   ],
   "top_keywords": [
@@ -1578,11 +1621,11 @@
     },
     {
       "keyword": "droite",
-      "count": 14
+      "count": 15
     },
     {
       "keyword": "extrême",
-      "count": 11
+      "count": 12
     },
     {
       "keyword": "racisme",
@@ -1621,9 +1664,62 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-10T12:23:25+01:00",
+  "updated_at": "2026-12-10T15:53:32+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 55,
+      "label_positionnement": "Droite conservatrice",
+      "justification_impartiale": "Le choix des thèmes prioritaires conjugue des angles d'approche sécuritaires (récidive liée au trafic de stupéfiants) et des sujets économiques axés sur la consommation et l'impact de l'inflation à Noël. Le cadrage sur la récidive reflète une ligne éditoriale traditionnellement ancrée à droite sur les enjeux de justice et de sécurité.",
+      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise (LFI) ou de Jean-Luc Mélenchon n'a été observée dans cet échantillon. Le Parti Socialiste est mentionné de manière factuelle à 01:39:40 via l'agression d'une élue PS, tandis que l'action présidentielle d'Emmanuel Macron est rapportée de façon neutre sur les questions de Défense à 15:53:07 et 15:53:10.",
+      "resume_journee": "Les séquences analysées traitent principalement de la lutte contre le trafic de stupéfiants et la récidive pénale, ainsi que des stratégies d'adaptation des ménages et des commerces face au pouvoir d'achat durant la période de Noël. L'actualité internationale et institutionnelle (Défense nationale, politique allemande et Moyen-Orient) complète le fil d'information.",
+      "themes_principaux": [
+        {
+          "theme": "Pouvoir d'achat et Consommation",
+          "occurrences": 3,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Noël",
+            "pouvoir d'achat",
+            "bons plans",
+            "enseignes"
+          ]
+        },
+        {
+          "theme": "Sécurité et Justice",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "trafic de stupéfiants",
+            "récidive",
+            "violences",
+            "mise en examen"
+          ]
+        },
+        {
+          "theme": "Défense et International",
+          "occurrences": 3,
+          "orientation": "neutre",
+          "mots_cles": [
+            "armées",
+            "Macron",
+            "Israël",
+            "Allemagne"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Trafic de stupéfiants : débat axé sur le problème majeur de la récidive",
+        "Adaptation du budget des Français et stratégies des enseignes pour Noël"
+      ],
+      "observation_editoriale": "L'antenne alterne entre des débats de société centrés sur la justice sécuritaire et des analyses de magazines économiques traitant du quotidien des consommateurs.",
+      "date": "2026-12-10 15:53",
+      "day_only": "2026-12-10",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 5,
+      "last_banner_id": "2026-12-10-00108",
+      "generated_at": "2026-12-10T15:53:32+01:00"
+    },
     {
       "score_axe_politique": 60,
       "label_positionnement": "Droite sécuritaire & régalienne",
@@ -3670,46 +3766,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-11-24-00061",
       "generated_at": "2026-11-24T08:00:16+01:00"
-    },
-    {
-      "score_axe_politique": 10,
-      "label_positionnement": "Neutre / Culturel",
-      "justification_impartiale": "L'unique extrait fourni porte sur un entretien littéraire avec l'auteur Sylvain Tesson et un fil d'actualité factuel sur une cyberattaque hospitalière. En l'absence de débats politiques ou de sujets polémiques dans cet échantillon unique, le cadrage est neutre avec une légère touche culturelle traditionnelle.",
-      "etude_lfi_et_partis": "Aucune formation politique (La France Insoumise, la Gauche, le Gouvernement ou le RN) n'est mentionnée ni traitée dans l'unique bandeau capturé à 00:56.",
-      "resume_journee": "La séquence analysée est consacrée à la promotion de l'ouvrage de l'écrivain Sylvain Tesson. En parallèle, le fil d'information annonce l'ouverture d'une enquête du parquet de Paris suite à une cyberattaque ayant ciblé le CHU de Guadeloupe.",
-      "themes_principaux": [
-        {
-          "theme": "Culture et Littérature",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Sylvain Tesson",
-            "Stacks",
-            "Albin Michel"
-          ]
-        },
-        {
-          "theme": "Justice et Cybercriminalité",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "cyberattaque",
-            "CHU de Guadeloupe",
-            "parquet de Paris"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Présence de Sylvain Tesson pour son livre 'Stacks, la traversée des mondes'",
-        "Enquête ouverte par le parquet de Paris après la cyberattaque du CHU de Guadeloupe"
-      ],
-      "observation_editoriale": "L'échantillon très restreint (un seul bandeau nocturne) se concentre sur un plateau culturel et une actualité judiciaire factuelle, ne permettant pas d'observer de biais partisan marqué.",
-      "date": "2026-11-24 00:56",
-      "day_only": "2026-11-24",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-11-24-00061",
-      "generated_at": "2026-11-24T00:56:47+01:00"
     }
   ]
 }

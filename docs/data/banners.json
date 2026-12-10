@@ -1,5 +1,83 @@
 [
   {
+    "id": "2026-12-10-00108",
+    "date_local": "2026-12-10",
+    "first_seen": "2026-12-10T15:53:13+01:00",
+    "last_seen": "2026-12-10T15:53:13+01:00",
+    "sample_count": 1,
+    "ticker_text": "ALLEMAGNE L'extrême droite allemande lance en Saxe-Anhalt une procédure pour résilier les contrats de l'audiovisuel public.",
+    "subject_surtitre": "CAROLINE CASTETS RÉDACTRICE EN CHEF DU MAGAZINE CAPITAL",
+    "subject_title": "LES ENSEIGNES OBLIGÉES DE MULTIPLIER LES \"BONS PLANS\"",
+    "show_name": "L'INFO DE VILNO",
+    "source_id": "x3b68jn",
+    "primary_theme": "Politique & Partis",
+    "orientation": "neutre",
+    "axis_score": 15,
+    "parties": [
+      {
+        "party_id": "RN_DROITE_ID",
+        "party_name": "RN, Identité-Libertés & Droite identitaire",
+        "party_short": "RN / Droite identitaire",
+        "stance": "Neutre / Factuel",
+        "reason": "Mention factuelle dans le fil d'information ou le titre.",
+        "hour": "15h",
+        "excerpt": "ALLEMAGNE L'extrême droite allemande lance en Saxe-Anhalt une procédure pour résilier les contrats de l'audiovisuel public."
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-00107",
+    "date_local": "2026-12-10",
+    "first_seen": "2026-12-10T15:53:10+01:00",
+    "last_seen": "2026-12-10T15:53:10+01:00",
+    "sample_count": 1,
+    "ticker_text": "DEFENSE E. Macron appelle à accentuer «l'effort existentiel» de transformation des armées face à la «révolution technologique».",
+    "subject_surtitre": "A LA UNE NOEL ET POUVOIR D'ACHAT A LA UNE NOÉL ET POUVOIR D'ACHAT",
+    "subject_title": "LES ENSEIGNES OBLIGÉES DE MULTIPLIER LES \"BONS PLANS\"",
+    "show_name": "L'INFO DE VILNO",
+    "source_id": "x3b68jn",
+    "primary_theme": "Économie, Fiscalité & Carburants",
+    "orientation": "droite",
+    "axis_score": 35,
+    "parties": [
+      {
+        "party_id": "GOUV",
+        "party_name": "Gouvernement & Camp présidentiel",
+        "party_short": "Gouvernement / Macron",
+        "stance": "Neutre / Factuel",
+        "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence).",
+        "hour": "15h",
+        "excerpt": "DEFENSE E. Macron appelle à accentuer «l'effort existentiel» de transformation des armées face à la «révolution technologique»."
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-00106",
+    "date_local": "2026-12-10",
+    "first_seen": "2026-12-10T15:53:07+01:00",
+    "last_seen": "2026-12-10T15:53:07+01:00",
+    "sample_count": 1,
+    "ticker_text": "DEFENSE E. Macron appelle à accentuer «l'effort existentiel» de transformation des armées face à la «révolution technologique».",
+    "subject_surtitre": "AUNE NOEL ET POUVOIR D'ACHAT A LA UNE NOÉL ET POUVOIR D'ACHAT",
+    "subject_title": "NOÉL/POUVOIR D'ACHAT : LES FRANÇAIS S'ADAPTENT !",
+    "show_name": "L'INFO DE VILNO",
+    "source_id": "x3b68jn",
+    "primary_theme": "Économie, Fiscalité & Carburants",
+    "orientation": "droite",
+    "axis_score": 35,
+    "parties": [
+      {
+        "party_id": "GOUV",
+        "party_name": "Gouvernement & Camp présidentiel",
+        "party_short": "Gouvernement / Macron",
+        "stance": "Neutre / Factuel",
+        "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence).",
+        "hour": "15h",
+        "excerpt": "DEFENSE E. Macron appelle à accentuer «l'effort existentiel» de transformation des armées face à la «révolution technologique»."
+      }
+    ]
+  },
+  {
     "id": "2026-12-10-00105",
     "date_local": "2026-12-10",
     "first_seen": "2026-12-10T01:39:43+01:00",
