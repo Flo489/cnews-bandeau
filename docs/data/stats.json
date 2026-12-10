@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 103,
-  "subject_banners_count": 84,
-  "ticker_banners_count": 93,
+  "total_unique_banners": 105,
+  "subject_banners_count": 86,
+  "ticker_banners_count": 95,
   "capture_metrics": {
-    "total_frames_checked": 324,
-    "accepted_frames": 231,
+    "total_frames_checked": 326,
+    "accepted_frames": 233,
     "rejected_ads_or_jingles": 93,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 77,
@@ -12,61 +12,61 @@
       "no_cnews_banner_bar": 12,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-09T10:53:13.000+0100",
+    "last_run_at": "2026-12-10T01:39:43.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 26,
-    "label": "Neutre / Infodivertissement et actualité internationale",
+    "score": 50,
+    "label": "Droite conservatrice",
     "right_themes_pct": 48,
     "neutral_themes_pct": 41,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 103 bandeaux distincts (231 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 105 bandeaux distincts (233 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 41,
-    "ai_score": 10,
-    "ai_justification": "Sur cet extrait très court capturé à 10:53, l'antenne privilégie l'infodivertissement culturel et une brève d'actualité internationale au Liban. L'absence de sujets de politique intérieure française ou de thématiques sociétales polarisantes sur ces bandeaux rend l'ensemble factuel et neutre.",
-    "ai_parties_study": "Aucune mention de La France Insoumise (LFI), de Jean-Luc Mélenchon, de la Gauche, du Gouvernement ou du Rassemblement National/Droite n'apparaît dans cette séquence à 10:53. Le traitement partisan est totalement absent de ces deux bandeaux."
+    "ai_score": 60,
+    "ai_justification": "Le thème principal du débat met l'accent sur la récidive dans le trafic de stupéfiants, qualifiée explicitement de 'problème majeur', ce qui relève d'un cadrage axé sur la sécurité et la sévérité pénale. Les faits d'actualité associés dans le fil d'information relèvent de la chronique judiciaire et de la géopolitique internationale, traitées sous un angle factuel.",
+    "ai_parties_study": "La France Insoumise (LFI) et la Droite/RN ne sont pas directement mentionnées dans ces séquences. À 01:39:40, le Parti Socialiste (PS) est évoqué à travers l'agression d'une de ses élues (Julie Martinez), un fait traité sous un angle purement factuel et judiciaire (mise en examen du suspect)."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 12,
-      "weighted_share_pct": 30.7,
+      "weighted_share_pct": 30.5,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 26,
-      "weighted_share_pct": 22.1,
+      "weighted_share_pct": 21.9,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
-      "unique_banners": 24,
-      "weighted_share_pct": 13.9,
+      "unique_banners": 25,
+      "weighted_share_pct": 14.2,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 21,
-      "weighted_share_pct": 11.7,
+      "weighted_share_pct": 11.6,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 5,
-      "weighted_share_pct": 11.3,
+      "weighted_share_pct": 11.2,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "International & Géopolitique",
-      "unique_banners": 13,
-      "weighted_share_pct": 7.4,
+      "unique_banners": 14,
+      "weighted_share_pct": 7.7,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -222,13 +222,14 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 25,
-      "weighted_occurrences": 75,
+      "total_mentions": 26,
+      "weighted_occurrences": 76,
       "critique_count": 2,
-      "neutre_count": 23,
+      "neutre_count": 24,
       "tribune_count": 0,
       "active_hours": [
         "00h (3)",
+        "01h (1)",
         "02h (4)",
         "03h (1)",
         "04h (1)",
@@ -382,6 +383,13 @@
           "stance": "Neutre / Factuel",
           "excerpt": "UNIVERSITES Le ministre de l'enseignement supérieur P. Baptiste annonce 15 millions de repas à 1 euro supplémentaires en 2027 par rapport à 2026.",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "01:39",
+          "hour": "01h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "ISRAEL Le Premier ministre sortant Benjamin Netanyahou a de nouveau appelé à renverser le pouvoir iranien afin de protéger Israël.",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
     },
@@ -504,7 +512,7 @@
       "hour": "01h",
       "LFI": 0,
       "GAUCHE": 0,
-      "GOUV": 0,
+      "GOUV": 1,
       "LR": 0,
       "RN_DROITE_ID": 0,
       "critiques": {
@@ -1332,6 +1340,15 @@
       "stance": "Neutre / Factuel",
       "excerpt": "ALLEMAGNE Le candidat du parti d'extrême droite AFD, Ulrich Siegmund, a été élu à la tête de l'exécutif de Saxe-Anhalt.",
       "reason": "Mention factuelle dans le fil d'information ou le titre."
+    },
+    {
+      "time": "01:39",
+      "hour": "01h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "ISRAEL Le Premier ministre sortant Benjamin Netanyahou a de nouveau appelé à renverser le pouvoir iranien afin de protéger Israël.",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
     }
   ],
   "hourly_distribution": [
@@ -1341,7 +1358,7 @@
     },
     {
       "hour": "01h",
-      "count": 4
+      "count": 6
     },
     {
       "hour": "02h",
@@ -1548,6 +1565,10 @@
     {
       "date": "2026-12-09",
       "count": 2
+    },
+    {
+      "date": "2026-12-10",
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1600,9 +1621,50 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-09T10:53:28+01:00",
+  "updated_at": "2026-12-10T01:39:56+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 60,
+      "label_positionnement": "Droite conservatrice",
+      "justification_impartiale": "Le thème principal du débat met l'accent sur la récidive dans le trafic de stupéfiants, qualifiée explicitement de 'problème majeur', ce qui relève d'un cadrage axé sur la sécurité et la sévérité pénale. Les faits d'actualité associés dans le fil d'information relèvent de la chronique judiciaire et de la géopolitique internationale, traitées sous un angle factuel.",
+      "etude_lfi_et_partis": "La France Insoumise (LFI) et la Droite/RN ne sont pas directement mentionnées dans ces séquences. À 01:39:40, le Parti Socialiste (PS) est évoqué à travers l'agression d'une de ses élues (Julie Martinez), un fait traité sous un angle purement factuel et judiciaire (mise en examen du suspect).",
+      "resume_journee": "L'antenne consacre son sujet de débat principal aux problématiques de récidive liées au trafic de stupéfiants. En parallèle, le fil d'information déroule des faits de violences physiques en France et les déclarations stratégiques de Benjamin Netanyahou concernant l'Iran.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et Justice",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "trafic de stupéfiants",
+            "récidive",
+            "violences",
+            "mis en examen"
+          ]
+        },
+        {
+          "theme": "Géopolitique et Relations internationales",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Israël",
+            "Netanyahou",
+            "Iran"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Trafic de stupéfiants et récidive qualifiée de problème majeur",
+        "Mise en examen du suspect de l'agression de l'élue PS Julie Martinez"
+      ],
+      "observation_editoriale": "La simultanéité d'un plateau de débat sur la récidive criminelle et d'un fil info rapportant une agression d'élue renforce la prédominance des thématiques sécuritaires dans la hiérarchie de l'information.",
+      "date": "2026-12-10 01:39",
+      "day_only": "2026-12-10",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-10-00105",
+      "generated_at": "2026-12-10T01:39:56+01:00"
+    },
     {
       "score_axe_politique": 10,
       "label_positionnement": "Neutre / Infodivertissement et actualité internationale",
@@ -3637,36 +3699,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-11-23-00060",
       "generated_at": "2026-11-23T04:52:15+01:00"
-    },
-    {
-      "score_axe_politique": 20,
-      "label_positionnement": "Centre-droit / Institutionnel",
-      "justification_impartiale": "L'unique bandeau capturé rapporte une citation directe de Yonathan Arfi lors de la convention du CRIF, sans altération éditoriale. Le sujet relève du débat institutionnel et de la stratégie électorale des partis dits républicains.",
-      "etude_lfi_et_partis": "À 03:55, la citation de Y. Arfi fait référence implicitement aux oppositions radicales (visant traditionnellement LFI et le RN) en évoquant un 'deuxième tour mortifère'. Le traitement par CNews à cet instant précis reste factuel et se borne à citer le président du CRIF.",
-      "resume_journee": "L'antenne relaye une prise de parole issue de la convention du CRIF centrée sur les futures échéances présidentielles. L'intervenant y appelle au dialogue entre les formations politiques républicaines.",
-      "themes_principaux": [
-        {
-          "theme": "Vie politique & Élections",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "CRIF",
-            "partis républicains",
-            "deuxième tour",
-            "Yonathan Arfi"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Appel du président du CRIF au rassemblement des partis républicains"
-      ],
-      "observation_editoriale": "Échantillon composé d'un unique bandeau de fil info à 03:55:09. La retranscription d'une citation brute ne permet pas de dégager une ligne éditoriale complexe sur cette seule occurrence.",
-      "date": "2026-11-23 03:55",
-      "day_only": "2026-11-23",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-11-23-00060",
-      "generated_at": "2026-11-23T03:55:22+01:00"
     }
   ]
 }
