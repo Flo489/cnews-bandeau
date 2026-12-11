@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 38,
-    "label": "Centre-droit / Droite républicaine",
+    "score": 36,
+    "label": "Centre-droit / Droite parlementaire",
     "right_themes_pct": 48,
     "neutral_themes_pct": 41,
     "left_themes_pct": 11,
     "methodology": "Indice calculé de manière impartiale sur 109 bandeaux distincts (237 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 41,
-    "ai_score": 35,
-    "ai_justification": "Le bandeau unique analysé porte sur les perspectives politiques de la droite et du centre-droit en vue de l'élection présidentielle de 2027, à travers l'intervention d'Hervé Morin consacrée à David Lisnard. Le cadrage est axé sur les dynamiques internes et les figures de la droite républicaine.",
-    "ai_parties_study": "À 08h29, l'antenne donne la parole à Hervé Morin (Les Centristes) pour évoquer le rôle et les défis de David Lisnard (LR). La France Insoumise, la gauche et le gouvernement ne sont pas évoqués dans ce bandeau."
+    "ai_score": 30,
+    "ai_justification": "L'unique bandeau analysé porte sur la perspective de l'élection présidentielle de 2027 au sein de la droite et du centre-droit, en donnant la parole à Hervé Morin à propos de David Lisnard. Le cadrage est axé sur la vie politique interne des partis du centre et de la droite républicaine sans aborder de sujets polémiques ou sécuritaires sur cette séquence.",
+    "ai_parties_study": "La France Insoumise (LFI) ainsi que la gauche ne sont pas mentionnées dans cet unique bandeau (08:29:55). Le traitement est centré de manière neutre sur des figures du centre-droit (Hervé Morin) et de la droite républicaine (David Lisnard)."
   },
   "themes_breakdown": [
     {
@@ -1664,9 +1664,40 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-11T08:30:11+01:00",
+  "updated_at": "2026-12-11T13:11:20+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 30,
+      "label_positionnement": "Centre-droit / Droite parlementaire",
+      "justification_impartiale": "L'unique bandeau analysé porte sur la perspective de l'élection présidentielle de 2027 au sein de la droite et du centre-droit, en donnant la parole à Hervé Morin à propos de David Lisnard. Le cadrage est axé sur la vie politique interne des partis du centre et de la droite républicaine sans aborder de sujets polémiques ou sécuritaires sur cette séquence.",
+      "etude_lfi_et_partis": "La France Insoumise (LFI) ainsi que la gauche ne sont pas mentionnées dans cet unique bandeau (08:29:55). Le traitement est centré de manière neutre sur des figures du centre-droit (Hervé Morin) et de la droite républicaine (David Lisnard).",
+      "resume_journee": "La séquence analysée traite de l'échiquier politique en vue de l'élection présidentielle de 2027. L'accent est mis sur les figures du centre-droit et de la droite parlementaire, notamment les ambitions et défis de David Lisnard commentés par Hervé Morin.",
+      "themes_principaux": [
+        {
+          "theme": "Politique nationale / Élection présidentielle 2027",
+          "occurrences": 1,
+          "orientation": "centre-droit",
+          "mots_cles": [
+            "2027",
+            "défis",
+            "David Lisnard",
+            "Hervé Morin",
+            "Les Centristes"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "2027 : Les prochains défis pour David Lisnard (intervenant : Hervé Morin)"
+      ],
+      "observation_editoriale": "Échantillon restreint à un seul bandeau axé sur la politique institutionnelle et les dynamiques internes à la droite et au centre en vue de 2027.",
+      "date": "2026-12-11 13:11",
+      "day_only": "2026-12-11",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-11-00109",
+      "generated_at": "2026-12-11T13:11:20+01:00"
+    },
     {
       "score_axe_politique": 35,
       "label_positionnement": "Centre-droit / Droite républicaine",
@@ -3714,46 +3745,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-25-00064",
       "generated_at": "2026-11-25T04:42:02+01:00"
-    },
-    {
-      "score_axe_politique": 45,
-      "label_positionnement": "Droite libérale-conservatrice",
-      "justification_impartiale": "Le positionnement reflète une ligne éditoriale axée sur les figures intellectuelles de droite et les enjeux de sécurité intérieure. Le choix des intervenants et la mise en avant de thématiques régaliennes confirment une orientation conservatrice marquée.",
-      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise ou de la gauche n'est relevée dans ces bandeaux. Le traitement se concentre sur des figures d'autorité ou des personnalités culturelles, sans confrontation partisane directe sur ces segments précis.",
-      "resume_journee": "La séquence se concentre sur des sujets de société, de culture et d'actualité judiciaire. Les thèmes abordés oscillent entre la promotion littéraire et le suivi de dossiers sécuritaires et cybernétiques.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et Justice",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "cyberattaque",
-            "procès",
-            "policier",
-            "justice"
-          ]
-        },
-        {
-          "theme": "Culture et Société",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Sylvain Tesson",
-            "littérature"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Ouverture d'une enquête sur la cyberattaque du CHU de Guadeloupe",
-        "Décision de la cour d'appel de Versailles concernant le procès du policier impliqué dans l'affaire Nahel"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information privilégie le traitement de l'actualité judiciaire sensible, couplé à une mise en avant de personnalités intellectuelles, caractéristique de la ligne éditoriale de la chaîne.",
-      "date": "2026-11-24 10:42",
-      "day_only": "2026-11-24",
-      "model_used": "gemini-3.1-flash-lite",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-11-24-00062",
-      "generated_at": "2026-11-24T10:42:26+01:00"
     }
   ]
 }
