@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 108,
-  "subject_banners_count": 89,
+  "total_unique_banners": 109,
+  "subject_banners_count": 90,
   "ticker_banners_count": 98,
   "capture_metrics": {
-    "total_frames_checked": 329,
-    "accepted_frames": 236,
+    "total_frames_checked": 330,
+    "accepted_frames": 237,
     "rejected_ads_or_jingles": 93,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 77,
@@ -12,47 +12,47 @@
       "no_cnews_banner_bar": 12,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-10T15:53:13.000+0100",
+    "last_run_at": "2026-12-11T08:29:55.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 48,
-    "label": "Droite conservatrice",
+    "score": 38,
+    "label": "Centre-droit / Droite républicaine",
     "right_themes_pct": 48,
     "neutral_themes_pct": 41,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 108 bandeaux distincts (236 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 109 bandeaux distincts (237 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 41,
-    "ai_score": 55,
-    "ai_justification": "Le choix des thèmes prioritaires conjugue des angles d'approche sécuritaires (récidive liée au trafic de stupéfiants) et des sujets économiques axés sur la consommation et l'impact de l'inflation à Noël. Le cadrage sur la récidive reflète une ligne éditoriale traditionnellement ancrée à droite sur les enjeux de justice et de sécurité.",
-    "ai_parties_study": "Aucune mention explicite de La France Insoumise (LFI) ou de Jean-Luc Mélenchon n'a été observée dans cet échantillon. Le Parti Socialiste est mentionné de manière factuelle à 01:39:40 via l'agression d'une élue PS, tandis que l'action présidentielle d'Emmanuel Macron est rapportée de façon neutre sur les questions de Défense à 15:53:07 et 15:53:10."
+    "ai_score": 35,
+    "ai_justification": "Le bandeau unique analysé porte sur les perspectives politiques de la droite et du centre-droit en vue de l'élection présidentielle de 2027, à travers l'intervention d'Hervé Morin consacrée à David Lisnard. Le cadrage est axé sur les dynamiques internes et les figures de la droite républicaine.",
+    "ai_parties_study": "À 08h29, l'antenne donne la parole à Hervé Morin (Les Centristes) pour évoquer le rôle et les défis de David Lisnard (LR). La France Insoumise, la gauche et le gouvernement ne sont pas évoqués dans ce bandeau."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 12,
-      "weighted_share_pct": 30.1,
+      "weighted_share_pct": 30.0,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 27,
-      "weighted_share_pct": 22.0,
+      "weighted_share_pct": 21.9,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 25,
-      "weighted_share_pct": 14.0,
+      "weighted_share_pct": 13.9,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 21,
-      "weighted_share_pct": 11.4,
+      "unique_banners": 22,
+      "weighted_share_pct": 11.8,
       "color": "#64748b",
       "orientation": "neutre"
     },
@@ -1429,7 +1429,7 @@
     },
     {
       "hour": "08h",
-      "count": 6
+      "count": 7
     },
     {
       "hour": "09h",
@@ -1493,10 +1493,6 @@
     }
   ],
   "daily_counts": [
-    {
-      "date": "2026-11-11",
-      "count": 17
-    },
     {
       "date": "2026-11-12",
       "count": 5
@@ -1612,6 +1608,10 @@
     {
       "date": "2026-12-10",
       "count": 5
+    },
+    {
+      "date": "2026-12-11",
+      "count": 1
     }
   ],
   "top_keywords": [
@@ -1664,9 +1664,39 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-10T15:53:32+01:00",
+  "updated_at": "2026-12-11T08:30:11+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 35,
+      "label_positionnement": "Centre-droit / Droite républicaine",
+      "justification_impartiale": "Le bandeau unique analysé porte sur les perspectives politiques de la droite et du centre-droit en vue de l'élection présidentielle de 2027, à travers l'intervention d'Hervé Morin consacrée à David Lisnard. Le cadrage est axé sur les dynamiques internes et les figures de la droite républicaine.",
+      "etude_lfi_et_partis": "À 08h29, l'antenne donne la parole à Hervé Morin (Les Centristes) pour évoquer le rôle et les défis de David Lisnard (LR). La France Insoumise, la gauche et le gouvernement ne sont pas évoqués dans ce bandeau.",
+      "resume_journee": "La séquence analysée aborde les enjeux stratégiques de la droite en vue de l'élection présidentielle de 2027. L'attention est portée sur la figure de David Lisnard commentée par Hervé Morin.",
+      "themes_principaux": [
+        {
+          "theme": "Élection présidentielle 2027 / Vie politique à droite",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "2027",
+            "David Lisnard",
+            "Hervé Morin",
+            "défis"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Débat sur les défis de David Lisnard en vue de 2027 avec Hervé Morin"
+      ],
+      "observation_editoriale": "Échantillon composé d'une seule capture d'écran centrée sur la politique intérieure et le débat d'idées au sein du centre-droit.",
+      "date": "2026-12-11 08:30",
+      "day_only": "2026-12-11",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-11-00109",
+      "generated_at": "2026-12-11T08:30:11+01:00"
+    },
     {
       "score_axe_politique": 55,
       "label_positionnement": "Droite conservatrice",
@@ -3724,48 +3754,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-24-00062",
       "generated_at": "2026-11-24T10:42:26+01:00"
-    },
-    {
-      "score_axe_politique": 40,
-      "label_positionnement": "Centre-droit culturel",
-      "justification_impartiale": "L'invitation d'un écrivain et voyageur reconnu comme Sylvain Tesson oriente l'antenne vers des sujets culturels et littéraires, s'éloignant temporairement des polémiques strictement politiques tout en s'inscrivant dans une ligne éditoriale axée sur les figures intellectuelles conservatrices ou traditionnelles.",
-      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise (LFI), de la gauche, du gouvernement ou de la droite/RN dans le bandeau analysé à 00:56:30, l'émission se concentrant exclusivement sur la promotion littéraire et culturelle.",
-      "resume_journee": "L'antenne a mis en avant la parution du nouvel ouvrage de l'écrivain Sylvain Tesson, tout en couvrant l'actualité institutionnelle avec l'ouverture d'une enquête judiciaire suite à une cyberattaque visant un établissement de santé en Guadeloupe.",
-      "themes_principaux": [
-        {
-          "theme": "Culture et Littérature",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "Sylvain Tesson",
-            "auteur",
-            "livre",
-            "débat"
-          ]
-        },
-        {
-          "theme": "Faits divers et Cybercriminalité",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "cyberattaque",
-            "parquet de Paris",
-            "enquête",
-            "Guadeloupe"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Présentation de l'essai 'Stacks, la traversée des mondes' par Sylvain Tesson",
-        "Ouverture d'une enquête du parquet de Paris après la cyberattaque du CHU de Guadeloupe"
-      ],
-      "observation_editoriale": "La séquence analysée combine une interview culturelle à forte visibilité médiatique et le rappel des faits d'actualité judiciaire et sécuritaire par le biais du fil info.",
-      "date": "2026-11-24 08:00",
-      "day_only": "2026-11-24",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-11-24-00061",
-      "generated_at": "2026-11-24T08:00:16+01:00"
     }
   ]
 }
