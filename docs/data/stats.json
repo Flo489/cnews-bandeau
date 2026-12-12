@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 30,
-    "label": "Centre-droit",
+    "score": 28,
+    "label": "Neutre / Centre-Droit",
     "right_themes_pct": 48,
     "neutral_themes_pct": 41,
     "left_themes_pct": 11,
     "methodology": "Indice calculé de manière impartiale sur 110 bandeaux distincts (238 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 41,
-    "ai_score": 20,
-    "ai_justification": "Le positionnement reflète un équilibre entre des thématiques de la vie quotidienne (pouvoir d'achat et inflation alimentaire) et des sujets régaliens institutionnels (sécurité et narcotrafic outre-mer), traités de manière factuelle à cette heure tardive.",
-    "ai_parties_study": "À 01:47, mention institutionnelle de l'action du Président de la République (exécutif) concernant le renforcement des moyens contre le narcotrafic aux Antilles, sans mention directe de La France Insoumise ou des partis d'opposition sur ce créneau horaire."
+    "ai_score": 15,
+    "ai_justification": "L'unique extrait analysé combine une préoccupation socio-économique du quotidien (l'inflation et le coût de la vie durant les fêtes) avec l'actualité sécuritaire du gouvernement (lutte contre le narcotrafic aux Antilles). La formulation demeure factuelle et institutionnelle, sans biais partisan marqué.",
+    "ai_parties_study": "La France Insoumise (LFI) et la Gauche ne sont pas mentionnées dans ce bandeau unique capturé à 01:47:52. Le gouvernement (Emmanuel Macron) est cité de manière factuelle et neutre à travers l'annonce d'un renforcement des moyens de lutte contre le narcotrafic en Martinique."
   },
   "themes_breakdown": [
     {
@@ -1680,9 +1680,50 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-12T01:48:13+01:00",
+  "updated_at": "2026-12-12T13:23:41+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 15,
+      "label_positionnement": "Neutre / Centre-Droit",
+      "justification_impartiale": "L'unique extrait analysé combine une préoccupation socio-économique du quotidien (l'inflation et le coût de la vie durant les fêtes) avec l'actualité sécuritaire du gouvernement (lutte contre le narcotrafic aux Antilles). La formulation demeure factuelle et institutionnelle, sans biais partisan marqué.",
+      "etude_lfi_et_partis": "La France Insoumise (LFI) et la Gauche ne sont pas mentionnées dans ce bandeau unique capturé à 01:47:52. Le gouvernement (Emmanuel Macron) est cité de manière factuelle et neutre à travers l'annonce d'un renforcement des moyens de lutte contre le narcotrafic en Martinique.",
+      "resume_journee": "Le sujet principal du débat porte sur la hausse des prix des denrées alimentaires à l'approche des fêtes de fin d'année, illustrée par le coût de la dinde de Noël. Le fil d'information synthétise quant à lui le déplacement d'Emmanuel Macron en Martinique et ses annonces sécuritaires contre le narcotrafic.",
+      "themes_principaux": [
+        {
+          "theme": "Pouvoir d'achat et inflation",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "dinde de Noël",
+            "plus chère",
+            "prix"
+          ]
+        },
+        {
+          "theme": "Sécurité et narcotrafic",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "narcotrafic",
+            "Macron",
+            "Antilles",
+            "moyens"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Hausses de prix pour les repas de Noël (dinde)",
+        "Annonces d'Emmanuel Macron en Martinique sur le narcotrafic aux Antilles"
+      ],
+      "observation_editoriale": "Analyse réalisée sur un échantillon restreint à un seul bandeau TV, associant un sujet d'actualité de consommation à une annonce de politique sécuritaire de l'exécutif.",
+      "date": "2026-12-12 13:23",
+      "day_only": "2026-12-12",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-12-00110",
+      "generated_at": "2026-12-12T13:23:41+01:00"
+    },
     {
       "score_axe_politique": 20,
       "label_positionnement": "Centre-droit",
@@ -3700,57 +3741,6 @@
       "banners_analyzed": 3,
       "last_banner_id": "2026-11-25-00065",
       "generated_at": "2026-11-25T14:35:59+01:00"
-    },
-    {
-      "score_axe_politique": 45,
-      "label_positionnement": "Centre-droit à Droite conservatrice",
-      "justification_impartiale": "L'agenda est dominé en titre principal par le thème de la gestion des flux migratoires et du contrôle des frontières via une décision de la CEDH. Le fil d'actualité traite des tractations internes à la droite/centre-droit (Attal/Philippe) et de l'action législative du gouvernement sur le logement, sans présence de sujets à caractère social portés par la gauche.",
-      "etude_lfi_et_partis": "Aucune mention de La France Insoumise (LFI), de Jean-Luc Mélenchon ou des partis de gauche n'apparaît dans ces séquences de 04:41. Le traitement des partis politiques se concentre exclusivement sur les relations internes au centre-droit (Gabriel Attal interpellant Édouard Philippe à 04:41:48) et sur l'activité parlementaire du gouvernement concernant le logement (04:41:42), adoptant une tonalité factuelle d'information politique.",
-      "resume_journee": "À 04:41, le sujet principal de débat porte sur l'aval donné par la CEDH à certains refoulements de migrants. En parallèle, le fil d'information rend compte de l'adoption du projet de loi sur le logement à l'Assemblée et des débats stratégiques entre Gabriel Attal et Édouard Philippe concernant la sélection du candidat du centre-droit.",
-      "themes_principaux": [
-        {
-          "theme": "Immigration et Justice européenne",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "migrants",
-            "CEDH",
-            "refoulements"
-          ]
-        },
-        {
-          "theme": "Politique interne & Centre-droit",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "Attal",
-            "Philippe",
-            "primaire",
-            "centre"
-          ]
-        },
-        {
-          "theme": "Action gouvernementale et logement",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Assemblée nationale",
-            "loi",
-            "logement"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "MIGRANTS : LA CEDH VALIDE CERTAINS REFOULEMENTS",
-        "G. Attal exhorte É. Philippe à trouver «une autre modalité de départage» s’il refuse la primaire de la droite et du centre."
-      ],
-      "observation_editoriale": "La hiérarchisation de l'information place un sujet régalien (migration/CEDH) en titre de débat principal permanent, tandis que les actualités institutionnelles et politiciennes défilent en bandeau secondaire.",
-      "date": "2026-11-25 06:33",
-      "day_only": "2026-11-25",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-11-25-00064",
-      "generated_at": "2026-11-25T06:33:44+01:00"
     }
   ]
 }
