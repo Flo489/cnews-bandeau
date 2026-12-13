@@ -24,8 +24,8 @@
     "methodology": "Indice calculé de manière impartiale sur 111 bandeaux distincts (239 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 41,
     "ai_score": 0,
-    "ai_justification": "L'unique bandeau analysé concerne un résultat sportif neutre (football), ne permettant pas de caractériser un positionnement politique ou une orientation idéologique spécifique pour cette séquence.",
-    "ai_parties_study": "Aucune mention de La France Insoumise, de la Gauche, du Gouvernement ou de la Droite/RN n'est présente dans les bandeaux recueillis à cette heure (06:59)."
+    "ai_justification": "L'analyse d'un unique bandeau sportif neutre sur le football ne permet pas de caractériser une orientation politique marquée pour cette séquence, positionnant par défaut le score au centre.",
+    "ai_parties_study": "Aucune mention de La France Insoumise, de la gauche, du gouvernement ou de la droite n'est présente dans le bandeau analysé à 06:59:19."
   },
   "themes_breakdown": [
     {
@@ -1680,9 +1680,38 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-13T06:59:28+01:00",
+  "updated_at": "2026-12-13T11:07:58+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 0,
+      "label_positionnement": "Centre/Neutre",
+      "justification_impartiale": "L'analyse d'un unique bandeau sportif neutre sur le football ne permet pas de caractériser une orientation politique marquée pour cette séquence, positionnant par défaut le score au centre.",
+      "etude_lfi_et_partis": "Aucune mention de La France Insoumise, de la gauche, du gouvernement ou de la droite n'est présente dans le bandeau analysé à 06:59:19.",
+      "resume_journee": "L'unique information relevée concerne l'actualité sportive avec la victoire du Paris Saint-Germain face au Paris FC en Ligue 1.",
+      "themes_principaux": [
+        {
+          "theme": "Sport",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "football",
+            "PSG",
+            "Ligue 1"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Victoire du PSG face au PFC (2-0) en Ligue 1"
+      ],
+      "observation_editoriale": "Échantillon unique et non politique, insuffisant pour dresser une observation approfondie de la ligne éditoriale globale sur la tranche.",
+      "date": "2026-12-13 11:07",
+      "day_only": "2026-12-13",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-13-00111",
+      "generated_at": "2026-12-13T11:07:58+01:00"
+    },
     {
       "score_axe_politique": 0,
       "label_positionnement": "Centre/Neutre",
@@ -3670,56 +3699,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-26-00068",
       "generated_at": "2026-11-26T05:33:43+01:00"
-    },
-    {
-      "score_axe_politique": 65,
-      "label_positionnement": "Droite à droite radicale",
-      "justification_impartiale": "La sélection des thèmes accorde une place centrale aux questions d'immigration, de sécurité et d'ordre public (CEDH, refoulement des migrants, consignes de sécurité pour Hanouka). Le traitement éditorial privilégie des angles axés sur la régulation stricte et la fermeté régalienne.",
-      "etude_lfi_et_partis": "Les partis de gauche et La France Insoumise ne font l'objet d'aucun sujet valorisant ou d'exposition directe dans les bandeaux analysés, tandis que les tensions au sein de la droite et du centre (entre G. Attal et É. Philippe) sont abordées sous l'angle de la stratégie politique, sans mention explicite de LFI.",
-      "resume_journee": "L'antenne s'est articulée autour de sujets régaliens et sociétaux majeurs, incluant la validation par la CEDH de certains refoulements de migrants, des consignes de sécurité préfectorales liées à Hanouka, ainsi que des actualités institutionnelles et sportives.",
-      "themes_principaux": [
-        {
-          "theme": "Immigration et Justice européenne",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "migrants",
-            "CEDH",
-            "refoulements"
-          ]
-        },
-        {
-          "theme": "Sécurité et Ordre public",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "Hanouka",
-            "préfets",
-            "alerte"
-          ]
-        },
-        {
-          "theme": "Vie politique et Majorité",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "Attal",
-            "Philippe",
-            "primaire"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "MIGRANTS : LA CEDH VALIDE CERTAINS REFOULEMENTS",
-        "HANOUKA : LAURENT NUNEZ MET LES PRÉFETS EN ALERTE"
-      ],
-      "observation_editoriale": "La hiérarchisation de l'information met en avant des problématiques sécuritaires et migratoires, confirmant la ligne éditoriale axée sur les questions régaliennes.",
-      "date": "2026-11-25 23:47",
-      "day_only": "2026-11-25",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 4,
-      "last_banner_id": "2026-11-25-00066",
-      "generated_at": "2026-11-25T23:47:24+01:00"
     }
   ]
 }
