@@ -1,44 +1,44 @@
 {
-  "total_unique_banners": 111,
-  "subject_banners_count": 91,
-  "ticker_banners_count": 100,
+  "total_unique_banners": 112,
+  "subject_banners_count": 92,
+  "ticker_banners_count": 101,
   "capture_metrics": {
-    "total_frames_checked": 335,
-    "accepted_frames": 239,
-    "rejected_ads_or_jingles": 96,
+    "total_frames_checked": 337,
+    "accepted_frames": 240,
+    "rejected_ads_or_jingles": 97,
     "rejected_reasons": {
-      "no_cnews_logo_ad_or_jingle": 79,
+      "no_cnews_logo_ad_or_jingle": 80,
       "empty_ocr_text": 3,
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-13T06:59:19.000+0100",
-    "last_status": "broadcast_captured"
+    "last_run_at": "2026-12-13T22:20:28.000+0100",
+    "last_status": "filtered:no_cnews_logo_ad_or_jingle"
   },
   "political_cursor": {
-    "score": 20,
-    "label": "Centre/Neutre",
+    "score": 43,
+    "label": "Centre-droit / Droite traditionnelle",
     "right_themes_pct": 48,
     "neutral_themes_pct": 41,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 111 bandeaux distincts (239 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 112 bandeaux distincts (240 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 41,
-    "ai_score": 0,
-    "ai_justification": "L'analyse d'un unique bandeau sportif neutre sur le football ne permet pas de caractériser une orientation politique marquée pour cette séquence, positionnant par défaut le score au centre.",
-    "ai_parties_study": "Aucune mention de La France Insoumise, de la gauche, du gouvernement ou de la droite n'est présente dans le bandeau analysé à 06:59:19."
+    "ai_score": 45,
+    "ai_justification": "L'échantillon restreint montre un cadrage favorable envers David Lisnard (droite/LR), qualifiant son événement de 'démonstration de force réussie' à 22h20. L'actualité religieuse au fil info complète ce traitement, sans qu'aucun thème de gauche ou à caractère social ne soit représenté dans ces extraits.",
+    "ai_parties_study": "Aucune mention de La France Insoumise (LFI), de Jean-Luc Mélenchon ni du Gouvernement n'est présente dans les bandeaux capturés. Le traitement des partis se limite à une couverture valorisante de David Lisnard (droite républicaine) à 22h20."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
-      "unique_banners": 12,
-      "weighted_share_pct": 29.7,
+      "unique_banners": 13,
+      "weighted_share_pct": 30.0,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 27,
-      "weighted_share_pct": 21.8,
+      "weighted_share_pct": 21.7,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
@@ -59,7 +59,7 @@
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 5,
-      "weighted_share_pct": 10.9,
+      "weighted_share_pct": 10.8,
       "color": "#2563eb",
       "orientation": "gauche"
     },
@@ -1501,7 +1501,7 @@
     },
     {
       "hour": "22h",
-      "count": 1
+      "count": 2
     },
     {
       "hour": "23h",
@@ -1627,7 +1627,7 @@
     },
     {
       "date": "2026-12-13",
-      "count": 1
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1680,9 +1680,58 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-13T11:07:58+01:00",
+  "updated_at": "2026-12-13T22:20:40+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 45,
+      "label_positionnement": "Centre-droit / Droite traditionnelle",
+      "justification_impartiale": "L'échantillon restreint montre un cadrage favorable envers David Lisnard (droite/LR), qualifiant son événement de 'démonstration de force réussie' à 22h20. L'actualité religieuse au fil info complète ce traitement, sans qu'aucun thème de gauche ou à caractère social ne soit représenté dans ces extraits.",
+      "etude_lfi_et_partis": "Aucune mention de La France Insoumise (LFI), de Jean-Luc Mélenchon ni du Gouvernement n'est présente dans les bandeaux capturés. Le traitement des partis se limite à une couverture valorisante de David Lisnard (droite républicaine) à 22h20.",
+      "resume_journee": "La journée observée traite de résultats sportifs en matinée (victoire du PSG en Ligue 1). En soirée, l'antenne se concentre sur l'actualité politique de droite avec la réunion de David Lisnard à Lyon et sur les nominations au Vatican.",
+      "themes_principaux": [
+        {
+          "theme": "Politique nationale",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "David Lisnard",
+            "démonstration de force",
+            "Lyon"
+          ]
+        },
+        {
+          "theme": "Sport",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "PSG",
+            "PFC",
+            "Ligue 1"
+          ]
+        },
+        {
+          "theme": "Religion",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Pape",
+            "cardinaux"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Démonstration de force de David Lisnard à Lyon (22:20)",
+        "Création de sept nouveaux cardinaux par le Pape (22:20)"
+      ],
+      "observation_editoriale": "L'analyse porte sur un volume très réduit de 2 bandeaux. On note l'utilisation d'un vocabulaire mélioratif ('réussit', 'démonstration de force') dans la formulation du titre de débat consacré à une figure de la droite.",
+      "date": "2026-12-13 22:20",
+      "day_only": "2026-12-13",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-13-00112",
+      "generated_at": "2026-12-13T22:20:40+01:00"
+    },
     {
       "score_axe_politique": 0,
       "label_positionnement": "Centre/Neutre",
@@ -3647,58 +3696,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-26-00068",
       "generated_at": "2026-11-26T06:15:52+01:00"
-    },
-    {
-      "score_axe_politique": 10,
-      "label_positionnement": "Neutre / Sociétal et factuel",
-      "justification_impartiale": "Le court extrait analysé présente une statistique factuelle sur les violences faites aux femmes au sein du couple, sans formulation orientée ou polémique. Le fil d'actualité traite d'une démarche parlementaire en Israël et de résultats sportifs internationaux. L'agenda est ici axé sur un sujet de société transversal et sur l'actualité internationale brut.",
-      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise (LFI), des partis de gauche, du gouvernement ou de la droite n'est recensée dans les bandeaux diffusés à 05:33:21 et 05:33:24. Le traitement sur ce court segment demeure strictement institutionnel et factuel sans prise à partie partisane.",
-      "resume_journee": "Les bandeaux matinaux s'ouvrent sur le chiffre des féminicides au sein du couple enregistrés pour l'année 2025. Le fil d'actualité traite simultanément des suites politiques du 7-Octobre en Israël et des résultats de Ligue des Champions.",
-      "themes_principaux": [
-        {
-          "theme": "Violences intrafamiliales et sociétales",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "femmes",
-            "tuées",
-            "couple",
-            "féminicides"
-          ]
-        },
-        {
-          "theme": "International et Géopolitique",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Israël",
-            "projet de loi",
-            "7-Octobre",
-            "Parlement"
-          ]
-        },
-        {
-          "theme": "Sport",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "PSG",
-            "Ligue des Champions",
-            "AS Roma"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Statistique de 111 femmes tuées au sein du couple en 2025",
-        "Avancée d'un projet de loi sur la commission d'enquête du 7-Octobre au Parlement israélien"
-      ],
-      "observation_editoriale": "Traitement purement informatif et statistique de l'actualité à cette heure de grande écoute matinale, sans qualification partisane ni cadrage polémique apparent sur l'échantillon extrait.",
-      "date": "2026-11-26 05:33",
-      "day_only": "2026-11-26",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-11-26-00068",
-      "generated_at": "2026-11-26T05:33:43+01:00"
     }
   ]
 }

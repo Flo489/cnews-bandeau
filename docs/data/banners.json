@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-13-00112",
+    "date_local": "2026-12-13",
+    "first_seen": "2026-12-13T22:20:22+01:00",
+    "last_seen": "2026-12-13T22:20:22+01:00",
+    "sample_count": 1,
+    "ticker_text": "PAPE Léon XIV annonce la création de sept nouveaux membres du Collège des cardinaux.",
+    "subject_surtitre": "",
+    "subject_title": "D. LISNARD RÉUSSIT SA DEMONSTRATION DE FORCE A LYON",
+    "show_name": "100% POLITIQUE DIMANCHE",
+    "source_id": "x3b68jn",
+    "primary_theme": "Identité, Religion & Immigration",
+    "orientation": "droite",
+    "axis_score": 80,
+    "parties": []
+  },
+  {
     "id": "2026-12-13-00111",
     "date_local": "2026-12-13",
     "first_seen": "2026-12-13T06:59:19+01:00",
