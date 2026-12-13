@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-13-00111",
+    "date_local": "2026-12-13",
+    "first_seen": "2026-12-13T06:59:19+01:00",
+    "last_seen": "2026-12-13T06:59:19+01:00",
+    "sample_count": 1,
+    "ticker_text": "FOOTBALL Le PSG a remporté le derby face au PFC au Parc des Princes (2-0), creusant l'écart en tête de la Ligue 1.",
+    "subject_surtitre": "",
+    "subject_title": "",
+    "show_name": "LA MATINALE WEEK-END",
+    "source_id": "x3b68jn",
+    "primary_theme": "Actualité générale & Société",
+    "orientation": "neutre",
+    "axis_score": 0,
+    "parties": []
+  },
+  {
     "id": "2026-12-12-00110",
     "date_local": "2026-12-12",
     "first_seen": "2026-12-12T01:47:52+01:00",

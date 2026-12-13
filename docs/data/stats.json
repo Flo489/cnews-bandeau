@@ -1,37 +1,37 @@
 {
-  "total_unique_banners": 110,
+  "total_unique_banners": 111,
   "subject_banners_count": 91,
-  "ticker_banners_count": 99,
+  "ticker_banners_count": 100,
   "capture_metrics": {
-    "total_frames_checked": 332,
-    "accepted_frames": 238,
-    "rejected_ads_or_jingles": 94,
+    "total_frames_checked": 335,
+    "accepted_frames": 239,
+    "rejected_ads_or_jingles": 96,
     "rejected_reasons": {
-      "no_cnews_logo_ad_or_jingle": 77,
+      "no_cnews_logo_ad_or_jingle": 79,
       "empty_ocr_text": 3,
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-12T16:10:07.000+0100",
-    "last_status": "filtered:no_cnews_banner_bar"
+    "last_run_at": "2026-12-13T06:59:19.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 28,
-    "label": "Neutre / Centre-Droit",
+    "score": 20,
+    "label": "Centre/Neutre",
     "right_themes_pct": 48,
     "neutral_themes_pct": 41,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 110 bandeaux distincts (238 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 111 bandeaux distincts (239 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 41,
-    "ai_score": 15,
-    "ai_justification": "L'unique extrait analysé combine une préoccupation socio-économique du quotidien (l'inflation et le coût de la vie durant les fêtes) avec l'actualité sécuritaire du gouvernement (lutte contre le narcotrafic aux Antilles). La formulation demeure factuelle et institutionnelle, sans biais partisan marqué.",
-    "ai_parties_study": "La France Insoumise (LFI) et la Gauche ne sont pas mentionnées dans ce bandeau unique capturé à 01:47:52. Le gouvernement (Emmanuel Macron) est cité de manière factuelle et neutre à travers l'annonce d'un renforcement des moyens de lutte contre le narcotrafic en Martinique."
+    "ai_score": 0,
+    "ai_justification": "L'unique bandeau analysé concerne un résultat sportif neutre (football), ne permettant pas de caractériser un positionnement politique ou une orientation idéologique spécifique pour cette séquence.",
+    "ai_parties_study": "Aucune mention de La France Insoumise, de la Gauche, du Gouvernement ou de la Droite/RN n'est présente dans les bandeaux recueillis à cette heure (06:59)."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 12,
-      "weighted_share_pct": 29.8,
+      "weighted_share_pct": 29.7,
       "color": "#991b1b",
       "orientation": "droite"
     },
@@ -45,14 +45,14 @@
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 26,
-      "weighted_share_pct": 14.3,
+      "weighted_share_pct": 14.2,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 22,
-      "weighted_share_pct": 11.8,
+      "unique_banners": 23,
+      "weighted_share_pct": 12.1,
       "color": "#64748b",
       "orientation": "neutre"
     },
@@ -66,7 +66,7 @@
     {
       "theme": "International & Géopolitique",
       "unique_banners": 14,
-      "weighted_share_pct": 7.6,
+      "weighted_share_pct": 7.5,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -1437,7 +1437,7 @@
     },
     {
       "hour": "06h",
-      "count": 1
+      "count": 2
     },
     {
       "hour": "07h",
@@ -1509,10 +1509,6 @@
     }
   ],
   "daily_counts": [
-    {
-      "date": "2026-11-13",
-      "count": 3
-    },
     {
       "date": "2026-11-14",
       "count": 3
@@ -1628,6 +1624,10 @@
     {
       "date": "2026-12-12",
       "count": 1
+    },
+    {
+      "date": "2026-12-13",
+      "count": 1
     }
   ],
   "top_keywords": [
@@ -1680,9 +1680,39 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-12T16:10:17+01:00",
+  "updated_at": "2026-12-13T06:59:28+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 0,
+      "label_positionnement": "Centre/Neutre",
+      "justification_impartiale": "L'unique bandeau analysé concerne un résultat sportif neutre (football), ne permettant pas de caractériser un positionnement politique ou une orientation idéologique spécifique pour cette séquence.",
+      "etude_lfi_et_partis": "Aucune mention de La France Insoumise, de la Gauche, du Gouvernement ou de la Droite/RN n'est présente dans les bandeaux recueillis à cette heure (06:59).",
+      "resume_journee": "L'antenne se concentre à cette heure matinale sur l'actualité sportive, notamment la victoire du Paris Saint-Germain face au Paris FC en Ligue 1.",
+      "themes_principaux": [
+        {
+          "theme": "Sport",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "football",
+            "PSG",
+            "PFC",
+            "Ligue 1"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Victoire du PSG face au PFC (2-0) en Ligue 1"
+      ],
+      "observation_editoriale": "La présence d'un unique bandeau à caractère sportif indique une tranche horaire matinale de transition ou un volume d'information très réduit à ce moment précis.",
+      "date": "2026-12-13 06:59",
+      "day_only": "2026-12-13",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-13-00111",
+      "generated_at": "2026-12-13T06:59:28+01:00"
+    },
     {
       "score_axe_politique": 15,
       "label_positionnement": "Neutre / Centre-Droit",
@@ -3690,57 +3720,6 @@
       "banners_analyzed": 4,
       "last_banner_id": "2026-11-25-00066",
       "generated_at": "2026-11-25T23:47:24+01:00"
-    },
-    {
-      "score_axe_politique": 45,
-      "label_positionnement": "Droite conservatrice & actualité institutionnelle",
-      "justification_impartiale": "L'agenda éditorial met en avant la thématique migratoire via la validation par la CEDH de certains refoulements, sujet régulièrement ancré au cœur des débats de la droite conservatrice. Le cadrage reste toutefois adossé à une actualité juridique et législative factuelle (loi logement, vie politique du centre-droit).",
-      "etude_lfi_et_partis": "La France Insoumise (LFI) et la Gauche sont totalement absentes des trois bandeaux analysés. La majorité présidentielle et la droite centriste sont traitées de manière factuelle à 04:41:48, exposant le désaccord stratégique entre Gabriel Attal et Édouard Philippe concernant l'organisation d'une primaire.",
-      "resume_journee": "Les bandeaux analysés mettent en évidence une décision majeure de la CEDH autorisant sous conditions certains refoulements de migrants. L'actualité parlementaire et partisane complète ce tableau avec le vote du projet de loi logement et les tensions autour de la primaire de la droite et du centre.",
-      "themes_principaux": [
-        {
-          "theme": "Immigration & Justice européenne",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "migrants",
-            "CEDH",
-            "refoulements"
-          ]
-        },
-        {
-          "theme": "Vie politique & Primaire",
-          "occurrences": 1,
-          "orientation": "centre-droite",
-          "mots_cles": [
-            "Attal",
-            "Philippe",
-            "primaire",
-            "départage"
-          ]
-        },
-        {
-          "theme": "Action gouvernementale & Logement",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Assemblée nationale",
-            "loi",
-            "logement"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "MIGRANTS : LA CEDH VALIDE CERTAINS REFOULEMENTS",
-        "G. Attal exhorte É. Philippe à trouver «une autre modalité de départage» s’il refuse la primaire de la droite et du centre"
-      ],
-      "observation_editoriale": "L'échantillon comporte une donnée altérée (bandeau de 14:35:42 inexploitable). La hiérarchie observée privilégie la question migratoire en sujet de débat principal, tandis que l'actualité politique et parlementaire est reléguée au fil d'information textuel.",
-      "date": "2026-11-25 14:35",
-      "day_only": "2026-11-25",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 3,
-      "last_banner_id": "2026-11-25-00065",
-      "generated_at": "2026-11-25T14:35:59+01:00"
     }
   ]
 }
