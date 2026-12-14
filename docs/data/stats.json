@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 20,
-    "label": "Neutre / Culture & Actualité internationale",
+    "score": 30,
+    "label": "Centre droit / Divertissement",
     "right_themes_pct": 48,
     "neutral_themes_pct": 41,
     "left_themes_pct": 11,
     "methodology": "Indice calculé de manière impartiale sur 114 bandeaux distincts (242 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 40,
-    "ai_score": 0,
-    "ai_justification": "Les deux bandeaux capturés à 10:36 présentent un plateau consacré au divertissement et à la culture avec l'humoriste Éric Carrière, associé à un fil d'information strictement factuel sur la politique étrangère (Yémen, Espagne). En l'absence de thèmes clivants ou de cadrage orienté sur la politique intérieure française dans cette séquence, le positionnement est factuellement neutre.",
-    "ai_parties_study": "À 10:36, aucune mention ni critique ne vise La France Insoumise (LFI), Jean-Luc Mélenchon, le Gouvernement français ou la Droite/RN. Le seul sujet partisan abordé concerne la politique intérieure espagnole (passation de pouvoir entre Pedro Sánchez et Alberto Núñez Feijóo), traité sur un ton purement factuel et descriptif dans le bandeau déroulant."
+    "ai_score": 20,
+    "ai_justification": "Le positionnement reflète une séquence centrée sur la culture et le divertissement (invitation d'un humoriste des Chevaliers du Fiel) combinée à de l'actualité internationale factuelle, sans orientation idéologique marquée sur cette tranche horaire précise.",
+    "ai_parties_study": "Aucune mention explicite de La France Insoumise, de la gauche, du gouvernement ou du Rassemblement National dans les bandeaux capturés à 10:36, l'antenne étant consacrée à un entretien culturel et à des brèves internationales (Yémen, Espagne)."
   },
   "themes_breakdown": [
     {
@@ -1680,9 +1680,50 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-14T10:36:56+01:00",
+  "updated_at": "2026-12-14T11:54:03+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 20,
+      "label_positionnement": "Centre droit / Divertissement",
+      "justification_impartiale": "Le positionnement reflète une séquence centrée sur la culture et le divertissement (invitation d'un humoriste des Chevaliers du Fiel) combinée à de l'actualité internationale factuelle, sans orientation idéologique marquée sur cette tranche horaire précise.",
+      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise, de la gauche, du gouvernement ou du Rassemblement National dans les bandeaux capturés à 10:36, l'antenne étant consacrée à un entretien culturel et à des brèves internationales (Yémen, Espagne).",
+      "resume_journee": "L'antenne alterne entre l'actualité internationale (frappe au Yémen, transition politique en Espagne) et une séquence culturelle avec l'humoriste Éric Carrière du duo Les Chevaliers du Fiel.",
+      "themes_principaux": [
+        {
+          "theme": "Culture et Divertissement",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Chevaliers du Fiel",
+            "vacances à Dubaï",
+            "humoriste"
+          ]
+        },
+        {
+          "theme": "International",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Yémen",
+            "Arabie saoudite",
+            "Espagne",
+            "passation de pouvoir"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Intervention de l'humoriste Éric Carrière sur le plateau à propos du spectacle Les Chevaliers du Fiel",
+        "Fil d'actualité internationale mentionnant une frappe au Yémen et la situation politique en Espagne"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information associe un traitement classique de l'actualité géopolitique à une interview d'invité culturel, constituant une pause non polémique dans la grille des programmes.",
+      "date": "2026-12-14 11:54",
+      "day_only": "2026-12-14",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-14-00114",
+      "generated_at": "2026-12-14T11:54:03+01:00"
+    },
     {
       "score_axe_politique": 0,
       "label_positionnement": "Neutre / Culture & Actualité internationale",
@@ -3650,44 +3691,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-27-00070",
       "generated_at": "2026-11-27T06:10:02+01:00"
-    },
-    {
-      "score_axe_politique": 65,
-      "label_positionnement": "Droite à droite radicale",
-      "justification_impartiale": "L'antenne met en avant une citation d'Éric Zemmour plaidant pour la suppression de l'Arcom, thématique récurrente remettant en cause les institutions de régulation des médias. La focalisation sur les difficultés de la fonction de maire (Sébastien Lecornu) s'inscrit dans un cadrage axé sur la crise de l'autorité locale.",
-      "etude_lfi_et_partis": "À 00:13:57, mention d'Éric Zemmour (Reconquête) plaidant pour la suppression de l'Arcom sans contradiction immédiate apparente dans le bandeau. Aucun autre parti ou responsable politique (LFI, gauche, RN) n'est explicitement mentionné dans cet extrait factuel nocturne.",
-      "resume_journee": "L'antenne nocturne aborde les difficultés de l'exercice du mandat de maire selon Sébastien Lecornu et relaie une proposition politique d'Éric Zemmour concernant la suppression de l'Arcom.",
-      "themes_principaux": [
-        {
-          "theme": "Institutions et Médias",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "Arcom",
-            "Éric Zemmour"
-          ]
-        },
-        {
-          "theme": "Politique locale et Exécutif",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "maire",
-            "Sébastien Lecornu"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Proposition d'Éric Zemmour de supprimer l'Arcom",
-        "Débat sur la complexité de la fonction de maire en 2026 comparée à 2014"
-      ],
-      "observation_editoriale": "La sélection de l'actualité met en avant une figure politique de droite radicale et une problématique institutionnelle, illustrant un agenda-setting centré sur la critique des instances de régulation.",
-      "date": "2026-11-27 00:14",
-      "day_only": "2026-11-27",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-11-27-00069",
-      "generated_at": "2026-11-27T00:14:14+01:00"
     }
   ]
 }
