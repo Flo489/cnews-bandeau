@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-14-00114",
+    "date_local": "2026-12-14",
+    "first_seen": "2026-12-14T10:36:46+01:00",
+    "last_seen": "2026-12-14T10:36:46+01:00",
+    "sample_count": 1,
+    "ticker_text": "ESPAGNE P. Sanchez et A. Nuñez Feijoo ont entamé à Madrid une réunion de travail en vue de la passation de pouvoir.",
+    "subject_surtitre": "ÉRIC CARRIÈRE HUMORISTE",
+    "subject_title": "LES CHEVALIERS DU FIEL : \"VACANCES A DUBAÏ\"",
+    "show_name": "L'HEURE DES PROS",
+    "source_id": "x3b68jn",
+    "primary_theme": "International & Géopolitique",
+    "orientation": "neutre",
+    "axis_score": 5,
+    "parties": []
+  },
+  {
+    "id": "2026-12-14-00113",
+    "date_local": "2026-12-14",
+    "first_seen": "2026-12-14T10:36:40+01:00",
+    "last_seen": "2026-12-14T10:36:40+01:00",
+    "sample_count": 1,
+    "ticker_text": "YEMEN Une frappe attribuée à l'Arabie saoudite sur un hôpital rural dans l'ouest du pays a fait 7 morts (Houthis pro-iraniens).",
+    "subject_surtitre": "",
+    "subject_title": "LES CHEVALIERS DU FIEL : \"VACANCES A DUBAI\"",
+    "show_name": "L'HEURE DES PROS",
+    "source_id": "x3b68jn",
+    "primary_theme": "Social, Éducation & Services publics",
+    "orientation": "gauche",
+    "axis_score": -60,
+    "parties": []
+  },
+  {
     "id": "2026-12-13-00112",
     "date_local": "2026-12-13",
     "first_seen": "2026-12-13T22:20:22+01:00",

@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 112,
-  "subject_banners_count": 92,
-  "ticker_banners_count": 101,
+  "total_unique_banners": 114,
+  "subject_banners_count": 94,
+  "ticker_banners_count": 103,
   "capture_metrics": {
-    "total_frames_checked": 337,
-    "accepted_frames": 240,
+    "total_frames_checked": 339,
+    "accepted_frames": 242,
     "rejected_ads_or_jingles": 97,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 80,
@@ -12,68 +12,68 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-13T22:20:28.000+0100",
-    "last_status": "filtered:no_cnews_logo_ad_or_jingle"
+    "last_run_at": "2026-12-14T10:36:46.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 43,
-    "label": "Centre-droit / Droite traditionnelle",
+    "score": 20,
+    "label": "Neutre / Culture & Actualité internationale",
     "right_themes_pct": 48,
     "neutral_themes_pct": 41,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 112 bandeaux distincts (240 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
-    "deterministic_score": 41,
-    "ai_score": 45,
-    "ai_justification": "L'échantillon restreint montre un cadrage favorable envers David Lisnard (droite/LR), qualifiant son événement de 'démonstration de force réussie' à 22h20. L'actualité religieuse au fil info complète ce traitement, sans qu'aucun thème de gauche ou à caractère social ne soit représenté dans ces extraits.",
-    "ai_parties_study": "Aucune mention de La France Insoumise (LFI), de Jean-Luc Mélenchon ni du Gouvernement n'est présente dans les bandeaux capturés. Le traitement des partis se limite à une couverture valorisante de David Lisnard (droite républicaine) à 22h20."
+    "methodology": "Indice calculé de manière impartiale sur 114 bandeaux distincts (242 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "deterministic_score": 40,
+    "ai_score": 0,
+    "ai_justification": "Les deux bandeaux capturés à 10:36 présentent un plateau consacré au divertissement et à la culture avec l'humoriste Éric Carrière, associé à un fil d'information strictement factuel sur la politique étrangère (Yémen, Espagne). En l'absence de thèmes clivants ou de cadrage orienté sur la politique intérieure française dans cette séquence, le positionnement est factuellement neutre.",
+    "ai_parties_study": "À 10:36, aucune mention ni critique ne vise La France Insoumise (LFI), Jean-Luc Mélenchon, le Gouvernement français ou la Droite/RN. Le seul sujet partisan abordé concerne la politique intérieure espagnole (passation de pouvoir entre Pedro Sánchez et Alberto Núñez Feijóo), traité sur un ton purement factuel et descriptif dans le bandeau déroulant."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 30.0,
+      "weighted_share_pct": 29.8,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 27,
-      "weighted_share_pct": 21.7,
+      "weighted_share_pct": 21.5,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 26,
-      "weighted_share_pct": 14.2,
+      "weighted_share_pct": 14.0,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 23,
-      "weighted_share_pct": 12.1,
+      "weighted_share_pct": 12.0,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Social, Éducation & Services publics",
-      "unique_banners": 5,
-      "weighted_share_pct": 10.8,
+      "unique_banners": 6,
+      "weighted_share_pct": 11.2,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "International & Géopolitique",
-      "unique_banners": 14,
-      "weighted_share_pct": 7.5,
+      "unique_banners": 15,
+      "weighted_share_pct": 7.9,
       "color": "#475569",
       "orientation": "neutre"
     },
     {
       "theme": "Économie, Fiscalité & Carburants",
       "unique_banners": 4,
-      "weighted_share_pct": 3.8,
+      "weighted_share_pct": 3.7,
       "color": "#d97706",
       "orientation": "droite"
     }
@@ -1453,7 +1453,7 @@
     },
     {
       "hour": "10h",
-      "count": 3
+      "count": 5
     },
     {
       "hour": "11h",
@@ -1509,10 +1509,6 @@
     }
   ],
   "daily_counts": [
-    {
-      "date": "2026-11-14",
-      "count": 3
-    },
     {
       "date": "2026-11-15",
       "count": 6
@@ -1628,6 +1624,10 @@
     {
       "date": "2026-12-13",
       "count": 2
+    },
+    {
+      "date": "2026-12-14",
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1680,9 +1680,52 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-13T22:20:40+01:00",
+  "updated_at": "2026-12-14T10:36:56+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 0,
+      "label_positionnement": "Neutre / Culture & Actualité internationale",
+      "justification_impartiale": "Les deux bandeaux capturés à 10:36 présentent un plateau consacré au divertissement et à la culture avec l'humoriste Éric Carrière, associé à un fil d'information strictement factuel sur la politique étrangère (Yémen, Espagne). En l'absence de thèmes clivants ou de cadrage orienté sur la politique intérieure française dans cette séquence, le positionnement est factuellement neutre.",
+      "etude_lfi_et_partis": "À 10:36, aucune mention ni critique ne vise La France Insoumise (LFI), Jean-Luc Mélenchon, le Gouvernement français ou la Droite/RN. Le seul sujet partisan abordé concerne la politique intérieure espagnole (passation de pouvoir entre Pedro Sánchez et Alberto Núñez Feijóo), traité sur un ton purement factuel et descriptif dans le bandeau déroulant.",
+      "resume_journee": "La séquence analysée est centrée sur un échange culturel avec le duo d'humoristes Les Chevaliers du Fiel pour leur spectacle 'Vacances à Dubaï'. En bas d'écran, le fil d'information égrène des dépêches internationales factuelles concernant un bombardement au Yémen et la transition politique en Espagne.",
+      "themes_principaux": [
+        {
+          "theme": "Culture & Divertissement",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Les Chevaliers du Fiel",
+            "Éric Carrière",
+            "humoriste",
+            "Vacances à Dubaï"
+          ]
+        },
+        {
+          "theme": "Actualité internationale & Géopolitique",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Yémen",
+            "Arabie saoudite",
+            "Espagne",
+            "Pedro Sanchez",
+            "Feijoo"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Séquence plateau : Entretien avec l'humoriste Éric Carrière au sujet du spectacle 'Vacances à Dubaï'",
+        "Fil d'info : Frappe au Yémen attribuée à l'Arabie saoudite et passation de pouvoir en Espagne"
+      ],
+      "observation_editoriale": "On observe une dissociation nette entre le sujet principal du plateau, dédié au divertissement et au spectacle vivant à cette heure matinale, et le fil d'actualité secondaire qui traite d'affaires internationales graves de manière synthétique et factuelle.",
+      "date": "2026-12-14 10:36",
+      "day_only": "2026-12-14",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-14-00114",
+      "generated_at": "2026-12-14T10:36:56+01:00"
+    },
     {
       "score_axe_politique": 45,
       "label_positionnement": "Centre-droit / Droite traditionnelle",
@@ -3645,57 +3688,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-11-27-00069",
       "generated_at": "2026-11-27T00:14:14+01:00"
-    },
-    {
-      "score_axe_politique": 45,
-      "label_positionnement": "Centre-droit",
-      "justification_impartiale": "L'analyse des bandeaux se concentre sur un fait de société majeur (les féminicides) et des actualités internationales et sportives, sans marquer d'orientation partisane prononcée sur cette séquence horaire matinale restreinte.",
-      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise, de la gauche, du gouvernement ou de la droite n'est présente dans les bandeaux capturés à 05h33, ne permettant pas d'identifier un traitement ciblé sur cette tranche.",
-      "resume_journee": "La matinale aborde les chiffres des féminicides au sein du couple pour l'année 2025, complétés par des dépêches d'actualité internationale concernant Israël et des résultats sportifs de la Ligue des champions.",
-      "themes_principaux": [
-        {
-          "theme": "Société / Féminicides",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "femmes",
-            "couple",
-            "tuées"
-          ]
-        },
-        {
-          "theme": "International",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Israël",
-            "commission d'enquête",
-            "Parlement"
-          ]
-        },
-        {
-          "theme": "Sport",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "PSG",
-            "Ligue des champions",
-            "AS Roma"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Bilan des féminicides au sein du couple en 2025 (111 victimes)",
-        "Projet de loi sur le 7-Octobre en Israël",
-        "Match nul du PSG face à l'AS Roma en Ligue des champions"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information matinale accorde une place centrale aux faits de société et aux actualités factuelles, dans un format de fil continu.",
-      "date": "2026-11-26 06:15",
-      "day_only": "2026-11-26",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-11-26-00068",
-      "generated_at": "2026-11-26T06:15:52+01:00"
     }
   ]
 }
