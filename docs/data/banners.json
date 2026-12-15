@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-15-00115",
+    "date_local": "2026-12-15",
+    "first_seen": "2026-12-15T08:05:04+01:00",
+    "last_seen": "2026-12-15T08:05:04+01:00",
+    "sample_count": 1,
+    "ticker_text": "SOMMER Du G20 Les grands patrons de la tech E. Musk, S. Altman, D. Amodei et T. Cook participaient hier soir au dîner oficiel des dirigeants du G20.",
+    "subject_surtitre": "JOURNALISTE CNEWS EN DUPLEX DE NANTES (LOIRE-ATLANTIQUE)",
+    "subject_title": "NANTES : L'UNIVERSITÉ EST ENCORE BLOQUÉE !",
+    "show_name": "LEFÉVRE MAIHIEU DU OOUVERNEMENT PORTE-PAROLE",
+    "source_id": "x3b68jn",
+    "primary_theme": "Social, Éducation & Services publics",
+    "orientation": "gauche",
+    "axis_score": -60,
+    "parties": []
+  },
+  {
     "id": "2026-12-14-00114",
     "date_local": "2026-12-14",
     "first_seen": "2026-12-14T10:36:46+01:00",

@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 114,
-  "subject_banners_count": 94,
-  "ticker_banners_count": 103,
+  "total_unique_banners": 115,
+  "subject_banners_count": 95,
+  "ticker_banners_count": 104,
   "capture_metrics": {
-    "total_frames_checked": 339,
-    "accepted_frames": 242,
+    "total_frames_checked": 340,
+    "accepted_frames": 243,
     "rejected_ads_or_jingles": 97,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 80,
@@ -12,33 +12,33 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-14T10:36:46.000+0100",
+    "last_run_at": "2026-12-15T08:05:04.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 30,
-    "label": "Centre droit / Divertissement",
-    "right_themes_pct": 48,
+    "score": 42,
+    "label": "Centre-droit à Droite conservatrice",
+    "right_themes_pct": 47,
     "neutral_themes_pct": 41,
-    "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 114 bandeaux distincts (242 échantillons pondérés par leur durée à l'antenne) : 48% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "left_themes_pct": 12,
+    "methodology": "Indice calculé de manière impartiale sur 115 bandeaux distincts (243 échantillons pondérés par leur durée à l'antenne) : 47% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 40,
-    "ai_score": 20,
-    "ai_justification": "Le positionnement reflète une séquence centrée sur la culture et le divertissement (invitation d'un humoriste des Chevaliers du Fiel) combinée à de l'actualité internationale factuelle, sans orientation idéologique marquée sur cette tranche horaire précise.",
-    "ai_parties_study": "Aucune mention explicite de La France Insoumise, de la gauche, du gouvernement ou du Rassemblement National dans les bandeaux capturés à 10:36, l'antenne étant consacrée à un entretien culturel et à des brèves internationales (Yémen, Espagne)."
+    "ai_score": 45,
+    "ai_justification": "Le cadrage du bandeau met l'accent sur les perturbations de l'ordre public avec le blocage de l'université de Nantes, un thème récurrent dans l'agenda des médias de droite axé sur la continuité des services et la sécurité. Le fil d'actualité traite de manière factuelle de l'actualité internationale des géants de la tech au sommet du G20.",
+    "ai_parties_study": "À 08:05:04, aucun parti politique n'est directement nommé dans le bandeau. Toutefois, la couverture des blocages universitaires s'inscrit implicitement dans la critique des mouvements d'extrême gauche et des protestations étudiantes souvent associées à La France Insoumise par la chaîne."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 29.8,
+      "weighted_share_pct": 29.6,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 27,
-      "weighted_share_pct": 21.5,
+      "weighted_share_pct": 21.4,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
@@ -52,21 +52,21 @@
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 23,
-      "weighted_share_pct": 12.0,
+      "weighted_share_pct": 11.9,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Social, Éducation & Services publics",
-      "unique_banners": 6,
-      "weighted_share_pct": 11.2,
+      "unique_banners": 7,
+      "weighted_share_pct": 11.5,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 15,
-      "weighted_share_pct": 7.9,
+      "weighted_share_pct": 7.8,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -1445,7 +1445,7 @@
     },
     {
       "hour": "08h",
-      "count": 7
+      "count": 8
     },
     {
       "hour": "09h",
@@ -1509,10 +1509,6 @@
     }
   ],
   "daily_counts": [
-    {
-      "date": "2026-11-15",
-      "count": 6
-    },
     {
       "date": "2026-11-16",
       "count": 5
@@ -1628,6 +1624,10 @@
     {
       "date": "2026-12-14",
       "count": 2
+    },
+    {
+      "date": "2026-12-15",
+      "count": 1
     }
   ],
   "top_keywords": [
@@ -1680,9 +1680,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-14T11:54:03+01:00",
+  "updated_at": "2026-12-15T08:05:22+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 45,
+      "label_positionnement": "Centre-droit à Droite conservatrice",
+      "justification_impartiale": "Le cadrage du bandeau met l'accent sur les perturbations de l'ordre public avec le blocage de l'université de Nantes, un thème récurrent dans l'agenda des médias de droite axé sur la continuité des services et la sécurité. Le fil d'actualité traite de manière factuelle de l'actualité internationale des géants de la tech au sommet du G20.",
+      "etude_lfi_et_partis": "À 08:05:04, aucun parti politique n'est directement nommé dans le bandeau. Toutefois, la couverture des blocages universitaires s'inscrit implicitement dans la critique des mouvements d'extrême gauche et des protestations étudiantes souvent associées à La France Insoumise par la chaîne.",
+      "resume_journee": "L'antenne traite du blocage persistant de l'université de Nantes à 08:05. En parallèle, le fil d'information rend compte de la présence des grands patrons de la tech (Musk, Altman, Cook) au dîner officiel du sommet du G20.",
+      "themes_principaux": [
+        {
+          "theme": "Ordre public et Éducation",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "Nantes",
+            "université",
+            "bloquée"
+          ]
+        },
+        {
+          "theme": "Économie et Tech internationale",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "G20",
+            "patrons",
+            "tech",
+            "Musk"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "NANTES : L'UNIVERSITÉ EST ENCORE BLOQUÉE !"
+      ],
+      "observation_editoriale": "Le choix d'accorder le titre principal du débat à la situation de blocage universitaire privilégie une entrée thématique sous l'angle du dysfonctionnement des institutions d'enseignement face aux mouvements sociaux.",
+      "date": "2026-12-15 08:05",
+      "day_only": "2026-12-15",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-15-00115",
+      "generated_at": "2026-12-15T08:05:22+01:00"
+    },
     {
       "score_axe_politique": 20,
       "label_positionnement": "Centre droit / Divertissement",
@@ -3630,67 +3670,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-27-00070",
       "generated_at": "2026-11-27T06:13:46+01:00"
-    },
-    {
-      "score_axe_politique": 45,
-      "label_positionnement": "Droite & Droite radicale / Thématiques institutionnelles et quotidiennes",
-      "justification_impartiale": "Le choix de relayer une déclaration choc d'Éric Zemmour visant la suppression de l'Arcom reflète une mise en avant de thèmes chers à la droite souverainiste et critique des médias institutionnels. En parallèle, les sujets de débat abordent la vie politique locale (mandat de maire) et la vie quotidienne sans opposition directe gauche-droite sur ces deux bandeaux.",
-      "etude_lfi_et_partis": "La France Insoumise (LFI) et la Gauche ne sont pas mentionnées dans ces deux bandeaux (00:13:57 et 06:09:42). Le Gouvernement est présenté sous un angle institutionnel factuel via la parole accordée au ministre Sébastien Lecornu à 00:13:57. La droite radicale (Reconquête / Éric Zemmour) bénéficie d'une tribune directe dans le fil info à 00:13:57 avec sa critique envers l'Arcom.",
-      "resume_journee": "Les séquences traitent des difficultés d'exercice de la fonction de maire soulevées par le gouvernement, d'une prise de position d'Éric Zemmour contre l'Arcom, d'une thématique de société centrée sur les étrennes de fin d'année et des tensions géopolitiques au Moyen-Orient.",
-      "themes_principaux": [
-        {
-          "theme": "Régulation des médias & Institutions",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "Arcom",
-            "Éric Zemmour",
-            "supprimer"
-          ]
-        },
-        {
-          "theme": "Vie politique locale & Gouvernance",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Lecornu",
-            "maire",
-            "compliqué"
-          ]
-        },
-        {
-          "theme": "Société & Vie quotidienne",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "calendriers",
-            "étrennes",
-            "donnez-vous"
-          ]
-        },
-        {
-          "theme": "Conflits internationaux & Géopolitique",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Guerre",
-            "Moyen-Orient",
-            "Iran",
-            "drones"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Déclaration d'Éric Zemmour appelant à la suppression de l'Arcom (00:13:57)",
-        "Intervention de Sébastien Lecornu sur les difficultés du mandat de maire (00:13:57)"
-      ],
-      "observation_editoriale": "Sur cet échantillon très court de deux bandeaux, l'antenne alterne entre relais d'interventions politiques du gouvernement, tribune donnée aux propositions de la droite nationale en fil info et sujets plus légers ou géopolitiques.",
-      "date": "2026-11-27 06:10",
-      "day_only": "2026-11-27",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-11-27-00070",
-      "generated_at": "2026-11-27T06:10:02+01:00"
     }
   ]
 }
