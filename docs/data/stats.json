@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 42,
-    "label": "Centre-droit à Droite conservatrice",
+    "score": 48,
+    "label": "Droite conservatrice",
     "right_themes_pct": 47,
     "neutral_themes_pct": 41,
     "left_themes_pct": 12,
     "methodology": "Indice calculé de manière impartiale sur 115 bandeaux distincts (243 échantillons pondérés par leur durée à l'antenne) : 47% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 40,
-    "ai_score": 45,
-    "ai_justification": "Le cadrage du bandeau met l'accent sur les perturbations de l'ordre public avec le blocage de l'université de Nantes, un thème récurrent dans l'agenda des médias de droite axé sur la continuité des services et la sécurité. Le fil d'actualité traite de manière factuelle de l'actualité internationale des géants de la tech au sommet du G20.",
-    "ai_parties_study": "À 08:05:04, aucun parti politique n'est directement nommé dans le bandeau. Toutefois, la couverture des blocages universitaires s'inscrit implicitement dans la critique des mouvements d'extrême gauche et des protestations étudiantes souvent associées à La France Insoumise par la chaîne."
+    "ai_score": 55,
+    "ai_justification": "Le choix de mettre en exergue le blocage d'une université souligne une préoccupation pour l'ordre public et le fonctionnement des institutions académiques, thématique récurrente dans le traitement médiatique de droite. L'absence de contexte sur les revendications sociales des étudiants renforce une lecture centrée sur la perturbation de l'ordre établi.",
+    "ai_parties_study": "Le traitement est factuel mais orienté par le choix du sujet : le blocage universitaire est souvent associé dans la ligne éditoriale de la chaîne aux mouvements de gauche radicale ou LFI, bien que ces derniers ne soient pas explicitement nommés à 08:05. Aucun autre parti n'est mentionné dans ce bandeau."
   },
   "themes_breakdown": [
     {
@@ -1680,9 +1680,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-15T08:05:22+01:00",
+  "updated_at": "2026-12-15T17:54:34+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 55,
+      "label_positionnement": "Droite conservatrice",
+      "justification_impartiale": "Le choix de mettre en exergue le blocage d'une université souligne une préoccupation pour l'ordre public et le fonctionnement des institutions académiques, thématique récurrente dans le traitement médiatique de droite. L'absence de contexte sur les revendications sociales des étudiants renforce une lecture centrée sur la perturbation de l'ordre établi.",
+      "etude_lfi_et_partis": "Le traitement est factuel mais orienté par le choix du sujet : le blocage universitaire est souvent associé dans la ligne éditoriale de la chaîne aux mouvements de gauche radicale ou LFI, bien que ces derniers ne soient pas explicitement nommés à 08:05. Aucun autre parti n'est mentionné dans ce bandeau.",
+      "resume_journee": "La séquence se concentre sur deux axes : une problématique locale de blocage universitaire à Nantes et une actualité internationale liée à la présence de dirigeants de la tech au G20.",
+      "themes_principaux": [
+        {
+          "theme": "Ordre public et éducation",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "blocage",
+            "université",
+            "Nantes"
+          ]
+        },
+        {
+          "theme": "Économie et G20",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "G20",
+            "tech",
+            "Musk"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Blocage de l'université de Nantes",
+        "Participation des dirigeants de la tech au dîner officiel du G20"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information privilégie un fait divers national lié à l'ordre public plutôt que les enjeux diplomatiques globaux du G20, relégués au fil info.",
+      "date": "2026-12-15 17:54",
+      "day_only": "2026-12-15",
+      "model_used": "gemini-3.1-flash-lite",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-15-00115",
+      "generated_at": "2026-12-15T17:54:34+01:00"
+    },
     {
       "score_axe_politique": 45,
       "label_positionnement": "Centre-droit à Droite conservatrice",
@@ -3610,66 +3650,6 @@
       "banners_analyzed": 4,
       "last_banner_id": "2026-11-27-00072",
       "generated_at": "2026-11-27T16:10:02+01:00"
-    },
-    {
-      "score_axe_politique": 30,
-      "label_positionnement": "Centre-droit à Droite",
-      "justification_impartiale": "L'échantillon combine des thématiques institutionnelles et de vie quotidienne avec la mise en avant de positions critiques envers les institutions de régulation. La citation d'Éric Zemmour ciblant l'Arcom reflète une ligne éditoriale accordant une visibilité aux propositions de la droite souverainiste et identitaire, tandis que l'intervention de Sébastien Lecornu et les sujets internationaux relèvent d'un traitement plus conventionnel de l'actualité politique et géopolitique.",
-      "etude_lfi_et_partis": "Dans les bandeaux analysés, La France Insoumise (LFI) et la gauche ne font l'objet d'aucune mention directe. À 00:13:57, le gouvernement est représenté par les propos de Sébastien Lecornu abordant l'exercice du mandat de maire sur un ton institutionnel et factuel. Au même horaire, la droite radicale (Reconquête) est relayée via une tribune accordée à Éric Zemmour appelant à la suppression de l'Arcom.",
-      "resume_journee": "L'antenne alterne entre des déclarations de personnalités politiques nationales et des sujets de société ou d'actualité internationale. Les bandeaux couvrent la gestion des mandats locaux, la critique des autorités de régulation audiovisuelle par Éric Zemmour, ainsi que les tensions géopolitiques au Moyen-Orient.",
-      "themes_principaux": [
-        {
-          "theme": "Institutions et médias",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "Arcom",
-            "suppression",
-            "Éric Zemmour"
-          ]
-        },
-        {
-          "theme": "Politique locale et gouvernance",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "maire",
-            "mandat",
-            "S. Lecornu"
-          ]
-        },
-        {
-          "theme": "Relations internationales et défense",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Moyen-Orient",
-            "Iran",
-            "drones"
-          ]
-        },
-        {
-          "theme": "Société et vie quotidienne",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "calendriers",
-            "étrennes"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Déclaration d'Éric Zemmour plaidant pour la suppression de l'Arcom",
-        "Analyse de Sébastien Lecornu sur la complexification du rôle de maire",
-        "Frappe de drones attribuée à l'Iran au Koweït ayant fait deux victimes italiennes"
-      ],
-      "observation_editoriale": "Le corpus présente une coexistence entre des sujets d'intérêt général (vie locale, actualité internationale) et des séquences polémiques internes au débat audiovisuel français, notamment par la reprise de déclarations ciblant directement l'autorité de régulation des médias.",
-      "date": "2026-11-27 06:13",
-      "day_only": "2026-11-27",
-      "model_used": "gemini-3.8-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-11-27-00070",
-      "generated_at": "2026-11-27T06:13:46+01:00"
     }
   ]
 }
