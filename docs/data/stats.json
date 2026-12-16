@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 22,
-    "label": "Neutre / Informatif",
+    "score": 20,
+    "label": "Neutre / Information factuelle et sportive",
     "right_themes_pct": 47,
     "neutral_themes_pct": 42,
     "left_themes_pct": 11,
     "methodology": "Indice calculé de manière impartiale sur 116 bandeaux distincts (246 échantillons pondérés par leur durée à l'antenne) : 47% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 42% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 39,
-    "ai_score": 5,
-    "ai_justification": "Le contenu analysé se limite à une information sportive et une brève factuelle concernant une transition administrative au sein de l'Association des Maires de France. L'absence de commentaire éditorial ou de cadrage idéologique sur ces sujets ne permet pas de déceler un biais politique marqué sur ce créneau horaire.",
-    "ai_parties_study": "Le Parti Socialiste (PS) est mentionné de manière neutre à 03:55:34 dans le cadre d'une succession institutionnelle (J.F. Debat remplaçant D. Lisnard à l'AMF). Aucune mention de LFI, du Gouvernement ou du RN n'est relevée dans ce segment."
+    "ai_score": 0,
+    "ai_justification": "L'unique bandeau disponible traite d'un résultat sportif (handball féminin) et d'une actualité institutionnelle factuelle relative à la présidence de l'Association des Maires de France (AMF). En l'absence de thèmes idéologiques ou de cadrage orienté, le traitement reste strictement neutre.",
+    "ai_parties_study": "La France Insoumise (LFI) n'est pas mentionnée dans la séquence capturée. Le fil d'information aborde la politique locale/institutionnelle à 03:55:34 en mentionnant le passage de relais temporaire entre David Lisnard (LR) et Jean-François Debat (PS) à la tête de l'AMF, sur un ton factuel et descriptif."
   },
   "themes_breakdown": [
     {
@@ -1680,9 +1680,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-16T03:55:55+01:00",
+  "updated_at": "2026-12-16T11:14:49+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 0,
+      "label_positionnement": "Neutre / Information factuelle et sportive",
+      "justification_impartiale": "L'unique bandeau disponible traite d'un résultat sportif (handball féminin) et d'une actualité institutionnelle factuelle relative à la présidence de l'Association des Maires de France (AMF). En l'absence de thèmes idéologiques ou de cadrage orienté, le traitement reste strictement neutre.",
+      "etude_lfi_et_partis": "La France Insoumise (LFI) n'est pas mentionnée dans la séquence capturée. Le fil d'information aborde la politique locale/institutionnelle à 03:55:34 en mentionnant le passage de relais temporaire entre David Lisnard (LR) et Jean-François Debat (PS) à la tête de l'AMF, sur un ton factuel et descriptif.",
+      "resume_journee": "La séquence analysée est centrée sur le bilan sportif de l'équipe de France féminine de handball à l'Euro. En fil d'information, la chaîne fait part d'un changement de gouvernance temporaire au sein de l'Association des Maires de France.",
+      "themes_principaux": [
+        {
+          "theme": "Sport (Euro de Handball)",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "EURO DE HANDBALL",
+            "BLEUES"
+          ]
+        },
+        {
+          "theme": "Vie politique & Institutionnelle",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "AMF",
+            "Lisnard",
+            "PS",
+            "J.F. Debat"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Euro de handball : retour sur le parcours des Bleues",
+        "Mise en réserve de David Lisnard à la présidence de l'AMF au profit de Jean-François Debat (PS)"
+      ],
+      "observation_editoriale": "Échantillon composé d'une seule capture associant un titre principal consacré au sport et un fil d'actualité factuel sur la politique institutionnelle locale, sans polarisation observable.",
+      "date": "2026-12-16 11:14",
+      "day_only": "2026-12-16",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-16-00116",
+      "generated_at": "2026-12-16T11:14:49+01:00"
+    },
     {
       "score_axe_politique": 5,
       "label_positionnement": "Neutre / Informatif",
@@ -3618,36 +3658,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-11-28-00073",
       "generated_at": "2026-11-28T05:49:37+01:00"
-    },
-    {
-      "score_axe_politique": 0,
-      "label_positionnement": "Neutre / Information apolitique",
-      "justification_impartiale": "L'unique bandeau capturé relève exclusivement de l'actualité sportive (football) et ne comporte aucun cadrage politique ou idéologique. En l'absence de thèmes politiques ou de thématiques de société dans cet extrait, le positionnement est strictement neutre.",
-      "etude_lfi_et_partis": "Aucun parti politique (La France Insoumise, la Gauche, le Gouvernement ou la Droite/RN) n'est mentionné ni abordé dans la séquence observée à 00:29:12.",
-      "resume_journee": "L'extrait analysé se limite à un fil d'information sportive nocturne. Il rapporte la mise à pied de l'entraîneur du Stade Rennais, Franck Haise.",
-      "themes_principaux": [
-        {
-          "theme": "Sport / Football",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Stade Rennais",
-            "Franck Haise",
-            "entraîneur",
-            "mise à pied"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Mise à pied de l'entraîneur du Stade Rennais Franck Haise (00:29:12)"
-      ],
-      "observation_editoriale": "L'échantillon analysé est restreint à un seul bandeau de brève sportive (Fil info de 3 secondes), ce qui empêche toute évaluation d'une ligne éditoriale politique sur cette séquence.",
-      "date": "2026-11-28 00:29",
-      "day_only": "2026-11-28",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-11-28-00073",
-      "generated_at": "2026-11-28T00:29:31+01:00"
     }
   ]
 }
