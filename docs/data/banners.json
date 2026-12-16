@@ -1,5 +1,57 @@
 [
   {
+    "id": "2026-12-16-00118",
+    "date_local": "2026-12-16",
+    "first_seen": "2026-12-16T15:10:25+01:00",
+    "last_seen": "2026-12-16T15:10:25+01:00",
+    "sample_count": 1,
+    "ticker_text": "NEPAL Le nouveau bilan de la gigantesque crue près de l'Himalaya en août s’élève à 4 627 morts ou disparus (autorités).",
+    "subject_surtitre": "ETTE KOLINKAA LA UNEHOMMAGE NATIONAL A GINETTE KOLINKA A LA UNE",
+    "subject_title": "E. MACRON INVITE LE RN A FAIRE PREUVE DE \"DÉCENCE\"",
+    "show_name": "L'INFO DE VILNO",
+    "source_id": "x3b68jn",
+    "primary_theme": "Politique & Partis",
+    "orientation": "neutre",
+    "axis_score": 15,
+    "parties": [
+      {
+        "party_id": "GOUV",
+        "party_name": "Gouvernement & Camp présidentiel",
+        "party_short": "Gouvernement / Macron",
+        "stance": "Neutre / Factuel",
+        "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence).",
+        "hour": "15h",
+        "excerpt": "ETTE KOLINKAA LA UNEHOMMAGE NATIONAL A GINETTE KOLINKA A LA UNE — E. MACRON INVITE LE RN A FAIRE PREUVE DE \"DÉCENCE\""
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-00117",
+    "date_local": "2026-12-16",
+    "first_seen": "2026-12-16T15:10:19+01:00",
+    "last_seen": "2026-12-16T15:10:19+01:00",
+    "sample_count": 1,
+    "ticker_text": "INTERNATIONAL L'émissaire américain J. Kushner appelle la Russie, l'Ukraine et l'Europe à «prendre des risques» pour mettre fin à la guerre.",
+    "subject_surtitre": "GE NATIONAL À GINETTE KOLINKA A LA UNE HOMMAGE NATIONAL A GINETTE KO",
+    "subject_title": "E. MACRON INVITE LE RN A FAIRE PREUVE DE \"DÉCENCE\"",
+    "show_name": "L'INFO DE VILNO",
+    "source_id": "x3b68jn",
+    "primary_theme": "International & Géopolitique",
+    "orientation": "neutre",
+    "axis_score": 5,
+    "parties": [
+      {
+        "party_id": "GOUV",
+        "party_name": "Gouvernement & Camp présidentiel",
+        "party_short": "Gouvernement / Macron",
+        "stance": "Neutre / Factuel",
+        "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence).",
+        "hour": "15h",
+        "excerpt": "GE NATIONAL À GINETTE KOLINKA A LA UNE HOMMAGE NATIONAL A GINETTE KO — E. MACRON INVITE LE RN A FAIRE PREUVE DE \"DÉCENCE\""
+      }
+    ]
+  },
+  {
     "id": "2026-12-16-00116",
     "date_local": "2026-12-16",
     "first_seen": "2026-12-16T03:55:34+01:00",
