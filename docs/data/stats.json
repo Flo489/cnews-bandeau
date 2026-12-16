@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 115,
-  "subject_banners_count": 95,
-  "ticker_banners_count": 104,
+  "total_unique_banners": 116,
+  "subject_banners_count": 96,
+  "ticker_banners_count": 105,
   "capture_metrics": {
-    "total_frames_checked": 340,
-    "accepted_frames": 243,
+    "total_frames_checked": 343,
+    "accepted_frames": 246,
     "rejected_ads_or_jingles": 97,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 80,
@@ -12,61 +12,61 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-15T08:05:04.000+0100",
+    "last_run_at": "2026-12-16T03:55:40.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 48,
-    "label": "Droite conservatrice",
+    "score": 22,
+    "label": "Neutre / Informatif",
     "right_themes_pct": 47,
-    "neutral_themes_pct": 41,
-    "left_themes_pct": 12,
-    "methodology": "Indice calculé de manière impartiale sur 115 bandeaux distincts (243 échantillons pondérés par leur durée à l'antenne) : 47% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 41% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
-    "deterministic_score": 40,
-    "ai_score": 55,
-    "ai_justification": "Le choix de mettre en exergue le blocage d'une université souligne une préoccupation pour l'ordre public et le fonctionnement des institutions académiques, thématique récurrente dans le traitement médiatique de droite. L'absence de contexte sur les revendications sociales des étudiants renforce une lecture centrée sur la perturbation de l'ordre établi.",
-    "ai_parties_study": "Le traitement est factuel mais orienté par le choix du sujet : le blocage universitaire est souvent associé dans la ligne éditoriale de la chaîne aux mouvements de gauche radicale ou LFI, bien que ces derniers ne soient pas explicitement nommés à 08:05. Aucun autre parti n'est mentionné dans ce bandeau."
+    "neutral_themes_pct": 42,
+    "left_themes_pct": 11,
+    "methodology": "Indice calculé de manière impartiale sur 116 bandeaux distincts (246 échantillons pondérés par leur durée à l'antenne) : 47% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 42% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "deterministic_score": 39,
+    "ai_score": 5,
+    "ai_justification": "Le contenu analysé se limite à une information sportive et une brève factuelle concernant une transition administrative au sein de l'Association des Maires de France. L'absence de commentaire éditorial ou de cadrage idéologique sur ces sujets ne permet pas de déceler un biais politique marqué sur ce créneau horaire.",
+    "ai_parties_study": "Le Parti Socialiste (PS) est mentionné de manière neutre à 03:55:34 dans le cadre d'une succession institutionnelle (J.F. Debat remplaçant D. Lisnard à l'AMF). Aucune mention de LFI, du Gouvernement ou du RN n'est relevée dans ce segment."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 29.6,
+      "weighted_share_pct": 29.3,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 27,
-      "weighted_share_pct": 21.4,
+      "weighted_share_pct": 21.1,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 26,
-      "weighted_share_pct": 14.0,
+      "weighted_share_pct": 13.8,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 23,
-      "weighted_share_pct": 11.9,
+      "unique_banners": 24,
+      "weighted_share_pct": 13.0,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 7,
-      "weighted_share_pct": 11.5,
+      "weighted_share_pct": 11.4,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 15,
-      "weighted_share_pct": 7.8,
+      "weighted_share_pct": 7.7,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -1425,7 +1425,7 @@
     },
     {
       "hour": "03h",
-      "count": 3
+      "count": 4
     },
     {
       "hour": "04h",
@@ -1509,10 +1509,6 @@
     }
   ],
   "daily_counts": [
-    {
-      "date": "2026-11-16",
-      "count": 5
-    },
     {
       "date": "2026-11-17",
       "count": 4
@@ -1628,6 +1624,10 @@
     {
       "date": "2026-12-15",
       "count": 1
+    },
+    {
+      "date": "2026-12-16",
+      "count": 1
     }
   ],
   "top_keywords": [
@@ -1680,9 +1680,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-15T17:54:34+01:00",
+  "updated_at": "2026-12-16T03:55:55+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 5,
+      "label_positionnement": "Neutre / Informatif",
+      "justification_impartiale": "Le contenu analysé se limite à une information sportive et une brève factuelle concernant une transition administrative au sein de l'Association des Maires de France. L'absence de commentaire éditorial ou de cadrage idéologique sur ces sujets ne permet pas de déceler un biais politique marqué sur ce créneau horaire.",
+      "etude_lfi_et_partis": "Le Parti Socialiste (PS) est mentionné de manière neutre à 03:55:34 dans le cadre d'une succession institutionnelle (J.F. Debat remplaçant D. Lisnard à l'AMF). Aucune mention de LFI, du Gouvernement ou du RN n'est relevée dans ce segment.",
+      "resume_journee": "La séquence se concentre sur un résultat sportif concernant l'équipe de France de handball féminin et sur une information institutionnelle relative à la gouvernance de l'Association des Maires de France.",
+      "themes_principaux": [
+        {
+          "theme": "Sport",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Euro",
+            "Handball",
+            "Bleues"
+          ]
+        },
+        {
+          "theme": "Politique institutionnelle",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "AMF",
+            "Lisnard",
+            "Debat"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Résultat de l'Euro de handball féminin",
+        "Changement de présidence à l'Association des Maires de France"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information est ici purement factuelle, traitant d'une dépêche d'agence sans mise en perspective polémique ou éditoriale.",
+      "date": "2026-12-16 03:55",
+      "day_only": "2026-12-16",
+      "model_used": "gemini-3.1-flash-lite",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-16-00116",
+      "generated_at": "2026-12-16T03:55:55+01:00"
+    },
     {
       "score_axe_politique": 55,
       "label_positionnement": "Droite conservatrice",
@@ -3608,48 +3648,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-11-28-00073",
       "generated_at": "2026-11-28T00:29:31+01:00"
-    },
-    {
-      "score_axe_politique": 65,
-      "label_positionnement": "Droite conservatrice",
-      "justification_impartiale": "L'analyse de l'agenda-setting met en avant des thématiques sociétales et identitaires marquées, telles que la défense des traditions chrétiennes (crèches de Noël dans les mairies) à 16:09. La mise en avant de figures politiques comme Éric Zemmour et le traitement centré sur la souveraineté ou la nostalgie culturelle renforcent cet ancrage à droite de l'échiquier politique.",
-      "etude_lfi_et_partis": "Le traitement des partis politiques à travers ces bandeaux se concentre principalement sur des personnalités de droite ou souverainistes (Éric Zemmour à 00:13, Sébastien Lecornu représentant l'exécutif). La gauche et La France Insoumise ne font pas l'objet de mentions directes dans cet échantillon horaire restreint, illustrant une focalisation de l'antenne sur d'autres priorités thématiques.",
-      "resume_journee": "Les flux d'information de la journée s'articulent autour de débats sociétaux et institutionnels, incluant les difficultés de la fonction de maire, les traditions de Noël dans l'espace public, ainsi que des actualités internationales majeures comme le Moyen-Orient et la position de Donald Trump sur l'Europe.",
-      "themes_principaux": [
-        {
-          "theme": "Identité et Traditions",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "crèches",
-            "Noël",
-            "traditions",
-            "mairies"
-          ]
-        },
-        {
-          "theme": "Institutions et Vie politique",
-          "occurrences": 2,
-          "orientation": "centre",
-          "mots_cles": [
-            "maire",
-            "Arcom",
-            "Zemmour",
-            "Lecornu"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Débat sur la présence des crèches de Noël dans les mairies et l'attachement des Français aux traditions",
-        "Déclaration d'Éric Zemmour sur la suppression de l'Arcom"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information accorde une place importante aux sujets culturels et identitaires à forte résonance conservatrice, tout en traitant des enjeux institutionnels locaux et de la géopolitique internationale.",
-      "date": "2026-11-27 16:10",
-      "day_only": "2026-11-27",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 4,
-      "last_banner_id": "2026-11-27-00072",
-      "generated_at": "2026-11-27T16:10:02+01:00"
     }
   ]
 }
