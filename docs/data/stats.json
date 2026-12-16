@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 118,
-  "subject_banners_count": 98,
-  "ticker_banners_count": 107,
+  "total_unique_banners": 120,
+  "subject_banners_count": 100,
+  "ticker_banners_count": 109,
   "capture_metrics": {
-    "total_frames_checked": 345,
-    "accepted_frames": 248,
+    "total_frames_checked": 347,
+    "accepted_frames": 250,
     "rejected_ads_or_jingles": 97,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 80,
@@ -12,61 +12,61 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-16T15:10:25.000+0100",
+    "last_run_at": "2026-12-16T23:14:31.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 47,
-    "label": "Droite conservatrice",
+    "score": 42,
+    "label": "Droite libérale-conservatrice",
     "right_themes_pct": 46,
-    "neutral_themes_pct": 43,
-    "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 118 bandeaux distincts (248 échantillons pondérés par leur durée à l'antenne) : 46% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 43% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "neutral_themes_pct": 42,
+    "left_themes_pct": 12,
+    "methodology": "Indice calculé de manière impartiale sur 120 bandeaux distincts (250 échantillons pondérés par leur durée à l'antenne) : 46% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 42% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 39,
-    "ai_score": 55,
-    "ai_justification": "Le positionnement est marqué par une focalisation sur les tensions entre l'exécutif et l'opposition de droite, ainsi que par une hiérarchisation de l'information privilégiant les enjeux de gouvernance et les figures institutionnelles. L'agenda-setting reflète une ligne éditoriale centrée sur le débat politique national et les figures de proue de la droite, tout en traitant les sujets sociétaux sous un angle institutionnel.",
-    "ai_parties_study": "La France Insoumise et la gauche sont mentionnées de manière neutre et factuelle via le remplacement de David Lisnard par un élu PS à l'AMF (03:55). Le Rassemblement National est au cœur du débat à 15:10, présenté à travers une injonction à la 'décence' émanant du Président de la République, plaçant le RN dans une position de confrontation directe avec l'exécutif."
+    "ai_score": 45,
+    "ai_justification": "La ligne éditoriale privilégie des thématiques liées à la sécurité publique et à la critique de l'appareil judiciaire, tout en couvrant l'actualité institutionnelle. Le cadrage met en exergue les tensions entre l'exécutif et l'opposition, reflétant une ligne éditoriale centrée sur les enjeux de souveraineté et d'ordre public.",
+    "ai_parties_study": "Le traitement est factuel concernant le PS (nomination à l'AMF) et critique envers le RN, cité dans le cadre d'une injonction à la 'décence' par le Président de la République. La France Insoumise n'est pas mentionnée dans ces extraits, le focus étant mis sur les interactions entre le Gouvernement et le RN."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 29.0,
+      "weighted_share_pct": 28.8,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 28,
-      "weighted_share_pct": 21.4,
+      "weighted_share_pct": 21.2,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 26,
-      "weighted_share_pct": 13.7,
+      "weighted_share_pct": 13.6,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 24,
-      "weighted_share_pct": 12.9,
+      "unique_banners": 25,
+      "weighted_share_pct": 13.2,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Social, Éducation & Services publics",
-      "unique_banners": 7,
-      "weighted_share_pct": 11.3,
+      "unique_banners": 8,
+      "weighted_share_pct": 11.6,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 16,
-      "weighted_share_pct": 8.1,
+      "weighted_share_pct": 8.0,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -1537,7 +1537,7 @@
     },
     {
       "hour": "23h",
-      "count": 6
+      "count": 8
     }
   ],
   "daily_counts": [
@@ -1659,7 +1659,7 @@
     },
     {
       "date": "2026-12-16",
-      "count": 3
+      "count": 5
     }
   ],
   "top_keywords": [
@@ -1712,9 +1712,50 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-16T15:10:41+01:00",
+  "updated_at": "2026-12-16T23:14:48+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 45,
+      "label_positionnement": "Droite libérale-conservatrice",
+      "justification_impartiale": "La ligne éditoriale privilégie des thématiques liées à la sécurité publique et à la critique de l'appareil judiciaire, tout en couvrant l'actualité institutionnelle. Le cadrage met en exergue les tensions entre l'exécutif et l'opposition, reflétant une ligne éditoriale centrée sur les enjeux de souveraineté et d'ordre public.",
+      "etude_lfi_et_partis": "Le traitement est factuel concernant le PS (nomination à l'AMF) et critique envers le RN, cité dans le cadre d'une injonction à la 'décence' par le Président de la République. La France Insoumise n'est pas mentionnée dans ces extraits, le focus étant mis sur les interactions entre le Gouvernement et le RN.",
+      "resume_journee": "La journée est marquée par des sujets institutionnels, notamment l'hommage national à Ginette Kolinka et les tensions politiques entre l'exécutif et le RN. L'actualité internationale et les faits divers judiciaires complètent le panorama informatif.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et Justice",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "narcotrafiquant",
+            "libération",
+            "procédure"
+          ]
+        },
+        {
+          "theme": "Vie politique",
+          "occurrences": 3,
+          "orientation": "centre",
+          "mots_cles": [
+            "Macron",
+            "RN",
+            "AMF",
+            "élections"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Injonction du Président Macron au RN à faire preuve de décence",
+        "Libération d'un narcotrafiquant suite à une erreur de procédure"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information alterne entre des sujets de société à forte charge émotionnelle ou sécuritaire et des séquences de politique intérieure, avec une mise en avant des failles du système judiciaire.",
+      "date": "2026-12-16 23:14",
+      "day_only": "2026-12-16",
+      "model_used": "gemini-3.1-flash-lite",
+      "banners_analyzed": 5,
+      "last_banner_id": "2026-12-16-00120",
+      "generated_at": "2026-12-16T23:14:48+01:00"
+    },
     {
       "score_axe_politique": 55,
       "label_positionnement": "Droite conservatrice",
@@ -3672,46 +3713,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-11-29-00075",
       "generated_at": "2026-11-29T03:40:50+01:00"
-    },
-    {
-      "score_axe_politique": 20,
-      "label_positionnement": "Centre / Faits divers et actualité générale",
-      "justification_impartiale": "Les bandeaux analysés se concentrent sur des sujets factuels et consensuels, à savoir le sport (mise à pied d'un entraîneur) et un fait divers (saisie de protoxyde d'azote en Seine-Saint-Denis), sans orientation idéologique marquée ni débat politique clivant.",
-      "etude_lfi_et_partis": "Aucune mention de La France Insoumise, de la gauche, du gouvernement ou de la droite/RN n'est présente dans les bandeaux capturés à ces horaires.",
-      "resume_journee": "L'antenne traite de l'actualité sportive avec le monde du football professionnel et d'une opération de police liée aux stupéfiants et aux produits détournés.",
-      "themes_principaux": [
-        {
-          "theme": "Sport",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "football",
-            "entraîneur",
-            "Stade Rennais"
-          ]
-        },
-        {
-          "theme": "Sécurité / Faits divers",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "saisie",
-            "protoxyde d'azote",
-            "Rosny-sous-Bois"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Mise à pied de l'entraîneur du Stade Rennais Franck Haise",
-        "Saisie d'un demi-million de cartouches de protoxyde d'azote en Seine-Saint-Denis"
-      ],
-      "observation_editoriale": "Les bandeaux se limitent à des brèves d'information générale et sportive, sans cadrage politique ou polémique notable.",
-      "date": "2026-11-28 15:02",
-      "day_only": "2026-11-28",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-11-28-00074",
-      "generated_at": "2026-11-28T15:02:24+01:00"
     }
   ]
 }

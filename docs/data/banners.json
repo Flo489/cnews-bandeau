@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-16-00120",
+    "date_local": "2026-12-16",
+    "first_seen": "2026-12-16T23:14:31+01:00",
+    "last_seen": "2026-12-16T23:14:31+01:00",
+    "sample_count": 1,
+    "ticker_text": "PRESIDENTIELE Les électeurs ne recevront plus à leur domicile les bulletins de vote des candidats mais uniquement leurs professions de foi.",
+    "subject_surtitre": "",
+    "subject_title": "ERREUR DE PROCEDURE : UN NARCOTRAFIQUANT LIBÉRÉ",
+    "show_name": "SOIR INFO",
+    "source_id": "x3b68jn",
+    "primary_theme": "Actualité générale & Société",
+    "orientation": "neutre",
+    "axis_score": 0,
+    "parties": []
+  },
+  {
+    "id": "2026-12-16-00119",
+    "date_local": "2026-12-16",
+    "first_seen": "2026-12-16T23:14:25+01:00",
+    "last_seen": "2026-12-16T23:14:25+01:00",
+    "sample_count": 1,
+    "ticker_text": "PAYS-BAS Le tireur de l'hôpital de Rotterdam a été condamné à 30 ans d'emprisonnement pour avoir abattu trois personnes en 2023.",
+    "subject_surtitre": "",
+    "subject_title": "ERREUR DE PROCEDURE : UN NARCOTRAFIQUANT LIBÉRÉ",
+    "show_name": "SOIR INFO",
+    "source_id": "x3b68jn",
+    "primary_theme": "Social, Éducation & Services publics",
+    "orientation": "gauche",
+    "axis_score": -60,
+    "parties": []
+  },
+  {
     "id": "2026-12-16-00118",
     "date_local": "2026-12-16",
     "first_seen": "2026-12-16T15:10:25+01:00",
