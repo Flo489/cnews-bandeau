@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 34,
-    "label": "Centre-droit / Neutre",
+    "score": 39,
+    "label": "Centre-droit",
     "right_themes_pct": 45,
     "neutral_themes_pct": 44,
     "left_themes_pct": 11,
     "methodology": "Indice calculé de manière impartiale sur 122 bandeaux distincts (253 échantillons pondérés par leur durée à l'antenne) : 45% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 44% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 38,
-    "ai_score": 30,
-    "ai_justification": "Le contenu principal est axé sur une thématique sociétale et culturelle (le style BCBG), ce qui neutralise temporairement le positionnement politique habituel de la chaîne. La mention du RN dans le fil info est traitée de manière factuelle et procédurale, sans commentaire éditorial associé.",
-    "ai_parties_study": "La France Insoumise et la gauche ne sont pas mentionnées dans ces bandeaux. Le Rassemblement National est évoqué à 03:33:46 via une information judiciaire factuelle concernant le pourvoi en cassation de Marine Le Pen. Le traitement est neutre et purement informatif."
+    "ai_score": 40,
+    "ai_justification": "La programmation nocturne analysée se concentre sur des sujets culturels et sociétaux traditionnels, en l'occurrence un lexique bourgeois et BCBG, complété par des dépêches d'actualité institutionnelle et judiciaire sans militantisme explicite.",
+    "ai_parties_study": "Aucune mention de La France Insoumise (LFI) ou de la gauche n'est relevée dans les bandeaux de cette tranche horaire nocturne (03h33). Le Rassemblement National est brièvement évoqué de manière strictement factuelle via le fil d'actualité concernant le pourvoi en cassation de Marine Le Pen."
   },
   "themes_breakdown": [
     {
@@ -1729,9 +1729,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-17T03:34:10+01:00",
+  "updated_at": "2026-12-17T04:23:22+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 40,
+      "label_positionnement": "Centre-droit",
+      "justification_impartiale": "La programmation nocturne analysée se concentre sur des sujets culturels et sociétaux traditionnels, en l'occurrence un lexique bourgeois et BCBG, complété par des dépêches d'actualité institutionnelle et judiciaire sans militantisme explicite.",
+      "etude_lfi_et_partis": "Aucune mention de La France Insoumise (LFI) ou de la gauche n'est relevée dans les bandeaux de cette tranche horaire nocturne (03h33). Le Rassemblement National est brièvement évoqué de manière strictement factuelle via le fil d'actualité concernant le pourvoi en cassation de Marine Le Pen.",
+      "resume_journee": "L'antenne nocturne s'articule autour d'une discussion culturelle sur les codes sociaux et vestimentaires traditionnels (le BCBG), couplée à un fil d'actualité factuel mentionnant la justice et le contexte international.",
+      "themes_principaux": [
+        {
+          "theme": "Culture et société",
+          "occurrences": 2,
+          "orientation": "centre",
+          "mots_cles": [
+            "BCBG",
+            "lexique",
+            "culture"
+          ]
+        },
+        {
+          "theme": "Actualité judiciaire et internationale",
+          "occurrences": 2,
+          "orientation": "centre",
+          "mots_cles": [
+            "Procès RN",
+            "Ukraine",
+            "Russie"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Présentation de l'ouvrage sur le style BCBG par Aymeric Mantoux à 03h33",
+        "Bref rappel du calendrier judiciaire pour le pourvoi de Marine Le Pen à la Cour de cassation"
+      ],
+      "observation_editoriale": "La tranche horaire étudiée privilégie un contenu culturel dépolitisé en plateau, soutenu par un fil d'information standard reprenant les dépêches généralistes.",
+      "date": "2026-12-17 04:23",
+      "day_only": "2026-12-17",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-17-00122",
+      "generated_at": "2026-12-17T04:23:22+01:00"
+    },
     {
       "score_axe_politique": 30,
       "label_positionnement": "Centre-droit / Neutre",
@@ -3699,47 +3739,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-29-00076",
       "generated_at": "2026-11-29T20:13:22+01:00"
-    },
-    {
-      "score_axe_politique": 55,
-      "label_positionnement": "Droite sécuritaire",
-      "justification_impartiale": "L'unique bandeau analysé privilégie le cadrage sécuritaire en donnant la parole à un délégué du syndicat Unité Police. La formulation 'ils étaient venus pour en découdre' met l'accent sur la violence attribuée aux manifestants ou émeutiers, adoptant un angle axé sur l'ordre public caractéristique de la droite.",
-      "etude_lfi_et_partis": "À 03:40:30, aucun parti politique français (dont LFI ou le Gouvernement) n'est explicitement cité. L'attention est portée d'une part sur un syndicat policier et d'autre part, dans le fil info, sur la politique intérieure israélienne (Benjamin Netanyahou et Gadi Eisenkot).",
-      "resume_journee": "L'extrait traité se concentre sur les enjeux de sécurité et de maintien de l'ordre en France via le témoignage d'un représentant policier. L'actualité internationale relaie en parallèle les tentatives de formation d'un gouvernement d'union en Israël.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et maintien de l'ordre",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "police",
-            "syndicat",
-            "en découdre",
-            "violences"
-          ]
-        },
-        {
-          "theme": "International / Israël",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Netanyahou",
-            "Eisenkot",
-            "gouvernement d'union"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Témoignage du syndicat Unité Police 64 qualifiant l'intention violente d'un groupe ('Ils étaient venus pour en découdre')",
-        "Négociations politiques en Israël entre B. Netanyahou et G. Eisenkot"
-      ],
-      "observation_editoriale": "La présence d'un unique bandeau limite la portée de la généralisation, mais confirme une ligne éditoriale axée sur la parole des forces de l'ordre pour aborder les thématiques d'incidents ou de manifestations.",
-      "date": "2026-11-29 04:51",
-      "day_only": "2026-11-29",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-11-29-00075",
-      "generated_at": "2026-11-29T04:51:40+01:00"
     }
   ]
 }
