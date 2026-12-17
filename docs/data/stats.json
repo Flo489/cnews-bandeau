@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 124,
-  "subject_banners_count": 104,
-  "ticker_banners_count": 113,
+  "total_unique_banners": 125,
+  "subject_banners_count": 105,
+  "ticker_banners_count": 114,
   "capture_metrics": {
-    "total_frames_checked": 352,
-    "accepted_frames": 255,
+    "total_frames_checked": 353,
+    "accepted_frames": 256,
     "rejected_ads_or_jingles": 97,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 80,
@@ -12,34 +12,41 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-17T16:37:46.000+0100",
+    "last_run_at": "2026-12-17T20:59:25.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 52,
-    "label": "Droite à droite nationale",
+    "score": 46,
+    "label": "Droite à droite conservatrice",
     "right_themes_pct": 45,
     "neutral_themes_pct": 44,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 124 bandeaux distincts (255 échantillons pondérés par leur durée à l'antenne) : 45% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 44% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 125 bandeaux distincts (256 échantillons pondérés par leur durée à l'antenne) : 45% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 44% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 38,
-    "ai_score": 65,
-    "ai_justification": "La ligne éditoriale met en avant des sujets sécuritaires et judiciaires (narcotrafic, manifestations, procès RN) ainsi qu'une focalisation sur les échéances électorales et des profils politiques ancrés à droite (David Lisnard, Marine Le Pen). Le choix des thématiques privilégie une grille de lecture axée sur l'autorité et la politique nationale.",
-    "ai_parties_study": "Le Rassemblement National est mentionné via le pourvoi en cassation de Marine Le Pen à 03:33 et dans le cadre d'un débat sur la présidentielle 2027 face à David Lisnard à 16:37. La France Insoumise et la gauche institutionnelle ne font l'objet d'aucune mention directe dans ces bandeaux, l'attention se concentrant sur la droite et le centre-droit."
+    "ai_score": 55,
+    "ai_justification": "L'analyse des bandeaux montre un mélange de sujets culturels traditionnels (le BCBG), de faits divers liés à la justice (libération d'un narcotrafiquant) et de prospective politique centrée sur la droite (David Lisnard et Marine Le Pen). Le choix des thématiques reflète une focalisation sur les préoccupations sécuritaires et institutionnelles associées à la ligne éditoriale de la chaîne.",
+    "ai_parties_study": "Les partis de gauche et La France Insoumise ne font l'objet d'aucune mention directe dans les bandeaux analysés sur cette période. Le Rassemblement National est mentionné via le fil info concernant le pourvoi en cassation de Marine Le Pen à 03h33 de manière factuelle. La droite traditionnelle est abordée à 16h37 à travers l'hypothèse présidentielle concernant David Lisnard."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 28.2,
+      "weighted_share_pct": 28.1,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 30,
-      "weighted_share_pct": 22.0,
+      "weighted_share_pct": 21.9,
       "color": "#1e3a8a",
+      "orientation": "neutre"
+    },
+    {
+      "theme": "Actualité générale & Société",
+      "unique_banners": 27,
+      "weighted_share_pct": 13.7,
+      "color": "#64748b",
       "orientation": "neutre"
     },
     {
@@ -50,16 +57,9 @@
       "orientation": "droite"
     },
     {
-      "theme": "Actualité générale & Société",
-      "unique_banners": 26,
-      "weighted_share_pct": 13.3,
-      "color": "#64748b",
-      "orientation": "neutre"
-    },
-    {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 11.4,
+      "weighted_share_pct": 11.3,
       "color": "#2563eb",
       "orientation": "gauche"
     },
@@ -1558,7 +1558,7 @@
     },
     {
       "hour": "20h",
-      "count": 10
+      "count": 11
     },
     {
       "hour": "21h",
@@ -1692,7 +1692,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 4
+      "count": 5
     }
   ],
   "top_keywords": [
@@ -1745,9 +1745,60 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-17T16:38:02+01:00",
+  "updated_at": "2026-12-17T20:59:40+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 55,
+      "label_positionnement": "Droite à droite conservatrice",
+      "justification_impartiale": "L'analyse des bandeaux montre un mélange de sujets culturels traditionnels (le BCBG), de faits divers liés à la justice (libération d'un narcotrafiquant) et de prospective politique centrée sur la droite (David Lisnard et Marine Le Pen). Le choix des thématiques reflète une focalisation sur les préoccupations sécuritaires et institutionnelles associées à la ligne éditoriale de la chaîne.",
+      "etude_lfi_et_partis": "Les partis de gauche et La France Insoumise ne font l'objet d'aucune mention directe dans les bandeaux analysés sur cette période. Le Rassemblement National est mentionné via le fil info concernant le pourvoi en cassation de Marine Le Pen à 03h33 de manière factuelle. La droite traditionnelle est abordée à 16h37 à travers l'hypothèse présidentielle concernant David Lisnard.",
+      "resume_journee": "La journée télévisuelle est marquée par des sujets socioculturels et stylistiques, l'actualité judiciaire et sécuritaire (procès du RN, libération d'un narcotrafiquant, préparation de manifestations), ainsi que des projections politiques pour l'élection présidentielle de 2027.",
+      "themes_principaux": [
+        {
+          "theme": "Politique nationale",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "Présidentielle 2027",
+            "David Lisnard",
+            "Marine Le Pen"
+          ]
+        },
+        {
+          "theme": "Sécurité et Justice",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "Procès RN",
+            "Narcotrafiquant",
+            "Manifestations"
+          ]
+        },
+        {
+          "theme": "Culture et Société",
+          "occurrences": 2,
+          "orientation": "centre",
+          "mots_cles": [
+            "BCBG",
+            "François Mitterrand",
+            "Lexique"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "La question de la capacité de David Lisnard à battre Marine Le Pen en 2027",
+        "L'annonce du pourvoi en cassation de Marine Le Pen fixé au 4 mars",
+        "La libération d'un narcotrafiquant suite à une erreur de procédure"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information combine des sujets de société décalés avec des marronniers sécuritaires et politiques, maintenant un équilibre entre divertissement culturel et actualité institutionnelle.",
+      "date": "2026-12-17 20:59",
+      "day_only": "2026-12-17",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 5,
+      "last_banner_id": "2026-12-17-00125",
+      "generated_at": "2026-12-17T20:59:40+01:00"
+    },
     {
       "score_axe_politique": 65,
       "label_positionnement": "Droite à droite nationale",
@@ -3746,35 +3797,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-11-30-00078",
       "generated_at": "2026-11-30T11:30:45+01:00"
-    },
-    {
-      "score_axe_politique": 0,
-      "label_positionnement": "Neutre / Information sportive",
-      "justification_impartiale": "L'unique bandeau disponible traite d'un sujet sportif national concernant l'équipe de France ('Les Bleus'). En l'absence de thématiques politiques, sécuritaires ou sociales, le cadrage demeure purement factuel et célébratif autour d'une performance sportive.",
-      "etude_lfi_et_partis": "Aucun parti politique (ni La France Insoumise, ni la Gauche, ni le Gouvernement, ni le RN) n'est mentionné ou abordé dans ce bandeau unique capturé à 02:27:42.",
-      "resume_journee": "La séquence analysée est exclusivement consacrée à l'actualité sportive nationale et au parcours des Bleus dans le Championnat des Nations. Aucun sujet de société ou de politique intérieure n'est présent dans cet extrait.",
-      "themes_principaux": [
-        {
-          "theme": "Sport",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Championnat des Nations",
-            "Les Bleus",
-            "Historiques"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "CHAMPIONNAT DES NATIONS : LES BLEUS HISTORIQUES (02:27:42)"
-      ],
-      "observation_editoriale": "Échantillon extrêmement restreint constitué d'un seul bandeau nocturne axé sur le sport, ne permettant pas de mesurer une orientation politique éditoriale spécifique sur les thématiques régaliennes ou partisanes habituelles.",
-      "date": "2026-11-30 05:23",
-      "day_only": "2026-11-30",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-11-30-00077",
-      "generated_at": "2026-11-30T05:23:35+01:00"
     }
   ]
 }
