@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 122,
-  "subject_banners_count": 102,
-  "ticker_banners_count": 111,
+  "total_unique_banners": 123,
+  "subject_banners_count": 103,
+  "ticker_banners_count": 112,
   "capture_metrics": {
-    "total_frames_checked": 350,
-    "accepted_frames": 253,
+    "total_frames_checked": 351,
+    "accepted_frames": 254,
     "rejected_ads_or_jingles": 97,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 80,
@@ -12,26 +12,26 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-17T03:33:52.000+0100",
+    "last_run_at": "2026-12-17T09:52:19.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 39,
-    "label": "Centre-droit",
+    "score": 46,
+    "label": "Droite",
     "right_themes_pct": 45,
     "neutral_themes_pct": 44,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 122 bandeaux distincts (253 échantillons pondérés par leur durée à l'antenne) : 45% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 44% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 123 bandeaux distincts (254 échantillons pondérés par leur durée à l'antenne) : 45% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 44% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 38,
-    "ai_score": 40,
-    "ai_justification": "La programmation nocturne analysée se concentre sur des sujets culturels et sociétaux traditionnels, en l'occurrence un lexique bourgeois et BCBG, complété par des dépêches d'actualité institutionnelle et judiciaire sans militantisme explicite.",
-    "ai_parties_study": "Aucune mention de La France Insoumise (LFI) ou de la gauche n'est relevée dans les bandeaux de cette tranche horaire nocturne (03h33). Le Rassemblement National est brièvement évoqué de manière strictement factuelle via le fil d'actualité concernant le pourvoi en cassation de Marine Le Pen."
+    "ai_score": 55,
+    "ai_justification": "L'antenne alterne entre des sujets socioculturels traditionnels (lexique du BCBG) et des faits divers sécuritaires axés sur les dysfonctionnements de la justice (libération d'un narcotrafiquant). Les fils d'actualité abordent également les procédures judiciaires concernant des personnalités politiques de premier plan de droite (Marine Le Pen).",
+    "ai_parties_study": "La France Insoumise (LFI) et la gauche ne font l'objet d'aucune mention directe dans les bandeaux analysés sur cette séquence horaire matinale. Le RN est mentionné via le fil d'information concernant le pourvoi en cassation de Marine Le Pen à 03:33:46, sans commentaire orienté à ce stade."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 28.5,
+      "weighted_share_pct": 28.3,
       "color": "#991b1b",
       "orientation": "droite"
     },
@@ -51,15 +51,15 @@
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 25,
-      "weighted_share_pct": 13.0,
+      "unique_banners": 26,
+      "weighted_share_pct": 13.4,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 11.5,
+      "weighted_share_pct": 11.4,
       "color": "#2563eb",
       "orientation": "gauche"
     },
@@ -73,7 +73,7 @@
     {
       "theme": "Économie, Fiscalité & Carburants",
       "unique_banners": 4,
-      "weighted_share_pct": 3.6,
+      "weighted_share_pct": 3.5,
       "color": "#d97706",
       "orientation": "droite"
     }
@@ -1498,7 +1498,7 @@
     },
     {
       "hour": "09h",
-      "count": 5
+      "count": 6
     },
     {
       "hour": "10h",
@@ -1676,7 +1676,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 2
+      "count": 3
     }
   ],
   "top_keywords": [
@@ -1729,9 +1729,59 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-17T04:23:22+01:00",
+  "updated_at": "2026-12-17T09:52:36+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 55,
+      "label_positionnement": "Droite",
+      "justification_impartiale": "L'antenne alterne entre des sujets socioculturels traditionnels (lexique du BCBG) et des faits divers sécuritaires axés sur les dysfonctionnements de la justice (libération d'un narcotrafiquant). Les fils d'actualité abordent également les procédures judiciaires concernant des personnalités politiques de premier plan de droite (Marine Le Pen).",
+      "etude_lfi_et_partis": "La France Insoumise (LFI) et la gauche ne font l'objet d'aucune mention directe dans les bandeaux analysés sur cette séquence horaire matinale. Le RN est mentionné via le fil d'information concernant le pourvoi en cassation de Marine Le Pen à 03:33:46, sans commentaire orienté à ce stade.",
+      "resume_journee": "La matinale aborde des thématiques variées allant de la culture bourgeoise traditionnelle à l'actualité judiciaire et sécuritaire, marquée par la libération par erreur d'un narcotrafiquant. L'actualité internationale et énergétique est également rapportée via les fils d'information.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et Justice",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "narcotrafiquant",
+            "libéré",
+            "erreur de procédure"
+          ]
+        },
+        {
+          "theme": "Culture et Société",
+          "occurrences": 2,
+          "orientation": "centre",
+          "mots_cles": [
+            "BCBG",
+            "lexique",
+            "preppy"
+          ]
+        },
+        {
+          "theme": "Politique nationale",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "RN",
+            "Cour de cassation",
+            "Marine Le Pen"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Un narcotrafiquant libéré suite à une erreur de procédure",
+        "La fixation de la date d'examen du pourvoi de Marine Le Pen par la Cour de cassation"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information associe des sujets de société patrimoniaux à des faits divers judiciaires illustrant les failles de l'institution, conformes à la ligne éditoriale habituelle de la chaîne.",
+      "date": "2026-12-17 09:52",
+      "day_only": "2026-12-17",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 3,
+      "last_banner_id": "2026-12-17-00123",
+      "generated_at": "2026-12-17T09:52:36+01:00"
+    },
     {
       "score_axe_politique": 40,
       "label_positionnement": "Centre-droit",
@@ -3698,47 +3748,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-11-30-00077",
       "generated_at": "2026-11-30T02:27:59+01:00"
-    },
-    {
-      "score_axe_politique": 65,
-      "label_positionnement": "Droite sécuritaire et populiste",
-      "justification_impartiale": "L'analyse des bandeaux met en avant une forte focalisation sur les questions de sécurité, d'ordre public et de confrontations violentes, illustrées par le point de vue syndical policier et des formules polémiques. Le choix des thématiques et le cadrage lexical traduisent une sensibilité ancrée à droite, privilégiant l'angle sécuritaire et l'exaspération citoyenne face à l'autorité.",
-      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise (LFI) ou de Jean-Luc Mélenchon n'apparaît dans ces extraits précis. Les partis de gauche et le gouvernement ne sont pas directement ciblés à ces horaires précis, l'antenne étant polarisée sur le soutien aux forces de l'ordre (03:40) et le mécontentement général face aux intimidations (20:13).",
-      "resume_journee": "Les flux d'information de ces séquences se concentrent sur la conflictualité urbaine, le point de vue des forces de l'ordre face aux violences et le ras-le-bol des Français face aux pressions sociétales. Par ailleurs, un rappel factuel de politique internationale est fait concernant la situation gouvernementale en Israël.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et forces de l'ordre",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "police",
-            "en découdre",
-            "intimidation",
-            "ras-le-bol"
-          ]
-        },
-        {
-          "theme": "Politique internationale",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Israël",
-            "Netanyahou",
-            "gouvernement d'union"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Débat sur les violences urbaines et le point de vue du syndicat Unité SGP Police 64",
-        "Constat d'exaspération des citoyens face aux intimidations avec Éric Revel"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information privilégie l'émotion sécuritaire et le commentaire de plateau au détriment d'une pluralité d'angles, illustrant une ligne éditoriale centrée sur la contestation de l'ordre établi et la mise en avant de la parole policière.",
-      "date": "2026-11-29 20:13",
-      "day_only": "2026-11-29",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-11-29-00076",
-      "generated_at": "2026-11-29T20:13:22+01:00"
     }
   ]
 }
