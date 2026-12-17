@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 120,
-  "subject_banners_count": 100,
-  "ticker_banners_count": 109,
+  "total_unique_banners": 122,
+  "subject_banners_count": 102,
+  "ticker_banners_count": 111,
   "capture_metrics": {
-    "total_frames_checked": 347,
-    "accepted_frames": 250,
+    "total_frames_checked": 350,
+    "accepted_frames": 253,
     "rejected_ads_or_jingles": 97,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 80,
@@ -12,61 +12,61 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-16T23:14:31.000+0100",
+    "last_run_at": "2026-12-17T03:33:52.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 42,
-    "label": "Droite libérale-conservatrice",
-    "right_themes_pct": 46,
-    "neutral_themes_pct": 42,
-    "left_themes_pct": 12,
-    "methodology": "Indice calculé de manière impartiale sur 120 bandeaux distincts (250 échantillons pondérés par leur durée à l'antenne) : 46% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 42% sur l'actualité internationale ou institutionnelle factuelle, et 12% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
-    "deterministic_score": 39,
-    "ai_score": 45,
-    "ai_justification": "La ligne éditoriale privilégie des thématiques liées à la sécurité publique et à la critique de l'appareil judiciaire, tout en couvrant l'actualité institutionnelle. Le cadrage met en exergue les tensions entre l'exécutif et l'opposition, reflétant une ligne éditoriale centrée sur les enjeux de souveraineté et d'ordre public.",
-    "ai_parties_study": "Le traitement est factuel concernant le PS (nomination à l'AMF) et critique envers le RN, cité dans le cadre d'une injonction à la 'décence' par le Président de la République. La France Insoumise n'est pas mentionnée dans ces extraits, le focus étant mis sur les interactions entre le Gouvernement et le RN."
+    "score": 34,
+    "label": "Centre-droit / Neutre",
+    "right_themes_pct": 45,
+    "neutral_themes_pct": 44,
+    "left_themes_pct": 11,
+    "methodology": "Indice calculé de manière impartiale sur 122 bandeaux distincts (253 échantillons pondérés par leur durée à l'antenne) : 45% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 44% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "deterministic_score": 38,
+    "ai_score": 30,
+    "ai_justification": "Le contenu principal est axé sur une thématique sociétale et culturelle (le style BCBG), ce qui neutralise temporairement le positionnement politique habituel de la chaîne. La mention du RN dans le fil info est traitée de manière factuelle et procédurale, sans commentaire éditorial associé.",
+    "ai_parties_study": "La France Insoumise et la gauche ne sont pas mentionnées dans ces bandeaux. Le Rassemblement National est évoqué à 03:33:46 via une information judiciaire factuelle concernant le pourvoi en cassation de Marine Le Pen. Le traitement est neutre et purement informatif."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 28.8,
+      "weighted_share_pct": 28.5,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
-      "unique_banners": 28,
-      "weighted_share_pct": 21.2,
+      "unique_banners": 29,
+      "weighted_share_pct": 21.7,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 26,
-      "weighted_share_pct": 13.6,
+      "weighted_share_pct": 13.4,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 25,
-      "weighted_share_pct": 13.2,
+      "weighted_share_pct": 13.0,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 11.6,
+      "weighted_share_pct": 11.5,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "International & Géopolitique",
-      "unique_banners": 16,
-      "weighted_share_pct": 8.0,
+      "unique_banners": 17,
+      "weighted_share_pct": 8.3,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -440,13 +440,14 @@
       "party_name": "RN, Identité-Libertés & Droite identitaire",
       "party_short": "RN / Droite identitaire",
       "color": "#1e293b",
-      "total_mentions": 13,
-      "weighted_occurrences": 64,
+      "total_mentions": 14,
+      "weighted_occurrences": 66,
       "critique_count": 0,
-      "neutre_count": 9,
+      "neutre_count": 10,
       "tribune_count": 4,
       "active_hours": [
         "00h (1)",
+        "03h (1)",
         "08h (1)",
         "09h (3)",
         "13h (1)",
@@ -525,6 +526,13 @@
           "stance": "Neutre / Factuel",
           "excerpt": "ALLEMAGNE L'extrême droite allemande lance en Saxe-Anhalt une procédure pour résilier les contrats de l'audiovisuel public.",
           "reason": "Mention factuelle dans le fil d'information ou le titre."
+        },
+        {
+          "time": "03:33",
+          "hour": "03h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "PROCES RN La Cour de cassation examinera le pourvoi de Marine Le Pen le 4 mars et devrait rendre sa décision un mois plus tard.",
+          "reason": "Mention factuelle dans le fil d'information ou le titre."
         }
       ]
     }
@@ -581,7 +589,7 @@
       "GAUCHE": 1,
       "GOUV": 1,
       "LR": 0,
-      "RN_DROITE_ID": 0,
+      "RN_DROITE_ID": 1,
       "critiques": {
         "LFI": 0,
         "GAUCHE": 0,
@@ -1440,6 +1448,15 @@
       "stance": "Neutre / Factuel",
       "excerpt": "ETTE KOLINKAA LA UNEHOMMAGE NATIONAL A GINETTE KOLINKA A LA UNE — E. MACRON INVITE LE RN A FAIRE PREUVE DE \"DÉCENCE\"",
       "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "03:33",
+      "hour": "03h",
+      "party_id": "RN_DROITE_ID",
+      "party_short": "RN / Droite identitaire",
+      "stance": "Neutre / Factuel",
+      "excerpt": "PROCES RN La Cour de cassation examinera le pourvoi de Marine Le Pen le 4 mars et devrait rendre sa décision un mois plus tard.",
+      "reason": "Mention factuelle dans le fil d'information ou le titre."
     }
   ],
   "hourly_distribution": [
@@ -1457,7 +1474,7 @@
     },
     {
       "hour": "03h",
-      "count": 4
+      "count": 6
     },
     {
       "hour": "04h",
@@ -1541,10 +1558,6 @@
     }
   ],
   "daily_counts": [
-    {
-      "date": "2026-11-17",
-      "count": 4
-    },
     {
       "date": "2026-11-18",
       "count": 1
@@ -1660,6 +1673,10 @@
     {
       "date": "2026-12-16",
       "count": 5
+    },
+    {
+      "date": "2026-12-17",
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1712,9 +1729,59 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-16T23:14:48+01:00",
+  "updated_at": "2026-12-17T03:34:10+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 30,
+      "label_positionnement": "Centre-droit / Neutre",
+      "justification_impartiale": "Le contenu principal est axé sur une thématique sociétale et culturelle (le style BCBG), ce qui neutralise temporairement le positionnement politique habituel de la chaîne. La mention du RN dans le fil info est traitée de manière factuelle et procédurale, sans commentaire éditorial associé.",
+      "etude_lfi_et_partis": "La France Insoumise et la gauche ne sont pas mentionnées dans ces bandeaux. Le Rassemblement National est évoqué à 03:33:46 via une information judiciaire factuelle concernant le pourvoi en cassation de Marine Le Pen. Le traitement est neutre et purement informatif.",
+      "resume_journee": "La séquence se concentre sur une analyse lexicale et sociologique du style BCBG. Le fil d'actualité complète ces informations par un point sur une procédure judiciaire concernant le RN et un échange de prisonniers entre l'Ukraine et la Russie.",
+      "themes_principaux": [
+        {
+          "theme": "Société et culture",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "BCBG",
+            "lexique",
+            "style"
+          ]
+        },
+        {
+          "theme": "Justice",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "RN",
+            "Marine Le Pen",
+            "Cour de cassation"
+          ]
+        },
+        {
+          "theme": "International",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Ukraine",
+            "Russie",
+            "prisonniers"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Analyse du lexique BCBG par Aymeric Mantoux",
+        "Calendrier judiciaire du pourvoi de Marine Le Pen fixé au 4 mars"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information privilégie un sujet de divertissement culturel en plateau, reléguant les actualités politiques et internationales au fil défilant, ce qui est conforme à une programmation de nuit.",
+      "date": "2026-12-17 03:34",
+      "day_only": "2026-12-17",
+      "model_used": "gemini-3.1-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-17-00122",
+      "generated_at": "2026-12-17T03:34:10+01:00"
+    },
     {
       "score_axe_politique": 45,
       "label_positionnement": "Droite libérale-conservatrice",
@@ -3673,46 +3740,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-11-29-00075",
       "generated_at": "2026-11-29T04:51:40+01:00"
-    },
-    {
-      "score_axe_politique": 50,
-      "label_positionnement": "Droite / Sécuritaire",
-      "justification_impartiale": "L'unique bandeau disponible donne la parole à un délégué syndical policier sur le thème des violences ou affrontements ('ils étaient venus pour en découdre'). Ce cadrage axé sur le maintien de l'ordre et la dénonciation des tensions urbaines est caractéristique des thématiques privilégiées par la droite.",
-      "etude_lfi_et_partis": "Aucun parti politique français (LFI, la Gauche, le Gouvernement ou le RN) n'est explicitement mentionné dans cet extrait unique de 03:40. L'attention est portée sur l'institution policière et les violences du terrain.",
-      "resume_journee": "La séquence analysée traite d'un sujet sécuritaire à travers le témoignage d'un représentant du syndicat Unité Police 64. Le bandeau d'actualité internationale aborde les négociations politiques en Israël pour former un gouvernement d'union.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et maintien de l'ordre",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "police",
-            "syndicat",
-            "en découdre"
-          ]
-        },
-        {
-          "theme": "Géopolitique / Israël",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Netanyahou",
-            "gouvernement d'union",
-            "Eisenkot"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Intervention de Christophe Labarthe (Unité Police 64) dénonçant des intentions d'affrontement",
-        "Annonce de négociations entre B. Netanyahou et G. Eisenkot en Israël"
-      ],
-      "observation_editoriale": "Analyse réalisée sur un échantillon minimal d'un seul bandeau nocturne, axé sur le récit sécuritaire d'un syndicaliste policier.",
-      "date": "2026-11-29 03:40",
-      "day_only": "2026-11-29",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-11-29-00075",
-      "generated_at": "2026-11-29T03:40:50+01:00"
     }
   ]
 }
