@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 127,
-  "subject_banners_count": 107,
-  "ticker_banners_count": 116,
+  "total_unique_banners": 128,
+  "subject_banners_count": 108,
+  "ticker_banners_count": 117,
   "capture_metrics": {
-    "total_frames_checked": 359,
-    "accepted_frames": 259,
+    "total_frames_checked": 360,
+    "accepted_frames": 260,
     "rejected_ads_or_jingles": 100,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 83,
@@ -12,40 +12,40 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-18T09:53:40.000+0100",
+    "last_run_at": "2026-12-18T16:39:10.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 52,
-    "label": "Droite conservatrice",
+    "score": 46,
+    "label": "Droite à droite conservatrice",
     "right_themes_pct": 44,
     "neutral_themes_pct": 45,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 127 bandeaux distincts (259 échantillons pondérés par leur durée à l'antenne) : 44% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 45% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
-    "deterministic_score": 38,
-    "ai_score": 65,
-    "ai_justification": "Le choix des sujets met en exergue des thématiques sécuritaires et judiciaires, privilégiant un cadrage axé sur la délinquance et la remise en question des institutions. L'utilisation de termes comme 'apologie du terrorisme' et 'justice à deux vitesses' oriente le débat vers une critique des autorités et une focalisation sur les dérives sociétales.",
-    "ai_parties_study": "La France Insoumise et la gauche ne sont pas explicitement mentionnées dans ces bandeaux. Le traitement se concentre sur une figure de la droite (Marine Le Pen) et du centre (François Bayrou) à travers le prisme de l'équité judiciaire, tandis que le maire en garde à vue est traité sous l'angle du fait divers sécuritaire."
+    "methodology": "Indice calculé de manière impartiale sur 128 bandeaux distincts (260 échantillons pondérés par leur durée à l'antenne) : 44% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 45% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "deterministic_score": 37,
+    "ai_score": 55,
+    "ai_justification": "L'agenda-setting privilégie les faits divers liés à la sécurité, les questions de justice politique et une mise en perspective parfois polémique de l'actualité institutionnelle et culturelle. Les formulations des bandeaux soulignent des tensions sociétales et politiques caractéristiques de la ligne éditoriale de la chaîne.",
+    "ai_parties_study": "Aucune mention directe explicite de La France Insoumise ou de Jean-Luc Mélenchon dans ces extraits précis, mais les sujets abordés englobent la classe politique institutionnelle (François Bayrou, Marine Le Pen) avec un angle questionnant l'impartialité de la justice (09:53:37) ainsi que des sujets sociétaux et sécuritaires (03:43:28 et 16:39:10)."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 27.8,
+      "weighted_share_pct": 27.7,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 31,
-      "weighted_share_pct": 22.4,
+      "weighted_share_pct": 22.3,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 28,
-      "weighted_share_pct": 13.9,
+      "weighted_share_pct": 13.8,
       "color": "#64748b",
       "orientation": "neutre"
     },
@@ -65,8 +65,8 @@
     },
     {
       "theme": "International & Géopolitique",
-      "unique_banners": 17,
-      "weighted_share_pct": 8.1,
+      "unique_banners": 18,
+      "weighted_share_pct": 8.5,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -222,10 +222,10 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 32,
-      "weighted_occurrences": 83,
+      "total_mentions": 33,
+      "weighted_occurrences": 84,
       "critique_count": 2,
-      "neutre_count": 30,
+      "neutre_count": 31,
       "tribune_count": 0,
       "active_hours": [
         "00h (3)",
@@ -239,7 +239,7 @@
         "13h (1)",
         "14h (1)",
         "15h (4)",
-        "16h (1)",
+        "16h (2)",
         "18h (1)",
         "19h (5)",
         "20h (3)",
@@ -426,6 +426,13 @@
           "hour": "09h",
           "stance": "Neutre / Factuel",
           "excerpt": "F. BAYROU/M. LE PEN : UNE JUSTICE A DEUX VITESSES ?",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "16:39",
+          "hour": "16h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "HAMZA : DU CANAL ST-MARTIN AUX CUISINES DE L'ELYSEE ?",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
@@ -804,7 +811,7 @@
       "hour": "16h",
       "LFI": 0,
       "GAUCHE": 0,
-      "GOUV": 1,
+      "GOUV": 2,
       "LR": 0,
       "RN_DROITE_ID": 2,
       "critiques": {
@@ -1506,6 +1513,15 @@
       "stance": "Neutre / Factuel",
       "excerpt": "F. BAYROU/M. LE PEN : UNE JUSTICE A DEUX VITESSES ?",
       "reason": "Mention factuelle dans le fil d'information ou le titre."
+    },
+    {
+      "time": "16:39",
+      "hour": "16h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "HAMZA : DU CANAL ST-MARTIN AUX CUISINES DE L'ELYSEE ?",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
     }
   ],
   "hourly_distribution": [
@@ -1575,7 +1591,7 @@
     },
     {
       "hour": "16h",
-      "count": 5
+      "count": 6
     },
     {
       "hour": "17h",
@@ -1725,7 +1741,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 2
+      "count": 3
     }
   ],
   "top_keywords": [
@@ -1743,7 +1759,7 @@
     },
     {
       "keyword": "noél",
-      "count": 11
+      "count": 12
     },
     {
       "keyword": "justice",
@@ -1778,9 +1794,61 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-18T09:53:59+01:00",
+  "updated_at": "2026-12-18T16:39:26+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 55,
+      "label_positionnement": "Droite à droite conservatrice",
+      "justification_impartiale": "L'agenda-setting privilégie les faits divers liés à la sécurité, les questions de justice politique et une mise en perspective parfois polémique de l'actualité institutionnelle et culturelle. Les formulations des bandeaux soulignent des tensions sociétales et politiques caractéristiques de la ligne éditoriale de la chaîne.",
+      "etude_lfi_et_partis": "Aucune mention directe explicite de La France Insoumise ou de Jean-Luc Mélenchon dans ces extraits précis, mais les sujets abordés englobent la classe politique institutionnelle (François Bayrou, Marine Le Pen) avec un angle questionnant l'impartialité de la justice (09:53:37) ainsi que des sujets sociétaux et sécuritaires (03:43:28 et 16:39:10).",
+      "resume_journee": "La journée télévisuelle s'articule autour de faits divers sécuritaires, de questions de justice et d'institutions politiques concernant des figures nationales, ainsi que de sujets culturels ou de société à résonance symbolique.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et Faits Divers",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "apologie du terrorisme",
+            "garde à vue",
+            "course-poursuite",
+            "accident"
+          ]
+        },
+        {
+          "theme": "Justice et Politique",
+          "occurrences": 1,
+          "orientation": "centre-droit",
+          "mots_cles": [
+            "justice",
+            "deux vitesses",
+            "Bayrou",
+            "Le Pen"
+          ]
+        },
+        {
+          "theme": "Société et Culture",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Elysée",
+            "Canal St-Martin",
+            "Hamza"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Un maire placé en garde à vue pour apologie du terrorisme",
+        "Débat sur une potentielle 'justice à deux vitesses' impliquant François Bayrou et Marine Le Pen"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information combine l'actualité judiciaire et sécuritaire avec des sujets sociétaux aux titres accrocheurs, maintenant un flux continu centré sur l'actualité nationale et les polémiques.",
+      "date": "2026-12-18 16:39",
+      "day_only": "2026-12-18",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 3,
+      "last_banner_id": "2026-12-18-00128",
+      "generated_at": "2026-12-18T16:39:26+01:00"
+    },
     {
       "score_axe_politique": 65,
       "label_positionnement": "Droite conservatrice",
@@ -3793,46 +3861,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-12-02-00082",
       "generated_at": "2026-12-02T19:22:04+01:00"
-    },
-    {
-      "score_axe_politique": 65,
-      "label_positionnement": "Droite sécuritaire",
-      "justification_impartiale": "L'agenda éditorial met l'accent sur des faits divers judiciaires liés au terrorisme et à l'actualité politique locale (tribunal), orientant le prisme informationnel vers les questions d'ordre public, de justice et de sécurité, caractéristiques d'une ligne éditoriale axée à droite.",
-      "etude_lfi_et_partis": "Aucune mention directe de La France Insoumise, de Jean-Luc Mélenchon ou de la gauche n'est présente dans les bandeaux analysés à 00h39 et 13h18. Le traitement se focalise sur l'actualité judiciaire et l'arrivée de personnalités locales au tribunal.",
-      "resume_journee": "L'antenne est rythmée par l'actualité judiciaire, marquée par la condamnation à 16 ans de réclusion d'Émilie König pour association de malfaiteurs terroristes, une condamnation liée à l'incendie d'un lycée, ainsi que par la couverture de l'arrivée de Robert Ménard au tribunal.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et Justice",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "terrorisme",
-            "condamnation",
-            "justice",
-            "prison"
-          ]
-        },
-        {
-          "theme": "Actualité politique locale",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "tribunal",
-            "Robert Ménard"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Condamnation d'Émilie König à 16 ans de réclusion pour association de malfaiteurs terroristes",
-        "Arrivée de Robert Ménard au tribunal"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information privilégie le fait divers lourd et les affaires judiciaires à forte résonance sécuritaire, structure typique de la chaîne.",
-      "date": "2026-12-01 13:19",
-      "day_only": "2026-12-01",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 3,
-      "last_banner_id": "2026-12-01-00081",
-      "generated_at": "2026-12-01T13:19:17+01:00"
     }
   ]
 }

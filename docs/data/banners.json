@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-18-00128",
+    "date_local": "2026-12-18",
+    "first_seen": "2026-12-18T16:39:10+01:00",
+    "last_seen": "2026-12-18T16:39:10+01:00",
+    "sample_count": 1,
+    "ticker_text": "UKRAINE Les trêves de Noël offrent une «bonne chance» pour un cessez-le-feu permanent «si la Russie le souhaite» estime V. Zelensky.",
+    "subject_surtitre": "",
+    "subject_title": "HAMZA : DU CANAL ST-MARTIN AUX CUISINES DE L'ELYSEE ?",
+    "show_name": "",
+    "source_id": "x3b68jn",
+    "primary_theme": "International & Géopolitique",
+    "orientation": "neutre",
+    "axis_score": 5,
+    "parties": [
+      {
+        "party_id": "GOUV",
+        "party_name": "Gouvernement & Camp présidentiel",
+        "party_short": "Gouvernement / Macron",
+        "stance": "Neutre / Factuel",
+        "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence).",
+        "hour": "16h",
+        "excerpt": "HAMZA : DU CANAL ST-MARTIN AUX CUISINES DE L'ELYSEE ?"
+      }
+    ]
+  },
+  {
     "id": "2026-12-18-00127",
     "date_local": "2026-12-18",
     "first_seen": "2026-12-18T09:53:37+01:00",
