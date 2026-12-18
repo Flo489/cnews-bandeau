@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 125,
-  "subject_banners_count": 105,
-  "ticker_banners_count": 114,
+  "total_unique_banners": 126,
+  "subject_banners_count": 106,
+  "ticker_banners_count": 115,
   "capture_metrics": {
-    "total_frames_checked": 356,
-    "accepted_frames": 256,
+    "total_frames_checked": 357,
+    "accepted_frames": 257,
     "rejected_ads_or_jingles": 100,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 83,
@@ -12,47 +12,47 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-18T00:33:07.000+0100",
-    "last_status": "filtered:no_cnews_logo_ad_or_jingle"
+    "last_run_at": "2026-12-18T03:43:28.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 52,
-    "label": "Droite à droite conservatrice",
+    "score": 46,
+    "label": "Droite conservatrice",
     "right_themes_pct": 45,
     "neutral_themes_pct": 44,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 125 bandeaux distincts (256 échantillons pondérés par leur durée à l'antenne) : 45% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 44% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 126 bandeaux distincts (257 échantillons pondérés par leur durée à l'antenne) : 45% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 44% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 38,
-    "ai_score": 65,
-    "ai_justification": "L'analyse des bandeaux révèle une focalisation sur des thématiques sécuritaires et judiciaires (narcotrafic, procès de Marine Le Pen, mobilisation des forces de l'ordre face aux manifestations), ainsi que des sujets culturels bourgeois traditionnels (le BCBG), couplés à une anticipation de l'élection présidentielle de 2027 orientée autour du positionnement de figures de droite face au Rassemblement national.",
-    "ai_parties_study": "Le Rassemblement National est mentionné de manière neutre via l'actualité judiciaire de Marine Le Pen (à 03:33) et indirectement à travers une question sur David Lisnard et la capacité à battre le RN en 2027 (à 16:37). Aucun parti de gauche, et en particulier La France Insoumise, ne fait l'objet d'une mention directe dans les bandeaux analysés pour cette journée."
+    "ai_score": 55,
+    "ai_justification": "Le choix des sujets met en exergue des thématiques sécuritaires et judiciaires, privilégiant le traitement des faits divers et des dérives institutionnelles locales. Ce cadrage, centré sur l'ordre public et la responsabilité des élus, s'inscrit dans une ligne éditoriale axée sur la vigilance sécuritaire.",
+    "ai_parties_study": "Aucune mention explicite de La France Insoumise ou des partis politiques nationaux n'est relevée dans ce segment. Le traitement se concentre sur une figure locale (un maire) dans un contexte judiciaire, sans rattachement partisan immédiat."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 28.1,
+      "weighted_share_pct": 28.0,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 30,
-      "weighted_share_pct": 21.9,
+      "weighted_share_pct": 21.8,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 27,
-      "weighted_share_pct": 13.7,
+      "unique_banners": 28,
+      "weighted_share_pct": 14.0,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 26,
-      "weighted_share_pct": 13.3,
+      "weighted_share_pct": 13.2,
       "color": "#dc2626",
       "orientation": "droite"
     },
@@ -1490,7 +1490,7 @@
     },
     {
       "hour": "03h",
-      "count": 6
+      "count": 7
     },
     {
       "hour": "04h",
@@ -1574,10 +1574,6 @@
     }
   ],
   "daily_counts": [
-    {
-      "date": "2026-11-18",
-      "count": 1
-    },
     {
       "date": "2026-11-19",
       "count": 4
@@ -1693,6 +1689,10 @@
     {
       "date": "2026-12-17",
       "count": 5
+    },
+    {
+      "date": "2026-12-18",
+      "count": 1
     }
   ],
   "top_keywords": [
@@ -1745,9 +1745,40 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-18T03:33:15+01:00",
+  "updated_at": "2026-12-18T03:43:46+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 55,
+      "label_positionnement": "Droite conservatrice",
+      "justification_impartiale": "Le choix des sujets met en exergue des thématiques sécuritaires et judiciaires, privilégiant le traitement des faits divers et des dérives institutionnelles locales. Ce cadrage, centré sur l'ordre public et la responsabilité des élus, s'inscrit dans une ligne éditoriale axée sur la vigilance sécuritaire.",
+      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise ou des partis politiques nationaux n'est relevée dans ce segment. Le traitement se concentre sur une figure locale (un maire) dans un contexte judiciaire, sans rattachement partisan immédiat.",
+      "resume_journee": "La séquence se concentre sur deux faits divers distincts : une affaire judiciaire concernant un élu local accusé d'apologie du terrorisme et un accident de la route grave survenu à Alençon. L'information est traitée sous l'angle du fait divers et de la chronique policière.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et Justice",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "apologie du terrorisme",
+            "garde à vue",
+            "faits divers",
+            "accident"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Mise en garde à vue d'un maire pour apologie du terrorisme",
+        "Accident grave suite à une course-poursuite à Alençon"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information privilégie le sensationnalisme lié à la délinquance et aux procédures judiciaires, typique d'une programmation nocturne axée sur le flux continu de faits divers.",
+      "date": "2026-12-18 03:43",
+      "day_only": "2026-12-18",
+      "model_used": "gemini-3.1-flash-lite",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-18-00126",
+      "generated_at": "2026-12-18T03:43:46+01:00"
+    },
     {
       "score_axe_politique": 65,
       "label_positionnement": "Droite à droite conservatrice",
@@ -3757,47 +3788,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-12-01-00080",
       "generated_at": "2026-12-01T12:58:37+01:00"
-    },
-    {
-      "score_axe_politique": 45,
-      "label_positionnement": "Centre-droit à Droite sécuritaire",
-      "justification_impartiale": "Le choix thématique est axé sur les affaires régaliennes et la justice antiterroriste (condamnation d'Émilie König), combiné à un cadrage de débat valorisant la ténacité d'acteurs publics (« Maires / Maipes courage »). Cette hiérarchie d'information privilégie les thèmes de sécurité et d'autorité, traditionnellement ancrés sur le flanc droit du spectre politique.",
-      "etude_lfi_et_partis": "Sur cet extrait très court (00:39:51 à 00:39:57), aucun parti politique (LFI, NFP, Ensemble/Gouvernement, RN) ni figure partisane n'est directement cité. Le traitement de l'actualité judiciaire s'effectue sous une forme factuelle et synthétique.",
-      "resume_journee": "Le créneau nocturne propose le suivi factuel d'un verdict judiciaire lourd dans le domaine du terrorisme islamiste. Il enchaîne sur un débat thématique relatif à la confrontation du personnel politique ou local aux difficultés sécuritaires ou sociétales.",
-      "themes_principaux": [
-        {
-          "theme": "Justice & Terrorisme",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "JUSTICE",
-            "réclusion criminelle",
-            "terroristes",
-            "cour d'assises"
-          ]
-        },
-        {
-          "theme": "Sécurité & Acteurs locaux",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "MAIPES COURAGE",
-            "DÉBAT",
-            "courage"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Condamnation à 16 ans de réclusion criminelle pour Émilie König par la cour d'assises de Paris",
-        "Bandeau de débat thématique axé sur la notion de courage face aux difficultés de terrain"
-      ],
-      "observation_editoriale": "Compte tenu de la brièveté du segment extrait (moins d'une minute à 00:40), l'analyse s'appuie sur la dominance des thématiques de justice pénale et de sécurité régalienne dans le choix d'agenda-setting.",
-      "date": "2026-12-01 00:40",
-      "day_only": "2026-12-01",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-12-01-00080",
-      "generated_at": "2026-12-01T00:40:10+01:00"
     }
   ]
 }
