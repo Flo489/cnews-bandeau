@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 126,
-  "subject_banners_count": 106,
-  "ticker_banners_count": 115,
+  "total_unique_banners": 127,
+  "subject_banners_count": 107,
+  "ticker_banners_count": 116,
   "capture_metrics": {
-    "total_frames_checked": 357,
-    "accepted_frames": 257,
+    "total_frames_checked": 359,
+    "accepted_frames": 259,
     "rejected_ads_or_jingles": 100,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 83,
@@ -12,61 +12,61 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-18T03:43:28.000+0100",
+    "last_run_at": "2026-12-18T09:53:40.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 46,
+    "score": 52,
     "label": "Droite conservatrice",
-    "right_themes_pct": 45,
-    "neutral_themes_pct": 44,
+    "right_themes_pct": 44,
+    "neutral_themes_pct": 45,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 126 bandeaux distincts (257 échantillons pondérés par leur durée à l'antenne) : 45% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 44% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 127 bandeaux distincts (259 échantillons pondérés par leur durée à l'antenne) : 44% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 45% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 38,
-    "ai_score": 55,
-    "ai_justification": "Le choix des sujets met en exergue des thématiques sécuritaires et judiciaires, privilégiant le traitement des faits divers et des dérives institutionnelles locales. Ce cadrage, centré sur l'ordre public et la responsabilité des élus, s'inscrit dans une ligne éditoriale axée sur la vigilance sécuritaire.",
-    "ai_parties_study": "Aucune mention explicite de La France Insoumise ou des partis politiques nationaux n'est relevée dans ce segment. Le traitement se concentre sur une figure locale (un maire) dans un contexte judiciaire, sans rattachement partisan immédiat."
+    "ai_score": 65,
+    "ai_justification": "Le choix des sujets met en exergue des thématiques sécuritaires et judiciaires, privilégiant un cadrage axé sur la délinquance et la remise en question des institutions. L'utilisation de termes comme 'apologie du terrorisme' et 'justice à deux vitesses' oriente le débat vers une critique des autorités et une focalisation sur les dérives sociétales.",
+    "ai_parties_study": "La France Insoumise et la gauche ne sont pas explicitement mentionnées dans ces bandeaux. Le traitement se concentre sur une figure de la droite (Marine Le Pen) et du centre (François Bayrou) à travers le prisme de l'équité judiciaire, tandis que le maire en garde à vue est traité sous l'angle du fait divers sécuritaire."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 28.0,
+      "weighted_share_pct": 27.8,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
-      "unique_banners": 30,
-      "weighted_share_pct": 21.8,
+      "unique_banners": 31,
+      "weighted_share_pct": 22.4,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 28,
-      "weighted_share_pct": 14.0,
+      "weighted_share_pct": 13.9,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 26,
-      "weighted_share_pct": 13.2,
+      "weighted_share_pct": 13.1,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 11.3,
+      "weighted_share_pct": 11.2,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 17,
-      "weighted_share_pct": 8.2,
+      "weighted_share_pct": 8.1,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -222,10 +222,10 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 31,
-      "weighted_occurrences": 81,
+      "total_mentions": 32,
+      "weighted_occurrences": 83,
       "critique_count": 2,
-      "neutre_count": 29,
+      "neutre_count": 30,
       "tribune_count": 0,
       "active_hours": [
         "00h (3)",
@@ -234,6 +234,7 @@
         "03h (1)",
         "04h (1)",
         "08h (1)",
+        "09h (1)",
         "12h (1)",
         "13h (1)",
         "14h (1)",
@@ -419,6 +420,13 @@
           "stance": "Neutre / Factuel",
           "excerpt": "ETTE KOLINKAA LA UNEHOMMAGE NATIONAL A GINETTE KOLINKA A LA UNE — E. MACRON INVITE LE RN A FAIRE PREUVE DE \"DÉCENCE\"",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "09:53",
+          "hour": "09h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "F. BAYROU/M. LE PEN : UNE JUSTICE A DEUX VITESSES ?",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
     },
@@ -440,16 +448,16 @@
       "party_name": "RN, Identité-Libertés & Droite identitaire",
       "party_short": "RN / Droite identitaire",
       "color": "#1e293b",
-      "total_mentions": 15,
-      "weighted_occurrences": 67,
+      "total_mentions": 16,
+      "weighted_occurrences": 69,
       "critique_count": 0,
-      "neutre_count": 11,
+      "neutre_count": 12,
       "tribune_count": 4,
       "active_hours": [
         "00h (1)",
         "03h (1)",
         "08h (1)",
-        "09h (3)",
+        "09h (4)",
         "13h (1)",
         "15h (1)",
         "16h (2)",
@@ -539,6 +547,13 @@
           "hour": "16h",
           "stance": "Neutre / Factuel",
           "excerpt": "PRÉSIDENTIELLE 2027 A LA UNE PRÉSIDENTIELLE 2027 A LA UNEPRÉSIDE — D. LISNARD, SEUL CAPABLE DE BATTRE M. LE PEN?",
+          "reason": "Mention factuelle dans le fil d'information ou le titre."
+        },
+        {
+          "time": "09:53",
+          "hour": "09h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "F. BAYROU/M. LE PEN : UNE JUSTICE A DEUX VITESSES ?",
           "reason": "Mention factuelle dans le fil d'information ou le titre."
         }
       ]
@@ -684,9 +699,9 @@
       "hour": "09h",
       "LFI": 0,
       "GAUCHE": 0,
-      "GOUV": 0,
+      "GOUV": 1,
       "LR": 0,
-      "RN_DROITE_ID": 3,
+      "RN_DROITE_ID": 4,
       "critiques": {
         "LFI": 0,
         "GAUCHE": 0,
@@ -1473,6 +1488,24 @@
       "stance": "Neutre / Factuel",
       "excerpt": "PRÉSIDENTIELLE 2027 A LA UNE PRÉSIDENTIELLE 2027 A LA UNEPRÉSIDE — D. LISNARD, SEUL CAPABLE DE BATTRE M. LE PEN?",
       "reason": "Mention factuelle dans le fil d'information ou le titre."
+    },
+    {
+      "time": "09:53",
+      "hour": "09h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "F. BAYROU/M. LE PEN : UNE JUSTICE A DEUX VITESSES ?",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "09:53",
+      "hour": "09h",
+      "party_id": "RN_DROITE_ID",
+      "party_short": "RN / Droite identitaire",
+      "stance": "Neutre / Factuel",
+      "excerpt": "F. BAYROU/M. LE PEN : UNE JUSTICE A DEUX VITESSES ?",
+      "reason": "Mention factuelle dans le fil d'information ou le titre."
     }
   ],
   "hourly_distribution": [
@@ -1514,7 +1547,7 @@
     },
     {
       "hour": "09h",
-      "count": 6
+      "count": 7
     },
     {
       "hour": "10h",
@@ -1692,7 +1725,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 1
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1710,6 +1743,10 @@
     },
     {
       "keyword": "noél",
+      "count": 11
+    },
+    {
+      "keyword": "justice",
       "count": 11
     },
     {
@@ -1739,15 +1776,63 @@
     {
       "keyword": "brûlée",
       "count": 10
-    },
-    {
-      "keyword": "volée",
-      "count": 10
     }
   ],
-  "updated_at": "2026-12-18T03:43:46+01:00",
+  "updated_at": "2026-12-18T09:53:59+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 65,
+      "label_positionnement": "Droite conservatrice",
+      "justification_impartiale": "Le choix des sujets met en exergue des thématiques sécuritaires et judiciaires, privilégiant un cadrage axé sur la délinquance et la remise en question des institutions. L'utilisation de termes comme 'apologie du terrorisme' et 'justice à deux vitesses' oriente le débat vers une critique des autorités et une focalisation sur les dérives sociétales.",
+      "etude_lfi_et_partis": "La France Insoumise et la gauche ne sont pas explicitement mentionnées dans ces bandeaux. Le traitement se concentre sur une figure de la droite (Marine Le Pen) et du centre (François Bayrou) à travers le prisme de l'équité judiciaire, tandis que le maire en garde à vue est traité sous l'angle du fait divers sécuritaire.",
+      "resume_journee": "La séquence se concentre sur des problématiques de sécurité publique, notamment un accident grave à Alençon, et sur des enjeux de gouvernance économique et judiciaire. Le débat politique interroge la perception de l'impartialité de la justice française.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et Faits divers",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "apologie",
+            "terrorisme",
+            "garde à vue",
+            "accident"
+          ]
+        },
+        {
+          "theme": "Justice et Politique",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "justice",
+            "deux vitesses",
+            "Bayrou",
+            "Le Pen"
+          ]
+        },
+        {
+          "theme": "Économie",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "dette publique",
+            "PIB",
+            "Insee"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Mise en cause d'un élu pour apologie du terrorisme",
+        "Débat sur l'impartialité de la justice concernant des figures politiques"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information privilégie le sensationnalisme sécuritaire et la controverse judiciaire, reléguant les indicateurs macro-économiques au second plan du fil d'actualité.",
+      "date": "2026-12-18 09:53",
+      "day_only": "2026-12-18",
+      "model_used": "gemini-3.1-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-18-00127",
+      "generated_at": "2026-12-18T09:53:59+01:00"
+    },
     {
       "score_axe_politique": 55,
       "label_positionnement": "Droite conservatrice",
@@ -3748,46 +3833,6 @@
       "banners_analyzed": 3,
       "last_banner_id": "2026-12-01-00081",
       "generated_at": "2026-12-01T13:19:17+01:00"
-    },
-    {
-      "score_axe_politique": 60,
-      "label_positionnement": "Droite conservatrice et sécuritaire",
-      "justification_impartiale": "L'agenda de la tranche repose sur les thématiques de la justice antiterroriste et la mise en valeur des élus face aux incivilités ('Maires courage'). Ce choix de sujets reflète une sensibilité éditoriale axée sur l'autorité, la sécurité et l'ordre public.",
-      "etude_lfi_et_partis": "Dans les bandeaux relevés à 12:58, aucun parti politique (LFI, la Gauche, la Majorité ou le RN) n'est directement mentionné. Le traitement à 00:39:51 reste factuel sur l'actualité judiciaire (condamnation terroriste), suivi d'un débat thématique axé sur les maires (00:39:57).",
-      "resume_journee": "L'antenne diffuse une information factuelle sur la condamnation de la djihadiste Émilie König à 16 ans de prison. Elle enchaîne immédiatement sur un débat thématique intitulé 'Maires courage', mettant l'accent sur les défis et menaces pesant sur les élus locaux.",
-      "themes_principaux": [
-        {
-          "theme": "Justice et Terrorisme",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Émilie König",
-            "réclusion criminelle",
-            "terrorisme"
-          ]
-        },
-        {
-          "theme": "Sécurité et Élus locaux",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "maires courage",
-            "débat",
-            "autorité"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Condamnation d'Émilie König à 16 ans de réclusion criminelle pour association de malfaiteurs terroristes.",
-        "Débat d'opinion 'Maires courage' valorisant la résilience des élus locaux."
-      ],
-      "observation_editoriale": "En l'espace de quelques secondes, l'antenne juxtapose une dépêche judiciaire factuelle sur le terrorisme et un titre de débat au ton engagé soutenant les élus municipaux.",
-      "date": "2026-12-01 12:58",
-      "day_only": "2026-12-01",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-12-01-00080",
-      "generated_at": "2026-12-01T12:58:37+01:00"
     }
   ]
 }

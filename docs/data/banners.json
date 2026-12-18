@@ -1,5 +1,40 @@
 [
   {
+    "id": "2026-12-18-00127",
+    "date_local": "2026-12-18",
+    "first_seen": "2026-12-18T09:53:37+01:00",
+    "last_seen": "2026-12-18T09:53:40+01:00",
+    "sample_count": 2,
+    "ticker_text": "ECONOMIE La dette publique a atteint 119,6 % du PIB au troisième trimestre, pour s'établir à 3 631,2 milliards d'€ fin septembre (Insee).",
+    "subject_surtitre": "",
+    "subject_title": "F. BAYROU/M. LE PEN : UNE JUSTICE A DEUX VITESSES ?",
+    "show_name": "L'HEURE DES PROS",
+    "source_id": "x3b68jn",
+    "primary_theme": "Politique & Partis",
+    "orientation": "neutre",
+    "axis_score": 15,
+    "parties": [
+      {
+        "party_id": "GOUV",
+        "party_name": "Gouvernement & Camp présidentiel",
+        "party_short": "Gouvernement / Macron",
+        "stance": "Neutre / Factuel",
+        "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence).",
+        "hour": "09h",
+        "excerpt": "F. BAYROU/M. LE PEN : UNE JUSTICE A DEUX VITESSES ?"
+      },
+      {
+        "party_id": "RN_DROITE_ID",
+        "party_name": "RN, Identité-Libertés & Droite identitaire",
+        "party_short": "RN / Droite identitaire",
+        "stance": "Neutre / Factuel",
+        "reason": "Mention factuelle dans le fil d'information ou le titre.",
+        "hour": "09h",
+        "excerpt": "F. BAYROU/M. LE PEN : UNE JUSTICE A DEUX VITESSES ?"
+      }
+    ]
+  },
+  {
     "id": "2026-12-18-00126",
     "date_local": "2026-12-18",
     "first_seen": "2026-12-18T03:43:28+01:00",
