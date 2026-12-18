@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-19-00129",
+    "date_local": "2026-12-19",
+    "first_seen": "2026-12-19T00:42:04+01:00",
+    "last_seen": "2026-12-19T00:42:07+01:00",
+    "sample_count": 2,
+    "ticker_text": "INTERNATIONAL Donald Trump a affirmé prévoir de rencontrer Kim Jong-un «l'année prochaine» alors qu’'il recevait le président sud-coréen.",
+    "subject_surtitre": "LAURENT NUNEZ MINISTRE DE L'INTÉRIEUR",
+    "subject_title": "MOBILISATION DU 19 DÉCEMBRE : LE DISPOSITIF DE SÉCURITÉ",
+    "show_name": "LA MATINALE ANTHONY FAVALLI",
+    "source_id": "x3b68jn",
+    "primary_theme": "Actualité générale & Société",
+    "orientation": "neutre",
+    "axis_score": 0,
+    "parties": [
+      {
+        "party_id": "GOUV",
+        "party_name": "Gouvernement & Camp présidentiel",
+        "party_short": "Gouvernement / Macron",
+        "stance": "Neutre / Factuel",
+        "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence).",
+        "hour": "00h",
+        "excerpt": "LAURENT NUNEZ MINISTRE DE L'INTÉRIEUR — MOBILISATION DU 19 DÉCEMBRE : LE DISPOSITIF DE SÉCURITÉ"
+      }
+    ]
+  },
+  {
     "id": "2026-12-18-00128",
     "date_local": "2026-12-18",
     "first_seen": "2026-12-18T16:39:10+01:00",
