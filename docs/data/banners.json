@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-19-00132",
+    "date_local": "2026-12-19",
+    "first_seen": "2026-12-19T15:44:16+01:00",
+    "last_seen": "2026-12-19T15:44:16+01:00",
+    "sample_count": 1,
+    "ticker_text": "MANIFESTATIONS DU 19 DECEMBRE 3600 personnes dont 600 à Paris se sont rassemblées dans le cadre des mobilisations du jour (Beauvau).",
+    "subject_surtitre": "ANIFESTATIONS DU 19 DÉCEMBRE LE DIRECT MANIFESTATIONS DU 19 DÉCEMBRE",
+    "subject_title": "TENSIONS EN COURS A TOULOUSE",
+    "show_name": "100% ACTU",
+    "source_id": "x3b68jn",
+    "primary_theme": "Actualité générale & Société",
+    "orientation": "neutre",
+    "axis_score": 0,
+    "parties": []
+  },
+  {
+    "id": "2026-12-19-00131",
+    "date_local": "2026-12-19",
+    "first_seen": "2026-12-19T15:44:13+01:00",
+    "last_seen": "2026-12-19T15:44:13+01:00",
+    "sample_count": 1,
+    "ticker_text": "INCENDIE EN ALSACE Le feu a été maîtrisé. Les premières analyses sont rassurantes concernant la toxicité des panaches de fumée dégagés.",
+    "subject_surtitre": "LE DIRECT MANIFESTATIONS DU 19 DÉ",
+    "subject_title": "TENSIONS EN COURS A TOULOUSE",
+    "show_name": "100% ACTU",
+    "source_id": "x3b68jn",
+    "primary_theme": "Sécurité, Justice & Ordre public",
+    "orientation": "droite",
+    "axis_score": 65,
+    "parties": []
+  },
+  {
     "id": "2026-12-19-00130",
     "date_local": "2026-12-19",
     "first_seen": "2026-12-19T09:42:04+01:00",
