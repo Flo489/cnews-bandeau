@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 129,
-  "subject_banners_count": 109,
-  "ticker_banners_count": 118,
+  "total_unique_banners": 130,
+  "subject_banners_count": 110,
+  "ticker_banners_count": 119,
   "capture_metrics": {
-    "total_frames_checked": 362,
-    "accepted_frames": 262,
+    "total_frames_checked": 363,
+    "accepted_frames": 263,
     "rejected_ads_or_jingles": 100,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 83,
@@ -12,26 +12,26 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-19T02:43:52.974686+00:00",
-    "last_status": "stream_error:Aucun flux direct CNews accessible (verifier blocage geographique / IP datacenter): x3b68jn: ERROR: [dailymotion] x3b68jn: The extractor is attempting impersonation, but none of these impersonate targets are available: firefox. See  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies | x5idxxp: ERROR: [dailymotion] x5idxxp: Access forbidden."
+    "last_run_at": "2026-12-19T09:42:04.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 48,
-    "label": "Droite conservatrice & identitaire",
+    "score": 46,
+    "label": "Droite conservatrice et sécuritaire",
     "right_themes_pct": 44,
     "neutral_themes_pct": 45,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 129 bandeaux distincts (262 échantillons pondérés par leur durée à l'antenne) : 44% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 45% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 130 bandeaux distincts (263 échantillons pondérés par leur durée à l'antenne) : 44% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 45% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 37,
-    "ai_score": 60,
-    "ai_justification": "L'analyse du bandeau met en avant l'action du ministre de l'Intérieur face à une mobilisation sociale, plaçant la question sécuritaire au cœur de la hiérarchie de l'information. Ce cadrage est caractéristique d'une sensibilité politique axée sur l'ordre public.",
-    "ai_parties_study": "À 00:42:04, le traitement se focalise sur le dispositif de sécurité étatique face à la mobilisation du 19 décembre, sans mention explicite ou critique directe de La France Insoumise, mais en abordant les mouvements sociaux par le prisme de l'ordre public."
+    "ai_score": 55,
+    "ai_justification": "Le cadrage éditorial privilégie le maintien de l'ordre (intervention du ministre de l'Intérieur) et l'impact économique négatif des manifestations sur la liberté de travailler des commerçants. Les motifs sociaux de la mobilisation du 19 décembre sont occultés au profit des problématiques de sécurité et de perturbation de l'activité économique.",
+    "ai_parties_study": "À 00:42:04, le Gouvernement bénéficie d'une tribune institutionnelle avec le ministre de l'Intérieur Laurent Nuñez sur la gestion de la sécurité. À 09:42:04, le mouvement social (soutenu par la Gauche et LFI) est abordé sous un angle indirectement critique via le désarroi des commerçants (« On ne peut pas travailler ! »), sans mention explicite de La France Insoumise mais en remettant en cause la légitimité économique du blocage."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 27.5,
+      "weighted_share_pct": 27.4,
       "color": "#991b1b",
       "orientation": "droite"
     },
@@ -44,22 +44,22 @@
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 29,
-      "weighted_share_pct": 14.5,
+      "unique_banners": 30,
+      "weighted_share_pct": 14.8,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 26,
-      "weighted_share_pct": 13.0,
+      "weighted_share_pct": 12.9,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 11.1,
+      "weighted_share_pct": 11.0,
       "color": "#2563eb",
       "orientation": "gauche"
     },
@@ -1579,7 +1579,7 @@
     },
     {
       "hour": "09h",
-      "count": 7
+      "count": 8
     },
     {
       "hour": "10h",
@@ -1757,7 +1757,7 @@
     },
     {
       "date": "2026-12-19",
-      "count": 1
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1810,9 +1810,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-19T03:43:55+01:00",
+  "updated_at": "2026-12-19T09:42:25+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 55,
+      "label_positionnement": "Droite conservatrice et sécuritaire",
+      "justification_impartiale": "Le cadrage éditorial privilégie le maintien de l'ordre (intervention du ministre de l'Intérieur) et l'impact économique négatif des manifestations sur la liberté de travailler des commerçants. Les motifs sociaux de la mobilisation du 19 décembre sont occultés au profit des problématiques de sécurité et de perturbation de l'activité économique.",
+      "etude_lfi_et_partis": "À 00:42:04, le Gouvernement bénéficie d'une tribune institutionnelle avec le ministre de l'Intérieur Laurent Nuñez sur la gestion de la sécurité. À 09:42:04, le mouvement social (soutenu par la Gauche et LFI) est abordé sous un angle indirectement critique via le désarroi des commerçants (« On ne peut pas travailler ! »), sans mention explicite de La France Insoumise mais en remettant en cause la légitimité économique du blocage.",
+      "resume_journee": "L'information se focalise sur la journée de mobilisation du 19 décembre, traitée d'abord sous l'angle du dispositif de sécurité gouvernemental puis sous celui des conséquences économiques pour les commerçants. L'actualité internationale (Trump et la Corée du Nord) et les faits divers de transport complètent la sélection d'informations.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et maintien de l'ordre",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "Laurent Nuñez",
+            "dispositif de sécurité",
+            "mobilisation"
+          ]
+        },
+        {
+          "theme": "Impact économique des grèves",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "commerçants",
+            "travail",
+            "manifestations"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Présentation du dispositif de sécurité par Laurent Nuñez (00:42:04)",
+        "Plainte des commerçants face aux perturbations des manifestations (09:42:04)"
+      ],
+      "observation_editoriale": "L'agenda-setting met l'accent sur les externalités négatives des mouvements sociaux (insécurité, perte d'activité économique) plutôt que sur les revendications des manifestants.",
+      "date": "2026-12-19 09:42",
+      "day_only": "2026-12-19",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-19-00130",
+      "generated_at": "2026-12-19T09:42:25+01:00"
+    },
     {
       "score_axe_politique": 60,
       "label_positionnement": "Droite conservatrice & identitaire",
@@ -3835,48 +3875,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-12-04-00086",
       "generated_at": "2026-12-04T09:20:37+01:00"
-    },
-    {
-      "score_axe_politique": 40,
-      "label_positionnement": "Centre-droit modéré",
-      "justification_impartiale": "L'analyse des bandeaux montre un traitement factuel centré sur l'actualité économique et internationale, sans les thématiques identitaires ou sécuritaires habituelles de la chaîne. La citation d'Emmanuel Macron concernant l'emploi des jeunes et l'IA reflète une mise en avant institutionnelle neutre.",
-      "etude_lfi_et_partis": "La France Insoumise et les partis de gauche ne sont pas mentionnés dans ces extraits. Le Gouvernement est abordé à 14:18 de manière neutre à travers une déclaration d'Emmanuel Macron sur l'intelligence artificielle et l'emploi des jeunes, sans critique ni panégyrique.",
-      "resume_journee": "L'antenne a abordé des sujets institutionnels et internationaux, notamment l'appel d'Emmanuel Macron aux entreprises concernant l'intelligence artificielle et l'emploi des jeunes, ainsi que la reprise des vols de la compagnie Flydubai vers Israël.",
-      "themes_principaux": [
-        {
-          "theme": "Économie et Technologie",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "IA",
-            "entreprises",
-            "recrutement",
-            "jeunes"
-          ]
-        },
-        {
-          "theme": "International et Transport",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "Flydubai",
-            "Israël",
-            "vols",
-            "aviation"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Appel d'Emmanuel Macron aux entreprises sur l'adoption de l'IA et l'embauche des jeunes",
-        "Reprise des liaisons aériennes de Flydubai vers Israël après une suspension"
-      ],
-      "observation_editoriale": "La sélection des bandeaux reflète un traitement de l'information institutionnelle et internationale classique, exempt de tout cadrage polémique sur cette séquence temporelle très courte.",
-      "date": "2026-12-03 23:12",
-      "day_only": "2026-12-03",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-12-03-00084",
-      "generated_at": "2026-12-03T23:12:10+01:00"
     }
   ]
 }

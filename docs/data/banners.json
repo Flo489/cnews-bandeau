@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-19-00130",
+    "date_local": "2026-12-19",
+    "first_seen": "2026-12-19T09:42:04+01:00",
+    "last_seen": "2026-12-19T09:42:04+01:00",
+    "sample_count": 1,
+    "ticker_text": "ALR FRANCE Un avion qui reliait Paris à Miami a été dérouté sur Reykjavik ce vendredi soir pour «des raisons techniques».",
+    "subject_surtitre": "A LA UNE MANIFESTATIONS DU 19 DÉCEMBRE À LA U",
+    "subject_title": "COMMERCANTS : \"ON NE PEUT PAS TRAVAILLER !\"",
+    "show_name": "DR MILHAU BRIGITTE MILHAU",
+    "source_id": "x3b68jn",
+    "primary_theme": "Actualité générale & Société",
+    "orientation": "neutre",
+    "axis_score": 0,
+    "parties": []
+  },
+  {
     "id": "2026-12-19-00129",
     "date_local": "2026-12-19",
     "first_seen": "2026-12-19T00:42:04+01:00",
