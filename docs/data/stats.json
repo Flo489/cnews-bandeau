@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 46,
-    "label": "Droite sécuritaire",
+    "score": 48,
+    "label": "Droite conservatrice & identitaire",
     "right_themes_pct": 44,
     "neutral_themes_pct": 45,
     "left_themes_pct": 11,
     "methodology": "Indice calculé de manière impartiale sur 129 bandeaux distincts (262 échantillons pondérés par leur durée à l'antenne) : 44% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 45% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 37,
-    "ai_score": 55,
-    "ai_justification": "L'analyse du bandeau met en avant la question de la sécurité et du maintien de l'ordre face à une mobilisation sociale, plaçant l'action du ministre de l'Intérieur au centre de l'attention. Ce cadrage privilégie une approche axée sur l'autorité publique et la gestion des risques liés aux manifestations.",
-    "ai_parties_study": "À 00:42, le traitement se focalise sur le dispositif de sécurité piloté par le gouvernement (Laurent Nunez, ministre de l'Intérieur) en lien avec la mobilisation sociale, sans mention explicite ni critique directe de La France Insoumise ou des partis de gauche dans ce court extrait."
+    "ai_score": 60,
+    "ai_justification": "L'analyse du bandeau met en avant l'action du ministre de l'Intérieur face à une mobilisation sociale, plaçant la question sécuritaire au cœur de la hiérarchie de l'information. Ce cadrage est caractéristique d'une sensibilité politique axée sur l'ordre public.",
+    "ai_parties_study": "À 00:42:04, le traitement se focalise sur le dispositif de sécurité étatique face à la mobilisation du 19 décembre, sans mention explicite ou critique directe de La France Insoumise, mais en abordant les mouvements sociaux par le prisme de l'ordre public."
   },
   "themes_breakdown": [
     {
@@ -1810,9 +1810,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-19T00:42:23+01:00",
+  "updated_at": "2026-12-19T03:25:15+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 60,
+      "label_positionnement": "Droite conservatrice & identitaire",
+      "justification_impartiale": "L'analyse du bandeau met en avant l'action du ministre de l'Intérieur face à une mobilisation sociale, plaçant la question sécuritaire au cœur de la hiérarchie de l'information. Ce cadrage est caractéristique d'une sensibilité politique axée sur l'ordre public.",
+      "etude_lfi_et_partis": "À 00:42:04, le traitement se focalise sur le dispositif de sécurité étatique face à la mobilisation du 19 décembre, sans mention explicite ou critique directe de La France Insoumise, mais en abordant les mouvements sociaux par le prisme de l'ordre public.",
+      "resume_journee": "L'antenne s'est structurée autour des questions de sécurité publique en lien avec la mobilisation sociale du 19 décembre, ainsi que sur l'actualité internationale concernant les déclarations de Donald Trump.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et ordre public",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "mobilisation",
+            "sécurité",
+            "ministre de l'Intérieur"
+          ]
+        },
+        {
+          "theme": "Politique internationale",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "Donald Trump",
+            "Kim Jong-un",
+            "international"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Mobilisation du 19 décembre : présentation du dispositif de sécurité par le ministre de l'Intérieur Laurent Nunez",
+        "Déclarations de Donald Trump sur une future rencontre avec Kim Jong-un"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information privilégie l'angle sécuritaire pour traiter un mouvement social, couplé à une brève d'actualité internationale de premier plan.",
+      "date": "2026-12-19 03:25",
+      "day_only": "2026-12-19",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-19-00129",
+      "generated_at": "2026-12-19T03:25:15+01:00"
+    },
     {
       "score_axe_politique": 55,
       "label_positionnement": "Droite sécuritaire",
@@ -3837,46 +3877,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-12-03-00084",
       "generated_at": "2026-12-03T23:12:10+01:00"
-    },
-    {
-      "score_axe_politique": 5,
-      "label_positionnement": "Neutre / Factuel",
-      "justification_impartiale": "Les bandeaux analysés se limitent à la retransmission d'informations factuelles concernant l'actualité économique et internationale. En l'absence de commentaires éditoriaux ou de cadrage partisan sur ces deux séquences, le positionnement est neutre.",
-      "etude_lfi_et_partis": "Aucune mention de La France Insoumise, de la gauche ou du Rassemblement National n'est présente dans ces deux bandeaux. Le gouvernement est mentionné à 14:18:40 via une déclaration factuelle d'Emmanuel Macron sur l'IA, sans tonalité critique ou laudative.",
-      "resume_journee": "La séquence se concentre sur deux sujets distincts : une déclaration présidentielle sur l'intégration de l'intelligence artificielle dans le monde du travail et la reprise des liaisons aériennes entre Flydubai et Israël.",
-      "themes_principaux": [
-        {
-          "theme": "Économie et Technologie",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "IA",
-            "Macron",
-            "recrutement"
-          ]
-        },
-        {
-          "theme": "Géopolitique",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Flydubai",
-            "Israël",
-            "vols"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Appel d'Emmanuel Macron à l'adoption de l'IA couplée au recrutement des jeunes",
-        "Reprise des vols Flydubai vers Israël après une suspension liée à une tentative de détournement"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information suit un format de fil d'actualité classique, privilégiant la neutralité informative sur ces segments spécifiques.",
-      "date": "2026-12-03 14:19",
-      "day_only": "2026-12-03",
-      "model_used": "gemini-3.1-flash-lite",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-12-03-00084",
-      "generated_at": "2026-12-03T14:19:00+01:00"
     }
   ]
 }
