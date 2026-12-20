@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 137,
-  "subject_banners_count": 116,
-  "ticker_banners_count": 126,
+  "total_unique_banners": 138,
+  "subject_banners_count": 117,
+  "ticker_banners_count": 127,
   "capture_metrics": {
-    "total_frames_checked": 375,
-    "accepted_frames": 271,
+    "total_frames_checked": 376,
+    "accepted_frames": 272,
     "rejected_ads_or_jingles": 104,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 87,
@@ -12,33 +12,33 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-20T12:14:58.000+0100",
+    "last_run_at": "2026-12-20T17:14:22.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 46,
-    "label": "Droite sécuritaire",
+    "score": 50,
+    "label": "Droite à droite conservatrice",
     "right_themes_pct": 43,
     "neutral_themes_pct": 46,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 137 bandeaux distincts (271 échantillons pondérés par leur durée à l'antenne) : 43% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 46% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 138 bandeaux distincts (272 échantillons pondérés par leur durée à l'antenne) : 43% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 46% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 36,
-    "ai_score": 55,
-    "ai_justification": "L'antenne accorde une place prépondérante aux questions d'ordre public, de manifestations et de criminalité (chiffres des interpellations, projet de loi contre les 'casseurs', déploiement de la CRS 8, faits divers à Roubaix). Le cadrage met l'accent sur la réponse sécuritaire de l'État face aux mouvements sociaux.",
-    "ai_parties_study": "Les mouvements de contestation et les manifestations sont abordés principalement sous l'angle du maintien de l'ordre, des interpellations et des mesures gouvernementales (projet de loi 'casseurs-payeurs' mentionné à 06:46 via S. Lecornu, déclarations de L. Nuñez à 01:48). La France Insoumise et la gauche ne sont pas mentionnées nommément dans ces extraits, l'accent étant mis sur les chiffres officiels du ministère de l'Intérieur."
+    "ai_score": 65,
+    "ai_justification": "L'antenne met en avant des thématiques sécuritaires à travers le déploiement des forces de l'ordre et le traitement des manifestations, ainsi que le choix d'intervenants souverainistes comme Philippe de Villiers. Les sujets internationaux et régaliens occupent une place centrale dans la hiérargie de l'information.",
+    "ai_parties_study": "Les partis de gauche et La France Insoumise ne sont pas mentionnés explicitement dans ces extraits, l'actualité politique se concentrant sur les mesures gouvernementales (projet de loi 'casseurs-payeurs' mentionné à 06:46) et l'action de l'exécutif. Les manifestations sont abordées sous l'angle du maintien de l'ordre et des chiffres officiels du ministère de l'Intérieur."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 26.6,
+      "weighted_share_pct": 26.5,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
-      "unique_banners": 32,
-      "weighted_share_pct": 21.8,
+      "unique_banners": 33,
+      "weighted_share_pct": 22.1,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
@@ -222,10 +222,10 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 36,
-      "weighted_occurrences": 89,
+      "total_mentions": 37,
+      "weighted_occurrences": 90,
       "critique_count": 2,
-      "neutre_count": 34,
+      "neutre_count": 35,
       "tribune_count": 0,
       "active_hours": [
         "00h (4)",
@@ -241,6 +241,7 @@
         "14h (1)",
         "15h (4)",
         "16h (2)",
+        "17h (1)",
         "18h (1)",
         "19h (5)",
         "20h (3)",
@@ -456,6 +457,13 @@
           "stance": "Neutre / Factuel",
           "excerpt": "POUMIQUE Le projet de loi «casseurs-payeurs» sera examiné au Parlement en février (S. Lecornu sur X).",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "17:14",
+          "hour": "17h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "PHILIPPE DE VILLIERS ANCIEN MINISTRE — POURQUOI E. MACRON ACCELERE SON SOUTIEN A KIEV ?",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
     },
@@ -464,13 +472,23 @@
       "party_name": "Droite républicaine (LR)",
       "party_short": "Droite (LR)",
       "color": "#1d4ed8",
-      "total_mentions": 0,
-      "weighted_occurrences": 0,
+      "total_mentions": 1,
+      "weighted_occurrences": 1,
       "critique_count": 0,
-      "neutre_count": 0,
+      "neutre_count": 1,
       "tribune_count": 0,
-      "active_hours": [],
-      "excerpts": []
+      "active_hours": [
+        "17h (1)"
+      ],
+      "excerpts": [
+        {
+          "time": "17:14",
+          "hour": "17h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "DISPARIION Jacques Peyrat, ancien maire de Nice entre 1995 et 2008, est décédé à l'âge de 95 ans, a annoncé l'actuel édile de la ville Eric Ciotti.",
+          "reason": "Mention factuelle dans le fil d'information ou le titre."
+        }
+      ]
     },
     {
       "party_id": "RN_DROITE_ID",
@@ -848,8 +866,8 @@
       "hour": "17h",
       "LFI": 0,
       "GAUCHE": 0,
-      "GOUV": 0,
-      "LR": 0,
+      "GOUV": 1,
+      "LR": 1,
       "RN_DROITE_ID": 0,
       "critiques": {
         "LFI": 0,
@@ -1571,6 +1589,24 @@
       "stance": "Neutre / Factuel",
       "excerpt": "POUMIQUE Le projet de loi «casseurs-payeurs» sera examiné au Parlement en février (S. Lecornu sur X).",
       "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "17:14",
+      "hour": "17h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "PHILIPPE DE VILLIERS ANCIEN MINISTRE — POURQUOI E. MACRON ACCELERE SON SOUTIEN A KIEV ?",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "17:14",
+      "hour": "17h",
+      "party_id": "LR",
+      "party_short": "Droite (LR)",
+      "stance": "Neutre / Factuel",
+      "excerpt": "DISPARIION Jacques Peyrat, ancien maire de Nice entre 1995 et 2008, est décédé à l'âge de 95 ans, a annoncé l'actuel édile de la ville Eric Ciotti.",
+      "reason": "Mention factuelle dans le fil d'information ou le titre."
     }
   ],
   "hourly_distribution": [
@@ -1644,7 +1680,7 @@
     },
     {
       "hour": "17h",
-      "count": 3
+      "count": 4
     },
     {
       "hour": "18h",
@@ -1790,7 +1826,7 @@
     },
     {
       "date": "2026-12-20",
-      "count": 5
+      "count": 6
     }
   ],
   "top_keywords": [
@@ -1843,9 +1879,60 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-20T12:15:12+01:00",
+  "updated_at": "2026-12-20T17:14:37+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 65,
+      "label_positionnement": "Droite à droite conservatrice",
+      "justification_impartiale": "L'antenne met en avant des thématiques sécuritaires à travers le déploiement des forces de l'ordre et le traitement des manifestations, ainsi que le choix d'intervenants souverainistes comme Philippe de Villiers. Les sujets internationaux et régaliens occupent une place centrale dans la hiérargie de l'information.",
+      "etude_lfi_et_partis": "Les partis de gauche et La France Insoumise ne sont pas mentionnés explicitement dans ces extraits, l'actualité politique se concentrant sur les mesures gouvernementales (projet de loi 'casseurs-payeurs' mentionné à 06:46) et l'action de l'exécutif. Les manifestations sont abordées sous l'angle du maintien de l'ordre et des chiffres officiels du ministère de l'Intérieur.",
+      "resume_journee": "La journée télévisuelle s'articule autour du suivi des manifestations et du maintien de l'ordre, de la politique étrangère avec la guerre en Ukraine et le Proche-Orient, ainsi que de faits divers et d'actualités sportives.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et maintien de l'ordre",
+          "occurrences": 3,
+          "orientation": "droite",
+          "mots_cles": [
+            "manifestations",
+            "interpellations",
+            "CRS",
+            "casseurs"
+          ]
+        },
+        {
+          "theme": "Politique internationale",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Israël",
+            "Ukraine",
+            "Yémen"
+          ]
+        },
+        {
+          "theme": "Politique nationale",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "Macron",
+            "Parlement",
+            "Loi"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Déploiement de la CRS 8 à Châtelet-Les-Halles lors des manifestations du 19 décembre",
+        "Intervention de Philippe de Villiers sur le soutien à Kiev"
+      ],
+      "observation_editoriale": "La sélection des bandeaux privilégie une approche sécuritaire et régalienne de l'actualité sociale, couplée à des analyses géopolitiques avec des figures de la droite souverainiste.",
+      "date": "2026-12-20 17:14",
+      "day_only": "2026-12-20",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 6,
+      "last_banner_id": "2026-12-20-00138",
+      "generated_at": "2026-12-20T17:14:37+01:00"
+    },
     {
       "score_axe_politique": 55,
       "label_positionnement": "Droite sécuritaire",
@@ -3843,56 +3930,6 @@
       "banners_analyzed": 5,
       "last_banner_id": "2026-12-05-00092",
       "generated_at": "2026-12-05T17:33:24+01:00"
-    },
-    {
-      "score_axe_politique": 60,
-      "label_positionnement": "Droite (orientation sécurité et ordre public)",
-      "justification_impartiale": "Le choix de l'agenda met fortement l'accent sur les thématiques régaliennes et la sécurité (visite d'un ministre dans un commissariat, homicide à Marseille, interrogation sur la sécurité des banquets). Le cadrage du débat ('peut-on encore faire la fête en paix ?') s'inscrit dans un registre d'inquiétude sécuritaire caractéristique d'une ligne éditoriale conservatrice.",
-      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise (LFI), de la Gauche ou du Rassemblement National n'est présente dans cet extrait. Le Gouvernement est abordé sous un angle institutionnel et régalien à 00:58 à travers le suivi factuel du déplacement du ministre de l'Intérieur Laurent Nuñez dans un commissariat.",
-      "resume_journee": "L'antenne accorde une priorité forte aux sujets de sécurité publique et de faits divers, complétés en fil d'information par des brèves économiques et internationales (Forum économique mondial, cours des cryptomonnaies, audition aux États-Unis).",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et Action gouvernementale",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "ministre de l'intérieur",
-            "commissariat",
-            "Laurent Nuñez"
-          ]
-        },
-        {
-          "theme": "Insecurité et Faits divers",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "faire la fête en paix",
-            "homicide",
-            "Marseille"
-          ]
-        },
-        {
-          "theme": "Économie et International",
-          "occurrences": 3,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Forum Économique mondial",
-            "bitcoin",
-            "Nvidia"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Déplacement du ministre de l'Intérieur Laurent Nuñez dans un commissariat de Melun",
-        "Débat régalien : 'BANQUETS : PEUT-ON ENCORE FAIRE LA FÊTE EN PAIX?'"
-      ],
-      "observation_editoriale": "On observe une hiérarchisation où le débat principal est consacré à une thématique anxiogène sur la paix sociale et la sécurité, tandis que l'actualité macroéconomique internationale est reléguée au fil info secondaire.",
-      "date": "2026-12-05 08:29",
-      "day_only": "2026-12-05",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 4,
-      "last_banner_id": "2026-12-05-00091",
-      "generated_at": "2026-12-05T08:29:24+01:00"
     }
   ]
 }

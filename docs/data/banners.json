@@ -1,5 +1,40 @@
 [
   {
+    "id": "2026-12-20-00138",
+    "date_local": "2026-12-20",
+    "first_seen": "2026-12-20T17:14:22+01:00",
+    "last_seen": "2026-12-20T17:14:22+01:00",
+    "sample_count": 1,
+    "ticker_text": "DISPARIION Jacques Peyrat, ancien maire de Nice entre 1995 et 2008, est décédé à l'âge de 95 ans, a annoncé l'actuel édile de la ville Eric Ciotti.",
+    "subject_surtitre": "PHILIPPE DE VILLIERS ANCIEN MINISTRE",
+    "subject_title": "POURQUOI E. MACRON ACCELERE SON SOUTIEN A KIEV ?",
+    "show_name": "L'HEURE INTER",
+    "source_id": "x3b68jn",
+    "primary_theme": "Politique & Partis",
+    "orientation": "neutre",
+    "axis_score": 15,
+    "parties": [
+      {
+        "party_id": "GOUV",
+        "party_name": "Gouvernement & Camp présidentiel",
+        "party_short": "Gouvernement / Macron",
+        "stance": "Neutre / Factuel",
+        "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence).",
+        "hour": "17h",
+        "excerpt": "PHILIPPE DE VILLIERS ANCIEN MINISTRE — POURQUOI E. MACRON ACCELERE SON SOUTIEN A KIEV ?"
+      },
+      {
+        "party_id": "LR",
+        "party_name": "Droite républicaine (LR)",
+        "party_short": "Droite (LR)",
+        "stance": "Neutre / Factuel",
+        "reason": "Mention factuelle dans le fil d'information ou le titre.",
+        "hour": "17h",
+        "excerpt": "DISPARIION Jacques Peyrat, ancien maire de Nice entre 1995 et 2008, est décédé à l'âge de 95 ans, a annoncé l'actuel édile de la ville Eric Ciotti."
+      }
+    ]
+  },
+  {
     "id": "2026-12-20-00137",
     "date_local": "2026-12-20",
     "first_seen": "2026-12-20T12:14:58+01:00",
