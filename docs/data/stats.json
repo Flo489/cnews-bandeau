@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 138,
-  "subject_banners_count": 117,
-  "ticker_banners_count": 127,
+  "total_unique_banners": 140,
+  "subject_banners_count": 119,
+  "ticker_banners_count": 129,
   "capture_metrics": {
-    "total_frames_checked": 376,
-    "accepted_frames": 272,
+    "total_frames_checked": 378,
+    "accepted_frames": 274,
     "rejected_ads_or_jingles": 104,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 87,
@@ -12,68 +12,68 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-20T17:14:22.000+0100",
+    "last_run_at": "2026-12-20T21:10:58.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
     "score": 50,
-    "label": "Droite à droite conservatrice",
+    "label": "Droite sécuritaire et conservatrice",
     "right_themes_pct": 43,
     "neutral_themes_pct": 46,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 138 bandeaux distincts (272 échantillons pondérés par leur durée à l'antenne) : 43% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 46% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 140 bandeaux distincts (274 échantillons pondérés par leur durée à l'antenne) : 43% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 46% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 36,
     "ai_score": 65,
-    "ai_justification": "L'antenne met en avant des thématiques sécuritaires à travers le déploiement des forces de l'ordre et le traitement des manifestations, ainsi que le choix d'intervenants souverainistes comme Philippe de Villiers. Les sujets internationaux et régaliens occupent une place centrale dans la hiérargie de l'information.",
-    "ai_parties_study": "Les partis de gauche et La France Insoumise ne sont pas mentionnés explicitement dans ces extraits, l'actualité politique se concentrant sur les mesures gouvernementales (projet de loi 'casseurs-payeurs' mentionné à 06:46) et l'action de l'exécutif. Les manifestations sont abordées sous l'angle du maintien de l'ordre et des chiffres officiels du ministère de l'Intérieur."
+    "ai_justification": "L'antenne met en avant des thématiques récurrentes liées à l'ordre public, aux manifestations et aux interpellations, ainsi que des sujets économiques axés sur l'inflation. Le choix des intervenants, comme Philippe de Villiers, et l'éditorialisation traduisent une orientation marquée vers les préoccupations sécuritaires et souverainistes.",
+    "ai_parties_study": "Les partis de gauche et La France Insoumise (LFI) ne font pas l'objet d'une mention explicite directe dans les bandeaux fournis, l'attention étant portée sur l'action gouvernementale (ministère de l'Intérieur, déclarations sur les casseurs) et les figures de la droite souverainiste ou LR (Éric Ciotti, Philippe de Villiers). Le gouvernement est principalement interpellé sous l'angle de la fermeté sécuritaire et des mesures économiques (inflation)."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 26.5,
+      "weighted_share_pct": 26.3,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 33,
-      "weighted_share_pct": 22.1,
+      "weighted_share_pct": 21.9,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 34,
-      "weighted_share_pct": 16.2,
+      "weighted_share_pct": 16.1,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 27,
-      "weighted_share_pct": 12.9,
+      "weighted_share_pct": 12.8,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 10.7,
+      "weighted_share_pct": 10.6,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 19,
-      "weighted_share_pct": 8.5,
+      "weighted_share_pct": 8.4,
       "color": "#475569",
       "orientation": "neutre"
     },
     {
       "theme": "Économie, Fiscalité & Carburants",
-      "unique_banners": 4,
-      "weighted_share_pct": 3.3,
+      "unique_banners": 6,
+      "weighted_share_pct": 4.0,
       "color": "#d97706",
       "orientation": "droite"
     }
@@ -222,10 +222,10 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 37,
-      "weighted_occurrences": 90,
+      "total_mentions": 38,
+      "weighted_occurrences": 91,
       "critique_count": 2,
-      "neutre_count": 35,
+      "neutre_count": 36,
       "tribune_count": 0,
       "active_hours": [
         "00h (4)",
@@ -245,7 +245,7 @@
         "18h (1)",
         "19h (5)",
         "20h (3)",
-        "21h (2)"
+        "21h (3)"
       ],
       "excerpts": [
         {
@@ -463,6 +463,13 @@
           "hour": "17h",
           "stance": "Neutre / Factuel",
           "excerpt": "PHILIPPE DE VILLIERS ANCIEN MINISTRE — POURQUOI E. MACRON ACCELERE SON SOUTIEN A KIEV ?",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "21:10",
+          "hour": "21h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "LIBAN Emmanuel Macron est attendu demain au Liban auprès des froupes francaises de la Finul (source proche du dossier).",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
@@ -926,7 +933,7 @@
       "hour": "21h",
       "LFI": 0,
       "GAUCHE": 0,
-      "GOUV": 2,
+      "GOUV": 3,
       "LR": 0,
       "RN_DROITE_ID": 0,
       "critiques": {
@@ -1607,6 +1614,15 @@
       "stance": "Neutre / Factuel",
       "excerpt": "DISPARIION Jacques Peyrat, ancien maire de Nice entre 1995 et 2008, est décédé à l'âge de 95 ans, a annoncé l'actuel édile de la ville Eric Ciotti.",
       "reason": "Mention factuelle dans le fil d'information ou le titre."
+    },
+    {
+      "time": "21:10",
+      "hour": "21h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "LIBAN Emmanuel Macron est attendu demain au Liban auprès des froupes francaises de la Finul (source proche du dossier).",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
     }
   ],
   "hourly_distribution": [
@@ -1696,7 +1712,7 @@
     },
     {
       "hour": "21h",
-      "count": 2
+      "count": 4
     },
     {
       "hour": "22h",
@@ -1826,7 +1842,7 @@
     },
     {
       "date": "2026-12-20",
-      "count": 6
+      "count": 8
     }
   ],
   "top_keywords": [
@@ -1845,6 +1861,10 @@
     {
       "keyword": "noél",
       "count": 12
+    },
+    {
+      "keyword": "macron",
+      "count": 11
     },
     {
       "keyword": "justice",
@@ -1873,15 +1893,61 @@
     {
       "keyword": "nicolas",
       "count": 10
-    },
-    {
-      "keyword": "brûlée",
-      "count": 10
     }
   ],
-  "updated_at": "2026-12-20T17:14:37+01:00",
+  "updated_at": "2026-12-20T21:11:12+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 65,
+      "label_positionnement": "Droite sécuritaire et conservatrice",
+      "justification_impartiale": "L'antenne met en avant des thématiques récurrentes liées à l'ordre public, aux manifestations et aux interpellations, ainsi que des sujets économiques axés sur l'inflation. Le choix des intervenants, comme Philippe de Villiers, et l'éditorialisation traduisent une orientation marquée vers les préoccupations sécuritaires et souverainistes.",
+      "etude_lfi_et_partis": "Les partis de gauche et La France Insoumise (LFI) ne font pas l'objet d'une mention explicite directe dans les bandeaux fournis, l'attention étant portée sur l'action gouvernementale (ministère de l'Intérieur, déclarations sur les casseurs) et les figures de la droite souverainiste ou LR (Éric Ciotti, Philippe de Villiers). Le gouvernement est principalement interpellé sous l'angle de la fermeté sécuritaire et des mesures économiques (inflation).",
+      "resume_journee": "La journée télévisuelle a été rythmée par le suivi des manifestations et des interpellations sous l'égide du ministère de l'Intérieur, les questions d'ordre public avec le projet de loi sur les casseurs, ainsi que les inquiétudes économiques concernant l'inflation.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et Manifestations",
+          "occurrences": 4,
+          "orientation": "droite",
+          "mots_cles": [
+            "manifestations",
+            "interpellations",
+            "CRS",
+            "casseurs"
+          ]
+        },
+        {
+          "theme": "Économie et Inflation",
+          "occurrences": 2,
+          "orientation": "centre",
+          "mots_cles": [
+            "inflation",
+            "pouvoir d'achat"
+          ]
+        },
+        {
+          "theme": "Politique Internationale",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Israël",
+            "Liban",
+            "Ukraine"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Déploiement de la CRS 8 à Châtelet-les-Halles lors des mobilisations.",
+        "Débat sur l'inflation et les perspectives économiques en soirée."
+      ],
+      "observation_editoriale": "La hiérarchie de l'information privilégie clairement les faits divers sécuritaires, l'actualité des manifestations et les questions régaliennes, associées à des analyses géopolitiques et économiques en prime time.",
+      "date": "2026-12-20 21:11",
+      "day_only": "2026-12-20",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 8,
+      "last_banner_id": "2026-12-20-00140",
+      "generated_at": "2026-12-20T21:11:12+01:00"
+    },
     {
       "score_axe_politique": 65,
       "label_positionnement": "Droite à droite conservatrice",
@@ -3878,58 +3944,6 @@
       "banners_analyzed": 7,
       "last_banner_id": "2026-12-05-00094",
       "generated_at": "2026-12-05T23:50:20+01:00"
-    },
-    {
-      "score_axe_politique": 65,
-      "label_positionnement": "Droite à droite radicale",
-      "justification_impartiale": "L'agenda éditorial privilégie les questions sécuritaires et régaliennes (visite du ministre de l'Intérieur, interrogations sur la sécurité lors des banquets) ainsi que l'auto-référencement sur la défense de la chaîne par des acteurs médiatiques. Le cadrage dramatisé de certains faits divers et débats renforce ce positionnement.",
-      "etude_lfi_et_partis": "Aucune mention directe ni critique explicite de La France Insoumise ou de Jean-Luc Mélenchon dans ces extraits précis. Le gouvernement est représenté par la figure régalienne du ministre de l'Intérieur (Laurent Nuñez) à travers un traitement institutionnel à 00:58.",
-      "resume_journee": "La journée télévisuelle s'articule autour de l'actualité sécuritaire et régalienne (visite de Laurent Nuñez à Melun, faits divers à Marseille), de questions sociétales sur la sécurité des événements festifs et de la défense institutionnelle de la chaîne par RSF.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et Intérieur",
-          "occurrences": 3,
-          "orientation": "droite",
-          "mots_cles": [
-            "commissariat",
-            "ministre",
-            "homicide",
-            "banquets"
-          ]
-        },
-        {
-          "theme": "Médias et Libertés",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "RSF",
-            "CNews",
-            "défense"
-          ]
-        },
-        {
-          "theme": "Économie et International",
-          "occurrences": 3,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Forum Économique",
-            "bitcoin",
-            "Nvidia"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Visite du ministre de l'Intérieur Laurent Nuñez dans un commissariat de Melun",
-        "Débat sur la sécurité des banquets ('Peut-on encore faire la fête en paix ?')",
-        "Prise de position des cofondateurs de RSF pour la défense de CNews"
-      ],
-      "observation_editoriale": "La hiérarchisation de l'information accorde une place importante aux thématiques régaliennes et sécuritaires, complétées par des sujets d'actualité économique et des éléments d'auto-promotion concernant la ligne éditoriale de la chaîne.",
-      "date": "2026-12-05 17:33",
-      "day_only": "2026-12-05",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 5,
-      "last_banner_id": "2026-12-05-00092",
-      "generated_at": "2026-12-05T17:33:24+01:00"
     }
   ]
 }
