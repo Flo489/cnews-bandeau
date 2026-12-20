@@ -1,6 +1,6 @@
 {
-  "total_frames_checked": 368,
-  "accepted_frames": 265,
+  "total_frames_checked": 371,
+  "accepted_frames": 268,
   "rejected_ads_or_jingles": 103,
   "rejected_reasons": {
     "no_cnews_logo_ad_or_jingle": 86,
@@ -8,6 +8,6 @@
     "no_cnews_banner_bar": 13,
     "logo_ocr_mismatch": 1
   },
-  "last_run_at": "2026-12-19T22:58:49.000+0100",
-  "last_status": "filtered:no_cnews_logo_ad_or_jingle"
+  "last_run_at": "2026-12-20T01:48:49.000+0100",
+  "last_status": "broadcast_captured"
 }

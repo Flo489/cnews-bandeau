@@ -1,5 +1,47 @@
 [
   {
+    "id": "2026-12-20-00134",
+    "date_local": "2026-12-20",
+    "first_seen": "2026-12-20T01:48:46+01:00",
+    "last_seen": "2026-12-20T01:48:49+01:00",
+    "sample_count": 2,
+    "ticker_text": "MANIFESTATIONS «Nous sommes à 662 interpellations au total» (L. Nuñez, ministre de l'Intérieur).",
+    "subject_surtitre": "",
+    "subject_title": "PREMIER LEAGUE : SUCCES PRÉCIEUX POUR LIVERPOOL",
+    "show_name": "L'EDITION DE LA NUIT",
+    "source_id": "x3b68jn",
+    "primary_theme": "Actualité générale & Société",
+    "orientation": "neutre",
+    "axis_score": 0,
+    "parties": [
+      {
+        "party_id": "GOUV",
+        "party_name": "Gouvernement & Camp présidentiel",
+        "party_short": "Gouvernement / Macron",
+        "stance": "Neutre / Factuel",
+        "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence).",
+        "hour": "01h",
+        "excerpt": "MANIFESTATIONS «Nous sommes à 662 interpellations au total» (L. Nuñez, ministre de l'Intérieur)."
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-00133",
+    "date_local": "2026-12-20",
+    "first_seen": "2026-12-20T01:48:43+01:00",
+    "last_seen": "2026-12-20T01:48:43+01:00",
+    "sample_count": 1,
+    "ticker_text": "MANIFESTATIONS 73 000 personnes dont 5 500 à Paris se sont rassemblées dans le cadre des mobilisations du jour (ministère de l'Intérieur).",
+    "subject_surtitre": "",
+    "subject_title": "PREMIER LEAGUE : SUCCES PRÉCIEUX POUR LIVERPOOL",
+    "show_name": "L'EDITION DE LA NUIT",
+    "source_id": "x3b68jn",
+    "primary_theme": "Actualité générale & Société",
+    "orientation": "neutre",
+    "axis_score": 0,
+    "parties": []
+  },
+  {
     "id": "2026-12-19-00132",
     "date_local": "2026-12-19",
     "first_seen": "2026-12-19T15:44:16+01:00",

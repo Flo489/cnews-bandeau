@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 132,
-  "subject_banners_count": 112,
-  "ticker_banners_count": 121,
+  "total_unique_banners": 134,
+  "subject_banners_count": 114,
+  "ticker_banners_count": 123,
   "capture_metrics": {
-    "total_frames_checked": 368,
-    "accepted_frames": 265,
+    "total_frames_checked": 371,
+    "accepted_frames": 268,
     "rejected_ads_or_jingles": 103,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 86,
@@ -12,61 +12,61 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-19T22:58:49.000+0100",
-    "last_status": "filtered:no_cnews_logo_ad_or_jingle"
+    "last_run_at": "2026-12-20T01:48:49.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 48,
-    "label": "Droite conservatrice & sécuritaire",
-    "right_themes_pct": 44,
-    "neutral_themes_pct": 45,
+    "score": 41,
+    "label": "Centre-droit",
+    "right_themes_pct": 43,
+    "neutral_themes_pct": 46,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 132 bandeaux distincts (265 échantillons pondérés par leur durée à l'antenne) : 44% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 45% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 134 bandeaux distincts (268 échantillons pondérés par leur durée à l'antenne) : 43% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 46% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 37,
-    "ai_score": 60,
-    "ai_justification": "L'analyse des bandeaux montre un focus prononcé sur le maintien de l'ordre, la sécurité publique et l'impact économique des manifestations sur les commerçants. Le cadrage privilégie la perspective ministérielle (Laurent Nunez) et les tensions sur le terrain, illustrant une sensibilité marquée pour les préoccupations d'ordre public et de protection de l'activité économique.",
-    "ai_parties_study": "Les partis de gauche et La France Insoumise ne sont pas explicitement nommés dans les bandeaux analysés, l'accent étant mis sur les manifestants de manière générale et les forces de l'ordre. Le gouvernement est représenté à travers l'action du ministre de l'Intérieur et les chiffres du ministère (Beauvau) concernant la mobilisation, traités de manière factuelle."
+    "ai_score": 45,
+    "ai_justification": "L'analyse des bandeaux montre une couverture factuelle des manifestations sociales basée sur les chiffres officiels du ministère de l'Intérieur et les déclarations de Laurent Nuñez, associées à l'actualité sportive. Ce traitement institutionnel et sécuritaire se situe légèrement sur la droite de l'axe, sans inclure de cadrage polémique explicite sur ce créneau horaire nocturne.",
+    "ai_parties_study": "Aucune mention directe de La France Insoumise (LFI) ni de Jean-Luc Mélenchon n'est relevée sur cette séquence à 01h48. Le gouvernement est représenté à travers les citations factuelles du ministre de l'Intérieur relatives aux chiffres des manifestations et des interpellations."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 27.2,
+      "weighted_share_pct": 26.9,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 31,
-      "weighted_share_pct": 21.9,
+      "weighted_share_pct": 21.6,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 31,
-      "weighted_share_pct": 15.1,
+      "unique_banners": 33,
+      "weighted_share_pct": 16.0,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 27,
-      "weighted_share_pct": 13.2,
+      "weighted_share_pct": 13.1,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 10.9,
+      "weighted_share_pct": 10.8,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 18,
-      "weighted_share_pct": 8.3,
+      "weighted_share_pct": 8.2,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -222,14 +222,14 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 34,
-      "weighted_occurrences": 86,
+      "total_mentions": 35,
+      "weighted_occurrences": 88,
       "critique_count": 2,
-      "neutre_count": 32,
+      "neutre_count": 33,
       "tribune_count": 0,
       "active_hours": [
         "00h (4)",
-        "01h (2)",
+        "01h (3)",
         "02h (4)",
         "03h (1)",
         "04h (1)",
@@ -441,6 +441,13 @@
           "stance": "Neutre / Factuel",
           "excerpt": "LAURENT NUNEZ MINISTRE DE L'INTÉRIEUR — MOBILISATION DU 19 DÉCEMBRE : LE DISPOSITIF DE SÉCURITÉ",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "01:48",
+          "hour": "01h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "MANIFESTATIONS «Nous sommes à 662 interpellations au total» (L. Nuñez, ministre de l'Intérieur).",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
     },
@@ -593,7 +600,7 @@
       "hour": "01h",
       "LFI": 0,
       "GAUCHE": 0,
-      "GOUV": 2,
+      "GOUV": 3,
       "LR": 0,
       "RN_DROITE_ID": 0,
       "critiques": {
@@ -1538,6 +1545,15 @@
       "stance": "Neutre / Factuel",
       "excerpt": "LAURENT NUNEZ MINISTRE DE L'INTÉRIEUR — MOBILISATION DU 19 DÉCEMBRE : LE DISPOSITIF DE SÉCURITÉ",
       "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "01:48",
+      "hour": "01h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "MANIFESTATIONS «Nous sommes à 662 interpellations au total» (L. Nuñez, ministre de l'Intérieur).",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
     }
   ],
   "hourly_distribution": [
@@ -1547,7 +1563,7 @@
     },
     {
       "hour": "01h",
-      "count": 7
+      "count": 9
     },
     {
       "hour": "02h",
@@ -1639,10 +1655,6 @@
     }
   ],
   "daily_counts": [
-    {
-      "date": "2026-11-20",
-      "count": 4
-    },
     {
       "date": "2026-11-21",
       "count": 3
@@ -1758,6 +1770,10 @@
     {
       "date": "2026-12-19",
       "count": 4
+    },
+    {
+      "date": "2026-12-20",
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1810,9 +1826,48 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-19T22:58:52+01:00",
+  "updated_at": "2026-12-20T01:49:06+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 45,
+      "label_positionnement": "Centre-droit",
+      "justification_impartiale": "L'analyse des bandeaux montre une couverture factuelle des manifestations sociales basée sur les chiffres officiels du ministère de l'Intérieur et les déclarations de Laurent Nuñez, associées à l'actualité sportive. Ce traitement institutionnel et sécuritaire se situe légèrement sur la droite de l'axe, sans inclure de cadrage polémique explicite sur ce créneau horaire nocturne.",
+      "etude_lfi_et_partis": "Aucune mention directe de La France Insoumise (LFI) ni de Jean-Luc Mélenchon n'est relevée sur cette séquence à 01h48. Le gouvernement est représenté à travers les citations factuelles du ministre de l'Intérieur relatives aux chiffres des manifestations et des interpellations.",
+      "resume_journee": "L'antenne a couvert l'actualité des manifestations sociales à travers les données officielles du ministère de l'Intérieur concernant la participation et les interpellations, ainsi que des résultats sportifs de Premier League.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et Manifestations",
+          "occurrences": 2,
+          "orientation": "centre-droit",
+          "mots_cles": [
+            "manifestations",
+            "interpellations",
+            "ministère de l'Intérieur"
+          ]
+        },
+        {
+          "theme": "Sport",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Premier League",
+            "Liverpool"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Bilan chiffré des manifestations par le ministère de l'Intérieur",
+        "Annonce de 662 interpellations par Laurent Nuñez"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information combine un sujet sociétal et sécuritaire institutionnel avec une transition vers le sport, suivant un format de fil info classique.",
+      "date": "2026-12-20 01:49",
+      "day_only": "2026-12-20",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-20-00134",
+      "generated_at": "2026-12-20T01:49:06+01:00"
+    },
     {
       "score_axe_politique": 60,
       "label_positionnement": "Droite conservatrice & sécuritaire",
@@ -3835,46 +3890,6 @@
       "banners_analyzed": 3,
       "last_banner_id": "2026-12-04-00087",
       "generated_at": "2026-12-04T18:13:59+01:00"
-    },
-    {
-      "score_axe_politique": 75,
-      "label_positionnement": "Droite nationale et conservatrice",
-      "justification_impartiale": "L'agenda-setting repose exclusivement sur des thématiques phares de la droite et de la droite nationale : l'insécurité touchant un responsable politique (Jordan Bardella) et le contrôle des flux migratoires. Le cadrage met en cause l'autorité publique (le préfet) et valorise une statistique renforçant l'idée d'un consensus populaire pour la fermeté migratoire.",
-      "etude_lfi_et_partis": "À 09:20, le Rassemblement National (RN) est directement évoqué à travers son président Jordan Bardella sous un angle de victimisation et de remise en cause des autorités préfectorales. La France Insoumise (LFI) et les partis de gauche ne sont pas mentionnés dans ces séquences spécifiques, le traitement restant centré sur l'agenda sécuritaire et migratoire favorable à la droite.",
-      "resume_journee": "L'antenne focalise son attention sur l'agression du leader du RN Jordan Bardella, en questionnant la responsabilité de l'État et du préfet. Ce sujet régalien est complété par une alerte d'actualité mettant en avant le souhait d'une majorité de Français de durcir le contrôle de l'immigration.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité & Violence contre les élus",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "Bardella",
-            "agressé",
-            "préfet"
-          ]
-        },
-        {
-          "theme": "Immigration & Flux migratoires",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "contrôle",
-            "flux",
-            "migratoires"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "J. Bardella agressé : mise en cause du préfet à 09:20:16",
-        "Fil info à 09:20:19 relayant l'affirmation de Ch. Rodwell selon laquelle 80% des Français réclament une reprise en main des flux migratoires"
-      ],
-      "observation_editoriale": "Le cadrage combine la victimisation d'une figure clé de l'opposition de droite avec la mise en cause de l'État régulateur (le préfet), soutenu en bas d'écran par un chiffre percutant sur la politique migratoire, illustrant une hiérarchie de l'information orientée sur les sujets régaliens.",
-      "date": "2026-12-04 12:36",
-      "day_only": "2026-12-04",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-12-04-00086",
-      "generated_at": "2026-12-04T12:36:38+01:00"
     }
   ]
 }
