@@ -1,5 +1,47 @@
 [
   {
+    "id": "2026-12-20-00136",
+    "date_local": "2026-12-20",
+    "first_seen": "2026-12-20T06:46:52+01:00",
+    "last_seen": "2026-12-20T06:46:52+01:00",
+    "sample_count": 1,
+    "ticker_text": "ROUBAIX Un jeune homme a été tué par balles vendredi soir dans un véhicule et un autre a été gravement blessé (procureur de Lille).",
+    "subject_surtitre": "",
+    "subject_title": "ISRAÉL : MANIFESTATIONS BRUTALES CONTRE G. EISENKOT",
+    "show_name": "LA MATINALE WEEK-END",
+    "source_id": "x3b68jn",
+    "primary_theme": "International & Géopolitique",
+    "orientation": "neutre",
+    "axis_score": 5,
+    "parties": []
+  },
+  {
+    "id": "2026-12-20-00135",
+    "date_local": "2026-12-20",
+    "first_seen": "2026-12-20T06:46:46+01:00",
+    "last_seen": "2026-12-20T06:46:46+01:00",
+    "sample_count": 1,
+    "ticker_text": "POUMIQUE Le projet de loi «casseurs-payeurs» sera examiné au Parlement en février (S. Lecornu sur X).",
+    "subject_surtitre": "",
+    "subject_title": "",
+    "show_name": "LA MATINALE WEEK-END",
+    "source_id": "x3b68jn",
+    "primary_theme": "Politique & Partis",
+    "orientation": "neutre",
+    "axis_score": 15,
+    "parties": [
+      {
+        "party_id": "GOUV",
+        "party_name": "Gouvernement & Camp présidentiel",
+        "party_short": "Gouvernement / Macron",
+        "stance": "Neutre / Factuel",
+        "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence).",
+        "hour": "06h",
+        "excerpt": "POUMIQUE Le projet de loi «casseurs-payeurs» sera examiné au Parlement en février (S. Lecornu sur X)."
+      }
+    ]
+  },
+  {
     "id": "2026-12-20-00134",
     "date_local": "2026-12-20",
     "first_seen": "2026-12-20T01:48:46+01:00",
