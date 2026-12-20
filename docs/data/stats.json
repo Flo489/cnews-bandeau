@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 140,
-  "subject_banners_count": 119,
-  "ticker_banners_count": 129,
+  "total_unique_banners": 142,
+  "subject_banners_count": 121,
+  "ticker_banners_count": 131,
   "capture_metrics": {
-    "total_frames_checked": 378,
-    "accepted_frames": 274,
+    "total_frames_checked": 380,
+    "accepted_frames": 276,
     "rejected_ads_or_jingles": 104,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 87,
@@ -12,61 +12,61 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-20T21:10:58.000+0100",
+    "last_run_at": "2026-12-21T00:39:10.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
     "score": 50,
-    "label": "Droite sécuritaire et conservatrice",
+    "label": "Droite conservatrice et identitaire",
     "right_themes_pct": 43,
     "neutral_themes_pct": 46,
     "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 140 bandeaux distincts (274 échantillons pondérés par leur durée à l'antenne) : 43% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 46% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 142 bandeaux distincts (276 échantillons pondérés par leur durée à l'antenne) : 43% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 46% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 36,
     "ai_score": 65,
-    "ai_justification": "L'antenne met en avant des thématiques récurrentes liées à l'ordre public, aux manifestations et aux interpellations, ainsi que des sujets économiques axés sur l'inflation. Le choix des intervenants, comme Philippe de Villiers, et l'éditorialisation traduisent une orientation marquée vers les préoccupations sécuritaires et souverainistes.",
-    "ai_parties_study": "Les partis de gauche et La France Insoumise (LFI) ne font pas l'objet d'une mention explicite directe dans les bandeaux fournis, l'attention étant portée sur l'action gouvernementale (ministère de l'Intérieur, déclarations sur les casseurs) et les figures de la droite souverainiste ou LR (Éric Ciotti, Philippe de Villiers). Le gouvernement est principalement interpellé sous l'angle de la fermeté sécuritaire et des mesures économiques (inflation)."
+    "ai_justification": "La sélection de sujets à forte résonance culturelle et religieuse, tels que la crèche de Noël abordée par un prêtre parisien, s'inscrit dans une démarche de valorisation des traditions chrétiennes. Ce choix thématique et le cadrage éditorial privilégient des marqueurs identitaires traditionnellement ancrés à droite de l'échiquier politique.",
+    "ai_parties_study": "Aucune mention explicite de La France Insoumise (LFI), de Jean-Luc Mélenchon, du Gouvernement ou des partis de gauche n'apparaît dans ces extraits relevés à 00:39. Le traitement se concentre sur des sujets sociétaux et culturels sans confrontation partisane directe sur cette séquence."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 26.3,
+      "weighted_share_pct": 26.1,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 33,
-      "weighted_share_pct": 21.9,
+      "weighted_share_pct": 21.7,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 34,
-      "weighted_share_pct": 16.1,
+      "unique_banners": 36,
+      "weighted_share_pct": 16.7,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 27,
-      "weighted_share_pct": 12.8,
+      "weighted_share_pct": 12.7,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 10.6,
+      "weighted_share_pct": 10.5,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 19,
-      "weighted_share_pct": 8.4,
+      "weighted_share_pct": 8.3,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -1628,7 +1628,7 @@
   "hourly_distribution": [
     {
       "hour": "00h",
-      "count": 9
+      "count": 11
     },
     {
       "hour": "01h",
@@ -1724,10 +1724,6 @@
     }
   ],
   "daily_counts": [
-    {
-      "date": "2026-11-21",
-      "count": 3
-    },
     {
       "date": "2026-11-22",
       "count": 4
@@ -1843,6 +1839,10 @@
     {
       "date": "2026-12-20",
       "count": 8
+    },
+    {
+      "date": "2026-12-21",
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1895,9 +1895,50 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-20T21:11:12+01:00",
+  "updated_at": "2026-12-21T00:39:22+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 65,
+      "label_positionnement": "Droite conservatrice et identitaire",
+      "justification_impartiale": "La sélection de sujets à forte résonance culturelle et religieuse, tels que la crèche de Noël abordée par un prêtre parisien, s'inscrit dans une démarche de valorisation des traditions chrétiennes. Ce choix thématique et le cadrage éditorial privilégient des marqueurs identitaires traditionnellement ancrés à droite de l'échiquier politique.",
+      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise (LFI), de Jean-Luc Mélenchon, du Gouvernement ou des partis de gauche n'apparaît dans ces extraits relevés à 00:39. Le traitement se concentre sur des sujets sociétaux et culturels sans confrontation partisane directe sur cette séquence.",
+      "resume_journee": "L'antenne se focalise à cette heure tardive sur des débats à dimension spirituelle et culturelle, notamment autour de la symbolique de la crèche de Noël, complétée par un suivi des actualités internationales au Liban et au Mali.",
+      "themes_principaux": [
+        {
+          "theme": "Identité et Traditions",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "crèche",
+            "curé",
+            "tradition"
+          ]
+        },
+        {
+          "theme": "International",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Liban",
+            "Hezbollah",
+            "Mali",
+            "drone"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Débat sur la portée et le sens de la crèche de Noël avec un prêtre parisien",
+        "Point d'information sur les tensions au Liban et une frappe de drone au Mali"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information privilégie un débat de nature socioculturelle et religieuse en plateau, soutenu par un fil d'actualité internationale centré sur des zones de conflit.",
+      "date": "2026-12-21 00:39",
+      "day_only": "2026-12-21",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-21-00142",
+      "generated_at": "2026-12-21T00:39:22+01:00"
+    },
     {
       "score_axe_politique": 65,
       "label_positionnement": "Droite sécuritaire et conservatrice",
@@ -3892,58 +3933,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-12-06-00096",
       "generated_at": "2026-12-06T04:39:25+01:00"
-    },
-    {
-      "score_axe_politique": 45,
-      "label_positionnement": "Centre-droit à droite sécuritaire et éditoriale",
-      "justification_impartiale": "Le traitement des thèmes fait la part belle aux sujets sécuritaires et d'ordre public (visite du ministre de l'Intérieur en commissariat, sécurité lors des rassemblements festifs) combinés à une séquence d'auto-défense médiale (soutien d'un cofondateur de RSF à la chaîne). L'opposition de gauche est représentée en fin de soirée avec une citation directe de Jean-Luc Mélenchon sans altération ni ironie explicite sur le bandeau.",
-      "etude_lfi_et_partis": "Le gouvernement est traité de façon factuelle et institutionnelle en début de journée (00h58, visite de Laurent Nuñez en commissariat). La France Insoumise et Jean-Luc Mélenchon sont abordés en fin de soirée (23h49) en lui attribuant directement la parole (« Un état d'alerte sociale »), avec un ton neutre de reprise de citation. La droite et le gouvernement bénéficient d'une visibilité axée sur l'action républicaine et la sécurité publique.",
-      "resume_journee": "La journée d'information s'articule autour des questions d'ordre public et de sécurité intérieure, illustrées par la visite du ministre de l'Intérieur et un débat sur la tranquillité publique. L'antenne consacre également une séquence aux libertés de la presse en relayant un soutien envers CNews, avant d'aborder les revendications sociales portées par Jean-Luc Mélenchon en fin de soirée.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et Ordre Public",
-          "occurrences": 4,
-          "orientation": "droite",
-          "mots_cles": [
-            "commissariat",
-            "Laurent Nuñez",
-            "homicide",
-            "faire la fête en paix"
-          ]
-        },
-        {
-          "theme": "Médias et Liberté d'expression",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "RSF",
-            "défense de CNews"
-          ]
-        },
-        {
-          "theme": "Social et Opposition politique",
-          "occurrences": 2,
-          "orientation": "gauche",
-          "mots_cles": [
-            "Jean-Luc Mélenchon",
-            "LFI",
-            "alerte sociale"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Visite ministérielle de Laurent Nuñez dans un commissariat de Melun",
-        "Débat sécuritaire : 'Banquets : peut-on encore faire la fête en paix ?'",
-        "Intervention de Rémy Loury (RSF) prenant la défense de la chaîne CNews",
-        "Prise de parole de Jean-Luc Mélenchon invoquant 'un état d'alerte sociale'"
-      ],
-      "observation_editoriale": "La hiérarchie des sujets reflète une orientation prioritaire vers la sécurité et la tranquillité publique en journée, tout en maintenant une ouverture pluraliste le soir avec le relais explicite des positions de La France Insoumise.",
-      "date": "2026-12-05 23:50",
-      "day_only": "2026-12-05",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 7,
-      "last_banner_id": "2026-12-05-00094",
-      "generated_at": "2026-12-05T23:50:20+01:00"
     }
   ]
 }
