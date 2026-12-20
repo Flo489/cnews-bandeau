@@ -24,8 +24,8 @@
     "methodology": "Indice calculé de manière impartiale sur 134 bandeaux distincts (268 échantillons pondérés par leur durée à l'antenne) : 43% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 46% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 37,
     "ai_score": 45,
-    "ai_justification": "L'analyse des bandeaux montre une couverture factuelle des manifestations sociales basée sur les chiffres officiels du ministère de l'Intérieur et les déclarations de Laurent Nuñez, associées à l'actualité sportive. Ce traitement institutionnel et sécuritaire se situe légèrement sur la droite de l'axe, sans inclure de cadrage polémique explicite sur ce créneau horaire nocturne.",
-    "ai_parties_study": "Aucune mention directe de La France Insoumise (LFI) ni de Jean-Luc Mélenchon n'est relevée sur cette séquence à 01h48. Le gouvernement est représenté à travers les citations factuelles du ministre de l'Intérieur relatives aux chiffres des manifestations et des interpellations."
+    "ai_justification": "Le positionnement reflète un traitement factuel des chiffres de manifestations et des forces de l'ordre, équilibré par des sujets de divertissement sportif sans orientation idéologique marquée sur cette tranche horaire nocturne.",
+    "ai_parties_study": "Aucune mention explicite de La France Insoumise, de la gauche ou de la droite sur cette séquence très courte. Seules les autorités gouvernementales et policières sont mentionnées via les déclarations du ministre de l'Intérieur et du préfet (L. Nuñez) à 01:48."
   },
   "themes_breakdown": [
     {
@@ -1826,9 +1826,48 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-20T01:49:06+01:00",
+  "updated_at": "2026-12-20T03:04:41+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 45,
+      "label_positionnement": "Centre-droit",
+      "justification_impartiale": "Le positionnement reflète un traitement factuel des chiffres de manifestations et des forces de l'ordre, équilibré par des sujets de divertissement sportif sans orientation idéologique marquée sur cette tranche horaire nocturne.",
+      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise, de la gauche ou de la droite sur cette séquence très courte. Seules les autorités gouvernementales et policières sont mentionnées via les déclarations du ministre de l'Intérieur et du préfet (L. Nuñez) à 01:48.",
+      "resume_journee": "L'antenne traite des manifestations en cours à travers les chiffres officiels de participation et les interpellations communiquées par le ministère de l'Intérieur, tout en proposant des intermèdes sportifs sur le championnat anglais de football.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et Maintien de l'ordre",
+          "occurrences": 2,
+          "orientation": "centre",
+          "mots_cles": [
+            "manifestations",
+            "interpellations",
+            "ministère de l'Intérieur"
+          ]
+        },
+        {
+          "theme": "Sport",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Premier League",
+            "Liverpool"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Bilan chiffré des manifestations avec 73 000 participants recensés par le ministère de l'Intérieur à 01:48.",
+        "Annonce de 662 interpellations au total par les autorités à 01:48."
+      ],
+      "observation_editoriale": "La hiérarchie de l'information combine un suivi factuel des mouvements sociaux et des actualités sportives, typique des rotations de bandeaux nocturnes.",
+      "date": "2026-12-20 03:04",
+      "day_only": "2026-12-20",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-20-00134",
+      "generated_at": "2026-12-20T03:04:41+01:00"
+    },
     {
       "score_axe_politique": 45,
       "label_positionnement": "Centre-droit",
@@ -3838,58 +3877,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-12-05-00089",
       "generated_at": "2026-12-05T00:58:22+01:00"
-    },
-    {
-      "score_axe_politique": 65,
-      "label_positionnement": "Droite conservatrice",
-      "justification_impartiale": "L'agenda-setting s'articule autour des thématiques régaliennes de sécurité et d'immigration, notamment via l'agression d'un dirigeant politique et la citation sur le contrôle des flux migratoires. Le cadrage interroge l'efficacité des autorités locales (préfet) tout en exposant les contres-attaques du gouvernement.",
-      "etude_lfi_et_partis": "La France Insoumise (LFI) n'est pas mentionnée dans cet échantillon. Le Rassemblement National (RN) est abordé à 09:20 et 18:13 sous l'angle de la victimisation suite à l'agression de Jordan Bardella en Guadeloupe, puis à 18:13 par la critique émanant du ministre Jean-Noël Barrot (Gouvernement). Le Gouvernement apparaît également à 18:13 via une déclaration institutionnelle d'Emmanuel Macron.",
-      "resume_journee": "L'antenne se concentre sur les retombées politiques de l'agression de l'équipe de Jordan Bardella en Guadeloupe et la mise en cause des autorités administratives et du RN. En parallèle, l'information en fil d'affiche relaie des prises de position sur la régulation de l'immigration et un hommage national.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et violences contre les élus",
-          "occurrences": 3,
-          "orientation": "droite",
-          "mots_cles": [
-            "Bardella",
-            "agressé",
-            "Guadeloupe",
-            "préfet"
-          ]
-        },
-        {
-          "theme": "Immigration et contrôle des frontières",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "flux migratoires",
-            "reprise du contrôle",
-            "80% des Français"
-          ]
-        },
-        {
-          "theme": "Communication et réactions gouvernementales",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "J.-N. Barrot",
-            "E. Macron",
-            "Hommage"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Incidents en Guadeloupe visant l'équipe de Jordan Bardella et débat sur la responsabilité du préfet",
-        "Reprise de la citation de Ch. Rodwell affirmant que 80% des Français veulent contrôler les flux migratoires",
-        "Tensions entre le gouvernement (J.-N. Barrot) et le RN suite aux événements en Guadeloupe"
-      ],
-      "observation_editoriale": "Sur cet échantillon court, la hiérarchie de l'information favorise les sujets de tension sécuritaire et de politique régalienne, caractéristiques de la ligne éditoriale du média.",
-      "date": "2026-12-04 18:13",
-      "day_only": "2026-12-04",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 3,
-      "last_banner_id": "2026-12-04-00087",
-      "generated_at": "2026-12-04T18:13:59+01:00"
     }
   ]
 }
