@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 142,
-  "subject_banners_count": 121,
-  "ticker_banners_count": 131,
+  "total_unique_banners": 143,
+  "subject_banners_count": 122,
+  "ticker_banners_count": 132,
   "capture_metrics": {
-    "total_frames_checked": 380,
-    "accepted_frames": 276,
+    "total_frames_checked": 381,
+    "accepted_frames": 277,
     "rejected_ads_or_jingles": 104,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 87,
@@ -12,26 +12,26 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-21T02:43:29.958040+00:00",
-    "last_status": "stream_error:Aucun flux direct CNews accessible (verifier blocage geographique / IP datacenter): x3b68jn: ERROR: [dailymotion] x3b68jn: The extractor is attempting impersonation, but none of these impersonate targets are available: firefox. See  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies | x5idxxp: ERROR: [dailymotion] x5idxxp: Access forbidden."
+    "last_run_at": "2026-12-21T10:47:04.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 46,
+    "score": 40,
     "label": "Droite conservatrice",
     "right_themes_pct": 43,
-    "neutral_themes_pct": 46,
-    "left_themes_pct": 11,
-    "methodology": "Indice calculé de manière impartiale sur 142 bandeaux distincts (276 échantillons pondérés par leur durée à l'antenne) : 43% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 46% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "neutral_themes_pct": 47,
+    "left_themes_pct": 10,
+    "methodology": "Indice calculé de manière impartiale sur 143 bandeaux distincts (277 échantillons pondérés par leur durée à l'antenne) : 43% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 47% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 36,
-    "ai_score": 55,
-    "ai_justification": "L'échantillon analysé se focalise sur une thématique culturelle et religieuse traditionnelle chrétienne à travers le débat sur la crèche, reflétant les sensibilités conservatrices souvent mises en avant sur cette antenne. Les fils d'actualité internationale complètent le panorama sans orientation partisane marquée.",
-    "ai_parties_study": "Aucune mention explicite de La France Insoumise (LFI), de la Gauche, du Gouvernement ou de la Droite/RN n'est recensée dans les bandeaux de cet extrait nocturne. Le traitement se concentre sur un prisme sociétal et religieux (curé de paroisse), sans intervention directe d'acteurs partisans à ces horaires."
+    "ai_score": 45,
+    "ai_justification": "La ligne éditoriale privilégie des thématiques culturelles et religieuses traditionnelles (la crèche) tout en traitant l'actualité internationale et sécuritaire. Le positionnement est marqué par une sélection de sujets qui valorisent le patrimoine culturel et une vigilance critique envers les oppositions politiques.",
+    "ai_parties_study": "La France Insoumise est mentionnée à 10:47:04 dans un contexte de confrontation avec le ministre de l'Intérieur, le bandeau soulignant une accusation de minimisation des menaces. Le traitement est factuel mais place LFI dans une posture de contestation directe de l'autorité gouvernementale."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 26.1,
+      "weighted_share_pct": 26.0,
       "color": "#991b1b",
       "orientation": "droite"
     },
@@ -45,14 +45,14 @@
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 36,
-      "weighted_share_pct": 16.7,
+      "weighted_share_pct": 16.6,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
-      "unique_banners": 27,
-      "weighted_share_pct": 12.7,
+      "unique_banners": 28,
+      "weighted_share_pct": 13.0,
       "color": "#dc2626",
       "orientation": "droite"
     },
@@ -84,15 +84,16 @@
       "party_name": "La France Insoumise (LFI)",
       "party_short": "LFI (France Insoumise)",
       "color": "#c2410c",
-      "total_mentions": 10,
-      "weighted_occurrences": 14,
-      "critique_count": 3,
+      "total_mentions": 11,
+      "weighted_occurrences": 15,
+      "critique_count": 4,
       "neutre_count": 7,
       "tribune_count": 0,
       "active_hours": [
         "03h (1)",
         "04h (1)",
         "05h (1)",
+        "10h (1)",
         "11h (2)",
         "20h (2)",
         "23h (3)"
@@ -160,6 +161,13 @@
           "stance": "Neutre / Factuel",
           "excerpt": "POLIAUE «Ne croyez pas ceux qui ont dit qu'on allit faire je ne sais quelle menace à Noël, comme si nous en étions capables» (Jean-Luc Mélenchon).",
           "reason": "Mention factuelle dans le fil d'information ou le titre."
+        },
+        {
+          "time": "10:47",
+          "hour": "10h",
+          "stance": "Critique / Polémique",
+          "excerpt": "PROJET D'ATTENTAT La France insoumise accuse le ministre de l'Intérieur, Laurent Nuñez, de «minimiser» les menaces la concernant.",
+          "reason": "Citation ironique ou angle critique sur la candidature / les prises de position de LFI."
         }
       ]
     },
@@ -222,10 +230,10 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 38,
-      "weighted_occurrences": 91,
+      "total_mentions": 39,
+      "weighted_occurrences": 92,
       "critique_count": 2,
-      "neutre_count": 36,
+      "neutre_count": 37,
       "tribune_count": 0,
       "active_hours": [
         "00h (4)",
@@ -236,6 +244,7 @@
         "06h (1)",
         "08h (1)",
         "09h (1)",
+        "10h (1)",
         "12h (1)",
         "13h (1)",
         "14h (1)",
@@ -470,6 +479,13 @@
           "hour": "21h",
           "stance": "Neutre / Factuel",
           "excerpt": "LIBAN Emmanuel Macron est attendu demain au Liban auprès des froupes francaises de la Finul (source proche du dossier).",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "10:47",
+          "hour": "10h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "PROJET D'ATTENTAT La France insoumise accuse le ministre de l'Intérieur, Laurent Nuñez, de «minimiser» les menaces la concernant.",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
@@ -766,13 +782,13 @@
     },
     {
       "hour": "10h",
-      "LFI": 0,
+      "LFI": 1,
       "GAUCHE": 0,
-      "GOUV": 0,
+      "GOUV": 1,
       "LR": 0,
       "RN_DROITE_ID": 0,
       "critiques": {
-        "LFI": 0,
+        "LFI": 1,
         "GAUCHE": 0,
         "GOUV": 0,
         "LR": 0,
@@ -1623,6 +1639,24 @@
       "stance": "Neutre / Factuel",
       "excerpt": "LIBAN Emmanuel Macron est attendu demain au Liban auprès des froupes francaises de la Finul (source proche du dossier).",
       "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "10:47",
+      "hour": "10h",
+      "party_id": "LFI",
+      "party_short": "LFI (France Insoumise)",
+      "stance": "Critique / Polémique",
+      "excerpt": "PROJET D'ATTENTAT La France insoumise accuse le ministre de l'Intérieur, Laurent Nuñez, de «minimiser» les menaces la concernant.",
+      "reason": "Citation ironique ou angle critique sur la candidature / les prises de position de LFI."
+    },
+    {
+      "time": "10:47",
+      "hour": "10h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "PROJET D'ATTENTAT La France insoumise accuse le ministre de l'Intérieur, Laurent Nuñez, de «minimiser» les menaces la concernant.",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
     }
   ],
   "hourly_distribution": [
@@ -1668,7 +1702,7 @@
     },
     {
       "hour": "10h",
-      "count": 5
+      "count": 6
     },
     {
       "hour": "11h",
@@ -1842,7 +1876,7 @@
     },
     {
       "date": "2026-12-21",
-      "count": 2
+      "count": 3
     }
   ],
   "top_keywords": [
@@ -1855,11 +1889,11 @@
       "count": 15
     },
     {
-      "keyword": "extrême",
-      "count": 12
+      "keyword": "noél",
+      "count": 14
     },
     {
-      "keyword": "noél",
+      "keyword": "extrême",
       "count": 12
     },
     {
@@ -1895,9 +1929,59 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-21T03:43:31+01:00",
+  "updated_at": "2026-12-21T10:47:18+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 45,
+      "label_positionnement": "Droite conservatrice",
+      "justification_impartiale": "La ligne éditoriale privilégie des thématiques culturelles et religieuses traditionnelles (la crèche) tout en traitant l'actualité internationale et sécuritaire. Le positionnement est marqué par une sélection de sujets qui valorisent le patrimoine culturel et une vigilance critique envers les oppositions politiques.",
+      "etude_lfi_et_partis": "La France Insoumise est mentionnée à 10:47:04 dans un contexte de confrontation avec le ministre de l'Intérieur, le bandeau soulignant une accusation de minimisation des menaces. Le traitement est factuel mais place LFI dans une posture de contestation directe de l'autorité gouvernementale.",
+      "resume_journee": "La séquence alterne entre des sujets de société liés aux traditions de Noël et des actualités internationales et sécuritaires. L'antenne met en parallèle des réflexions spirituelles et des tensions politiques internes.",
+      "themes_principaux": [
+        {
+          "theme": "Traditions et Religion",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "crèche",
+            "Noël",
+            "patrimoine"
+          ]
+        },
+        {
+          "theme": "Actualité internationale",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Liban",
+            "Mali",
+            "conflit"
+          ]
+        },
+        {
+          "theme": "Sécurité et Politique",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "attentat",
+            "LFI",
+            "ministre"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Débat sur la portée symbolique de la crèche de Noël",
+        "Accusations de LFI envers le ministre de l'Intérieur concernant la gestion des menaces"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information combine des sujets de société à forte charge symbolique avec des dépêches d'actualité internationale, créant un contraste entre le temps long culturel et l'immédiateté politique.",
+      "date": "2026-12-21 10:47",
+      "day_only": "2026-12-21",
+      "model_used": "gemini-3.1-flash-lite",
+      "banners_analyzed": 3,
+      "last_banner_id": "2026-12-21-00143",
+      "generated_at": "2026-12-21T10:47:18+01:00"
+    },
     {
       "score_axe_politique": 55,
       "label_positionnement": "Droite conservatrice",
@@ -3891,48 +3975,6 @@
       "banners_analyzed": 3,
       "last_banner_id": "2026-12-06-00097",
       "generated_at": "2026-12-06T13:40:31+01:00"
-    },
-    {
-      "score_axe_politique": 35,
-      "label_positionnement": "Centre-droit / Ligne éditoriale critique de la gauche radicale",
-      "justification_impartiale": "L'échantillon analysé, bien que limité à deux bandeaux consécutifs, met l'accent sur les controverses entourant La France Insoumise. Le cadrage associe une citation défensive de Jean-Luc Mélenchon à un titre de débat au registre dramatisant ciblant le député Raphaël Arnault, caractéristique d'un agenda médiatique centré sur les polémiques de la gauche radicale.",
-      "etude_lfi_et_partis": "La France Insoumise est l'unique force politique mentionnée dans cet extrait. À 04:39:04, Jean-Luc Mélenchon est cité textuellement sur un ton factuel pour démentir des menaces supposées liées à la période de Noël. À 04:39:07, le cadrage devient critique et accusatoire envers le député LFI Raphaël Arnault avec la formule « L'étau se resserre », suggérant une mise en cause judiciaire ou politique sans contradiction immédiate visible sur le bandeau.",
-      "resume_journee": "Les séquences observées portent principalement sur la controverse politique autour de figures de La France Insoumise. Le flux d'actualité alterne entre la défense publique de Jean-Luc Mélenchon et la focalisation sur la situation du député Raphaël Arnault, complétée par une brève de justice internationale relative à une exécution militaire aux États-Unis.",
-      "themes_principaux": [
-        {
-          "theme": "Affaires et polémiques politiques",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "R. Arnault",
-            "étau",
-            "Mélenchon",
-            "menace"
-          ]
-        },
-        {
-          "theme": "Justice internationale",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Nidal Hasan",
-            "fusillé",
-            "Texas",
-            "soldats"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Cadrage offensif sur le député Raphaël Arnault (« L'étau se resserre »)",
-        "Citation directe de Jean-Luc Mélenchon contestant des accusations de blocage ou menace pour Noël"
-      ],
-      "observation_editoriale": "L'échantillon très court (deux bandeaux diffusés à quelques secondes d'intervalle) montre une concentration exclusive sur la gauche radicale dans le volet politique national, oscillant entre retranscription littérale de propos défensifs et titrage incisif orienté vers la mise en cause personnelle.",
-      "date": "2026-12-06 05:07",
-      "day_only": "2026-12-06",
-      "model_used": "gemini-3.8-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-12-06-00096",
-      "generated_at": "2026-12-06T05:07:54+01:00"
     }
   ]
 }
