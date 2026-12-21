@@ -12,8 +12,8 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-21T00:39:10.000+0100",
-    "last_status": "broadcast_captured"
+    "last_run_at": "2026-12-21T02:43:29.958040+00:00",
+    "last_status": "stream_error:Aucun flux direct CNews accessible (verifier blocage geographique / IP datacenter): x3b68jn: ERROR: [dailymotion] x3b68jn: The extractor is attempting impersonation, but none of these impersonate targets are available: firefox. See  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies | x5idxxp: ERROR: [dailymotion] x5idxxp: Access forbidden."
   },
   "political_cursor": {
     "score": 46,
@@ -1895,7 +1895,7 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-21T03:25:28+01:00",
+  "updated_at": "2026-12-21T03:43:31+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
     {
