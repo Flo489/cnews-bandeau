@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 50,
-    "label": "Droite conservatrice et identitaire",
+    "score": 46,
+    "label": "Droite conservatrice",
     "right_themes_pct": 43,
     "neutral_themes_pct": 46,
     "left_themes_pct": 11,
     "methodology": "Indice calculé de manière impartiale sur 142 bandeaux distincts (276 échantillons pondérés par leur durée à l'antenne) : 43% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 46% sur l'actualité internationale ou institutionnelle factuelle, et 11% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 36,
-    "ai_score": 65,
-    "ai_justification": "La sélection de sujets à forte résonance culturelle et religieuse, tels que la crèche de Noël abordée par un prêtre parisien, s'inscrit dans une démarche de valorisation des traditions chrétiennes. Ce choix thématique et le cadrage éditorial privilégient des marqueurs identitaires traditionnellement ancrés à droite de l'échiquier politique.",
-    "ai_parties_study": "Aucune mention explicite de La France Insoumise (LFI), de Jean-Luc Mélenchon, du Gouvernement ou des partis de gauche n'apparaît dans ces extraits relevés à 00:39. Le traitement se concentre sur des sujets sociétaux et culturels sans confrontation partisane directe sur cette séquence."
+    "ai_score": 55,
+    "ai_justification": "L'échantillon analysé se focalise sur une thématique culturelle et religieuse traditionnelle chrétienne à travers le débat sur la crèche, reflétant les sensibilités conservatrices souvent mises en avant sur cette antenne. Les fils d'actualité internationale complètent le panorama sans orientation partisane marquée.",
+    "ai_parties_study": "Aucune mention explicite de La France Insoumise (LFI), de la Gauche, du Gouvernement ou de la Droite/RN n'est recensée dans les bandeaux de cet extrait nocturne. Le traitement se concentre sur un prisme sociétal et religieux (curé de paroisse), sans intervention directe d'acteurs partisans à ces horaires."
   },
   "themes_breakdown": [
     {
@@ -1895,9 +1895,50 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-21T00:39:22+01:00",
+  "updated_at": "2026-12-21T03:25:28+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 55,
+      "label_positionnement": "Droite conservatrice",
+      "justification_impartiale": "L'échantillon analysé se focalise sur une thématique culturelle et religieuse traditionnelle chrétienne à travers le débat sur la crèche, reflétant les sensibilités conservatrices souvent mises en avant sur cette antenne. Les fils d'actualité internationale complètent le panorama sans orientation partisane marquée.",
+      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise (LFI), de la Gauche, du Gouvernement ou de la Droite/RN n'est recensée dans les bandeaux de cet extrait nocturne. Le traitement se concentre sur un prisme sociétal et religieux (curé de paroisse), sans intervention directe d'acteurs partisans à ces horaires.",
+      "resume_journee": "L'antenne nocturne met en avant un débat à caractère sociétal et spirituel autour de la signification des crèches de Noël, complété par des brèves d'actualité internationale concernant le Liban et le Mali.",
+      "themes_principaux": [
+        {
+          "theme": "Société et Traditions",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "crèche",
+            "curé",
+            "Père Stéphane Mayor"
+          ]
+        },
+        {
+          "theme": "International",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Liban",
+            "Hezbollah",
+            "Mali",
+            "frappes"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Débat sur la symbolique et la portée de la crèche de Noël avec un prêtre parisien",
+        "Suivi géopolitique des tensions au Liban et au Mali dans le fil info"
+      ],
+      "observation_editoriale": "La ligne éditoriale privilégie en fin de grille des formats de réflexion à tonalité culturelle ou cultuelle, typiques de la programmation nocturne de la chaîne, ancrant le débat dans des valeurs conservatrices.",
+      "date": "2026-12-21 03:25",
+      "day_only": "2026-12-21",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-21-00142",
+      "generated_at": "2026-12-21T03:25:28+01:00"
+    },
     {
       "score_axe_politique": 65,
       "label_positionnement": "Droite conservatrice et identitaire",
@@ -3892,47 +3933,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-12-06-00096",
       "generated_at": "2026-12-06T05:07:54+01:00"
-    },
-    {
-      "score_axe_politique": 60,
-      "label_positionnement": "Droite conservatrice",
-      "justification_impartiale": "L'agenda éditorial privilégie les controverses visant la gauche radicale (LFI), avec une métaphore dramatisante ('l'étau se resserre') appliquée au député Raphaël Arnault. La sélection des sujets montre une focalisation sur les sujets de justice, de sécurité et la mise en cause des figures de La France Insoumise.",
-      "etude_lfi_et_partis": "À 04:39:04, une citation directe de Jean-Luc Mélenchon est diffusée en fil info, où le chef de LFI se défend d'éventuelles menaces de blocage pour les fêtes de Noël. À 04:39:07, le titre de débat ciblant le député LFI Raphaël Arnault adopte une tonalité dramatique et défavorable ('l'étau se resserre'), axant le traitement sur la pression judiciaire ou politique pesant sur l'élu.",
-      "resume_journee": "L'antenne met l'accent sur les polémiques politiques touchant La France Insoumise à travers la situation de Raphaël Arnault et la défense de Jean-Luc Mélenchon. L'actualité internationale est marquée par l'annonce de l'exécution de Nidal Hasan aux États-Unis.",
-      "themes_principaux": [
-        {
-          "theme": "Justice et oppositions politiques (LFI)",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "R. Arnault",
-            "Mélenchon",
-            "étau",
-            "Noël"
-          ]
-        },
-        {
-          "theme": "International et Justice militaire",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Etats-Unis",
-            "Nidal Hasan",
-            "Texas"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Dramatisation autour de la situation politique/judiciaire de Raphaël Arnault ('L'étau se resserre')",
-        "Démenti de Jean-Luc Mélenchon concernant les risques de perturbations à Noël"
-      ],
-      "observation_editoriale": "Le cadrage privilégie une mise en accusation métaphorique de la gauche d'opposition en titre principal de débat, tout en rapportant de manière factuelle la parole du leader de LFI en fil info.",
-      "date": "2026-12-06 04:39",
-      "day_only": "2026-12-06",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-12-06-00096",
-      "generated_at": "2026-12-06T04:39:25+01:00"
     }
   ]
 }
