@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 143,
-  "subject_banners_count": 122,
-  "ticker_banners_count": 132,
+  "total_unique_banners": 145,
+  "subject_banners_count": 124,
+  "ticker_banners_count": 134,
   "capture_metrics": {
-    "total_frames_checked": 384,
-    "accepted_frames": 277,
+    "total_frames_checked": 386,
+    "accepted_frames": 279,
     "rejected_ads_or_jingles": 107,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 90,
@@ -12,68 +12,68 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-21T20:34:13.000+0100",
-    "last_status": "filtered:no_cnews_logo_ad_or_jingle"
+    "last_run_at": "2026-12-22T02:52:25.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 40,
-    "label": "Droite conservatrice",
+    "score": 36,
+    "label": "Centre-droit & Critique de l'exécutif",
     "right_themes_pct": 43,
     "neutral_themes_pct": 47,
     "left_themes_pct": 10,
-    "methodology": "Indice calculé de manière impartiale sur 143 bandeaux distincts (277 échantillons pondérés par leur durée à l'antenne) : 43% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 47% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 145 bandeaux distincts (279 échantillons pondérés par leur durée à l'antenne) : 43% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 47% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 36,
-    "ai_score": 45,
-    "ai_justification": "La ligne éditoriale privilégie des thématiques culturelles et religieuses traditionnelles (la crèche) tout en traitant l'actualité internationale et sécuritaire. Le positionnement est marqué par une sélection de sujets qui valorisent le patrimoine culturel et une vigilance critique envers les oppositions politiques.",
-    "ai_parties_study": "La France Insoumise est mentionnée à 10:47:04 dans un contexte de confrontation avec le ministre de l'Intérieur, le bandeau soulignant une accusation de minimisation des menaces. Le traitement est factuel mais place LFI dans une posture de contestation directe de l'autorité gouvernementale."
+    "ai_score": 35,
+    "ai_justification": "L'échantillon très restreint issu d'une tranche nocturne met en avant une analyse de la personnalité d'Emmanuel Macron à travers l'ouvrage de l'éditorialiste Catherine Nay. Le cadrage éditorial privilégie une posture critique à l'égard du chef de l'État, tandis que les bandeaux d'information en fil d'actualité conservent un traitement strictement factuel des sujets diplomatiques internationaux.",
+    "ai_parties_study": "À 02:52, la séquence se concentre exclusivement sur le pouvoir exécutif (Emmanuel Macron) via un prisme d'analyse politique et psychologique. Ni La France Insoumise (LFI), ni la Gauche, ni les autres formations d'opposition (RN/Droite) ne sont mentionnées dans ces deux bandeaux."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 26.0,
+      "weighted_share_pct": 25.8,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
-      "unique_banners": 33,
-      "weighted_share_pct": 21.7,
+      "unique_banners": 35,
+      "weighted_share_pct": 22.2,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 36,
-      "weighted_share_pct": 16.6,
+      "weighted_share_pct": 16.5,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 28,
-      "weighted_share_pct": 13.0,
+      "weighted_share_pct": 12.9,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 10.5,
+      "weighted_share_pct": 10.4,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 19,
-      "weighted_share_pct": 8.3,
+      "weighted_share_pct": 8.2,
       "color": "#475569",
       "orientation": "neutre"
     },
     {
       "theme": "Économie, Fiscalité & Carburants",
       "unique_banners": 6,
-      "weighted_share_pct": 4.0,
+      "weighted_share_pct": 3.9,
       "color": "#d97706",
       "orientation": "droite"
     }
@@ -230,15 +230,15 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 39,
-      "weighted_occurrences": 92,
+      "total_mentions": 41,
+      "weighted_occurrences": 94,
       "critique_count": 2,
-      "neutre_count": 37,
+      "neutre_count": 39,
       "tribune_count": 0,
       "active_hours": [
         "00h (4)",
         "01h (3)",
-        "02h (4)",
+        "02h (6)",
         "03h (1)",
         "04h (1)",
         "06h (1)",
@@ -487,6 +487,13 @@
           "stance": "Neutre / Factuel",
           "excerpt": "PROJET D'ATTENTAT La France insoumise accuse le ministre de l'Intérieur, Laurent Nuñez, de «minimiser» les menaces la concernant.",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "02:52",
+          "hour": "02h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "CATHERINE NAY AUTEUR DE \"CE PAYS DONT LE PRINCE EST UN ENFANT\" (PLON) — \"MOI JE SUIS TOUJOURS UN ENFANT\" (E. MACRON)",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
     },
@@ -664,7 +671,7 @@
       "hour": "02h",
       "LFI": 0,
       "GAUCHE": 0,
-      "GOUV": 4,
+      "GOUV": 6,
       "LR": 0,
       "RN_DROITE_ID": 0,
       "critiques": {
@@ -1657,6 +1664,24 @@
       "stance": "Neutre / Factuel",
       "excerpt": "PROJET D'ATTENTAT La France insoumise accuse le ministre de l'Intérieur, Laurent Nuñez, de «minimiser» les menaces la concernant.",
       "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "02:52",
+      "hour": "02h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "CATHERINE NAY AUTEUR DE \"CE PAYS DONT LE PRINCE EST UN ENFANT\" (PLON) — \"MOI JE SUIS TOUJOURS UN ENFANT\" (E. MACRON)",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "02:52",
+      "hour": "02h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "CATHERINE NAY AUTEUR DE \"CE PAYS DONT LE PRINCE EST UN ENFANT\" (PLON) — \"MOI JE SUIS TOUJOURS UN ENFANT\" (E. MACRON)",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
     }
   ],
   "hourly_distribution": [
@@ -1670,7 +1695,7 @@
     },
     {
       "hour": "02h",
-      "count": 9
+      "count": 11
     },
     {
       "hour": "03h",
@@ -1758,10 +1783,6 @@
     }
   ],
   "daily_counts": [
-    {
-      "date": "2026-11-22",
-      "count": 4
-    },
     {
       "date": "2026-11-23",
       "count": 1
@@ -1877,6 +1898,10 @@
     {
       "date": "2026-12-21",
       "count": 3
+    },
+    {
+      "date": "2026-12-22",
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1893,12 +1918,12 @@
       "count": 14
     },
     {
-      "keyword": "extrême",
-      "count": 12
+      "keyword": "macron",
+      "count": 14
     },
     {
-      "keyword": "macron",
-      "count": 11
+      "keyword": "extrême",
+      "count": 12
     },
     {
       "keyword": "justice",
@@ -1929,9 +1954,50 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-21T20:34:16+01:00",
+  "updated_at": "2026-12-22T02:52:43+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 35,
+      "label_positionnement": "Centre-droit & Critique de l'exécutif",
+      "justification_impartiale": "L'échantillon très restreint issu d'une tranche nocturne met en avant une analyse de la personnalité d'Emmanuel Macron à travers l'ouvrage de l'éditorialiste Catherine Nay. Le cadrage éditorial privilégie une posture critique à l'égard du chef de l'État, tandis que les bandeaux d'information en fil d'actualité conservent un traitement strictement factuel des sujets diplomatiques internationaux.",
+      "etude_lfi_et_partis": "À 02:52, la séquence se concentre exclusivement sur le pouvoir exécutif (Emmanuel Macron) via un prisme d'analyse politique et psychologique. Ni La France Insoumise (LFI), ni la Gauche, ni les autres formations d'opposition (RN/Droite) ne sont mentionnées dans ces deux bandeaux.",
+      "resume_journee": "La séquence analysée traite de l'image et de la posture d'Emmanuel Macron à partir du livre de Catherine Nay. En parallèle, le fil d'information défile des brèves factuelles sur les initiatives diplomatiques françaises au Liban et la guerre commerciale entre les États-Unis et la Chine.",
+      "themes_principaux": [
+        {
+          "theme": "Politique nationale et Présidence",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "Emmanuel Macron",
+            "Catherine Nay",
+            "présidence"
+          ]
+        },
+        {
+          "theme": "Diplomatie internationale",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Finul",
+            "Liban",
+            "États-Unis",
+            "Chine"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Discussion du livre de Catherine Nay sur la présidence d'Emmanuel Macron",
+        "Appel d'Emmanuel Macron à une nouvelle mission multinationale après la Finul"
+      ],
+      "observation_editoriale": "Observation effectuée sur un extrait très court en horaires nocturnes (02:52), traduisant une structure d'antenne combinant rediffusion de débat d'idées centré sur la figure présidentielle et défilé d'actualités internationales factuelles.",
+      "date": "2026-12-22 02:52",
+      "day_only": "2026-12-22",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-22-00145",
+      "generated_at": "2026-12-22T02:52:43+01:00"
+    },
     {
       "score_axe_politique": 45,
       "label_positionnement": "Droite conservatrice",
@@ -3921,60 +3987,6 @@
       "banners_analyzed": 3,
       "last_banner_id": "2026-12-06-00097",
       "generated_at": "2026-12-07T05:23:59+01:00"
-    },
-    {
-      "score_axe_politique": 65,
-      "label_positionnement": "Droite conservatrice et identitaire",
-      "justification_impartiale": "L'agenda éditorial met l'accent sur les mis en cause judiciaires ou politiques à la gauche de l'échiquier (Raphaël Arnault) et consacre un débat à la thématique religieuse chrétienne avec un ecclésiastique. Le traitement s'inscrit dans une ligne conservatrice axée sur la critique des figures de LFI et la défense de la culture chrétienne.",
-      "etude_lfi_et_partis": "La France Insoumise est traitée sous un angle critique ou défensif entre 04:39:04 et 04:39:07. Une citation de Jean-Luc Mélenchon répondant aux accusations de perturbations pour Noël est diffusée au fil info (04:39:04), immédiatement suivie d'un titre de débat anxiogène ciblant le député LFI Raphaël Arnault (« L'étau se resserre autour de R. Arnault » à 04:39:07). Les partis de gouvernement ou la droite ne sont pas directement abordés dans cet extrait.",
-      "resume_journee": "L'antenne alterne entre le suivi judiciaire de figures de la gauche radicale française, la couverture des affaires internationales de défense/sécurité (Israël/Hamas, États-Unis) et un sujet d'histoire et de société axé sur les persécutions des chrétiens.",
-      "themes_principaux": [
-        {
-          "theme": "Justice & LFI",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "étau",
-            "R. Arnault",
-            "Mélenchon",
-            "menace"
-          ]
-        },
-        {
-          "theme": "Religion & Culture chrétienne",
-          "occurrences": 1,
-          "orientation": "droite conservatrice",
-          "mots_cles": [
-            "chrétiens",
-            "persécutions",
-            "prêtre",
-            "diocèse"
-          ]
-        },
-        {
-          "theme": "International & Sécurité",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Hamas",
-            "Israël",
-            "États-Unis",
-            "fusillé"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Pression politique et judiciaire sur Raphaël Arnault (LFI)",
-        "Débat sur les persécutions historiques et contemporaines des chrétiens avec un prêtre",
-        "Réponse de Jean-Luc Mélenchon aux rumeurs de menaces sur les fêtes de Noël"
-      ],
-      "observation_editoriale": "On observe un cadrage incisif sur la gauche radicale combiné à un thème identitaire/religieux traditionnel, complété au fil info par de l'actualité internationale factuelle et sécuritaire.",
-      "date": "2026-12-06 13:40",
-      "day_only": "2026-12-06",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 3,
-      "last_banner_id": "2026-12-06-00097",
-      "generated_at": "2026-12-06T13:40:31+01:00"
     }
   ]
 }
