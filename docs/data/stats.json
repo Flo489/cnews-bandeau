@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 36,
-    "label": "Centre-droit & Critique de l'exécutif",
+    "score": 26,
+    "label": "Centre-droit / Analyse institutionnelle",
     "right_themes_pct": 43,
     "neutral_themes_pct": 47,
     "left_themes_pct": 10,
     "methodology": "Indice calculé de manière impartiale sur 145 bandeaux distincts (279 échantillons pondérés par leur durée à l'antenne) : 43% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 47% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 36,
-    "ai_score": 35,
-    "ai_justification": "L'échantillon très restreint issu d'une tranche nocturne met en avant une analyse de la personnalité d'Emmanuel Macron à travers l'ouvrage de l'éditorialiste Catherine Nay. Le cadrage éditorial privilégie une posture critique à l'égard du chef de l'État, tandis que les bandeaux d'information en fil d'actualité conservent un traitement strictement factuel des sujets diplomatiques internationaux.",
-    "ai_parties_study": "À 02:52, la séquence se concentre exclusivement sur le pouvoir exécutif (Emmanuel Macron) via un prisme d'analyse politique et psychologique. Ni La France Insoumise (LFI), ni la Gauche, ni les autres formations d'opposition (RN/Droite) ne sont mentionnées dans ces deux bandeaux."
+    "ai_score": 15,
+    "ai_justification": "L'échantillon analysé repose principalement sur l'intervention de l'éditorialiste Catherine Nay, venue commenter la personnalité politique d'Emmanuel Macron à travers son ouvrage. Le titre du débat adopte un cadrage psychologique et critique envers le président de la République, tandis que le fil d'actualité traite de diplomatie internationale de manière factuelle.",
+    "ai_parties_study": "Dans les deux bandeaux enregistrés entre 02:52:19 et 02:52:25, La France Insoumise (LFI), Jean-Luc Mélenchon ainsi que les partis de gauche et de droite/RN ne font l'objet d'aucune mention directe. L'attention est exclusivement portée sur le chef de l'État, Emmanuel Macron, dont l'exercice du pouvoir et le profil sont interrogés via les propos et citations rapportés par l'invitée."
   },
   "themes_breakdown": [
     {
@@ -1954,9 +1954,52 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-22T02:52:43+01:00",
+  "updated_at": "2026-12-22T05:00:34+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 15,
+      "label_positionnement": "Centre-droit / Analyse institutionnelle",
+      "justification_impartiale": "L'échantillon analysé repose principalement sur l'intervention de l'éditorialiste Catherine Nay, venue commenter la personnalité politique d'Emmanuel Macron à travers son ouvrage. Le titre du débat adopte un cadrage psychologique et critique envers le président de la République, tandis que le fil d'actualité traite de diplomatie internationale de manière factuelle.",
+      "etude_lfi_et_partis": "Dans les deux bandeaux enregistrés entre 02:52:19 et 02:52:25, La France Insoumise (LFI), Jean-Luc Mélenchon ainsi que les partis de gauche et de droite/RN ne font l'objet d'aucune mention directe. L'attention est exclusivement portée sur le chef de l'État, Emmanuel Macron, dont l'exercice du pouvoir et le profil sont interrogés via les propos et citations rapportés par l'invitée.",
+      "resume_journee": "La séquence combine une analyse éditoriale centrée sur la personnalité d'Emmanuel Macron avec des dépêches de politique internationale. Les bandeaux rapportent les prises de position du président sur la mission au Liban et le vote au Congrès américain concernant les restrictions d'exportation de technologies vers la Chine.",
+      "themes_principaux": [
+        {
+          "theme": "Politique nationale / Présidence",
+          "occurrences": 2,
+          "orientation": "centre-droit",
+          "mots_cles": [
+            "Catherine Nay",
+            "Emmanuel Macron",
+            "Ce pays dont le prince est un enfant"
+          ]
+        },
+        {
+          "theme": "Diplomatie et relations internationales",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Finul",
+            "Liban",
+            "Congrès américain",
+            "Chine",
+            "puces"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Discussion critique autour de l'ouvrage de Catherine Nay sur Emmanuel Macron",
+        "Appel d'Emmanuel Macron à une nouvelle mission multinationale au Liban",
+        "Tensions commerciales sino-américaines sur les exportations de semi-conducteurs"
+      ],
+      "observation_editoriale": "Le cadrage principal privilégie une mise en récit personnalisée et critique de la figure présidentielle en plateau, contrastant avec la neutralité des brèves géopolitiques défilant en bas d'écran.",
+      "date": "2026-12-22 05:00",
+      "day_only": "2026-12-22",
+      "model_used": "gemini-3.8-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-22-00145",
+      "generated_at": "2026-12-22T05:00:34+01:00"
+    },
     {
       "score_axe_politique": 35,
       "label_positionnement": "Centre-droit & Critique de l'exécutif",
@@ -3933,60 +3976,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-12-07-00098",
       "generated_at": "2026-12-07T13:00:14+01:00"
-    },
-    {
-      "score_axe_politique": 65,
-      "label_positionnement": "Droite conservatrice & identitaire",
-      "justification_impartiale": "L'agenda éditorial privilégie des thèmes ancrés à droite comme les affaires judiciaires/sécuritaires touchant la gauche radicale et les questions religieuses ou identitaires (persécutions des chrétiens). Le cadrage des titres de débat adopte une formulation dramatisante (« l'étau se resserre ») vis-à-vis des figures politiques de La France Insoumise.",
-      "etude_lfi_et_partis": "La France Insoumise est abordée à 04:39 sous un angle défensif et judiciaire : d'abord via une citation directe de Jean-Luc Mélenchon réfutant des accusations de menaces durant la période de Noël (04:39:04), puis via un titre de débat ciblant le député Raphaël Arnault (04:39:07) suggérant une pression judiciaire accrue (« L'étau se resserre »). Les autres partis traditionnels ou le gouvernement ne sont pas explicitement cités dans cet échantillon.",
-      "resume_journee": "L'antenne alterne entre le suivi de polémiques politiques entourant des figures de la gauche insoumise et des thématiques socio-culturelles axées sur l'histoire et le christianisme. Les fil info relaient également des actualités internationales sécuritaires et géopolitiques (États-Unis, Israël/Gaza).",
-      "themes_principaux": [
-        {
-          "theme": "Affaires et polémiques LFI",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "Mélenchon",
-            "R. Arnault",
-            "l'étau se resserre",
-            "menace"
-          ]
-        },
-        {
-          "theme": "Religion et faits de société",
-          "occurrences": 1,
-          "orientation": "droite conservatrice",
-          "mots_cles": [
-            "Chrétiens",
-            "Persécutions",
-            "Prêtre",
-            "Diocèse"
-          ]
-        },
-        {
-          "theme": "International et sécurité",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "États-Unis",
-            "Israël",
-            "Hamas",
-            "Texas"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Titre de débat sur Raphaël Arnault (« L'étau se resserre ») à 04:39:07",
-        "Débat thématique sur la persécution des chrétiens avec un prêtre à 13:40:01",
-        "Citation de Jean-Luc Mélenchon réagissant aux polémiques de fin d'année à 04:39:04"
-      ],
-      "observation_editoriale": "On observe une hiérarchisation axée sur le suivi des controverses individuelles à gauche en début de matinée, combinée à l'invitation d'intervenants religieux en journée pour traiter de thématiques identitaires et spirituelles.",
-      "date": "2026-12-06 05:23",
-      "day_only": "2026-12-06",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 3,
-      "last_banner_id": "2026-12-06-00097",
-      "generated_at": "2026-12-07T05:23:59+01:00"
     }
   ]
 }
