@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 145,
-  "subject_banners_count": 124,
-  "ticker_banners_count": 134,
+  "total_unique_banners": 146,
+  "subject_banners_count": 125,
+  "ticker_banners_count": 135,
   "capture_metrics": {
-    "total_frames_checked": 389,
-    "accepted_frames": 279,
+    "total_frames_checked": 390,
+    "accepted_frames": 280,
     "rejected_ads_or_jingles": 110,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 93,
@@ -12,40 +12,40 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-22T09:30:28.000+0100",
-    "last_status": "filtered:no_cnews_logo_ad_or_jingle"
+    "last_run_at": "2026-12-22T17:07:34.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 26,
-    "label": "Centre-droit / Analyse institutionnelle",
-    "right_themes_pct": 43,
-    "neutral_themes_pct": 47,
+    "score": 40,
+    "label": "Droite libérale-conservatrice",
+    "right_themes_pct": 42,
+    "neutral_themes_pct": 48,
     "left_themes_pct": 10,
-    "methodology": "Indice calculé de manière impartiale sur 145 bandeaux distincts (279 échantillons pondérés par leur durée à l'antenne) : 43% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 47% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 146 bandeaux distincts (280 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 36,
-    "ai_score": 15,
-    "ai_justification": "L'échantillon analysé repose principalement sur l'intervention de l'éditorialiste Catherine Nay, venue commenter la personnalité politique d'Emmanuel Macron à travers son ouvrage. Le titre du débat adopte un cadrage psychologique et critique envers le président de la République, tandis que le fil d'actualité traite de diplomatie internationale de manière factuelle.",
-    "ai_parties_study": "Dans les deux bandeaux enregistrés entre 02:52:19 et 02:52:25, La France Insoumise (LFI), Jean-Luc Mélenchon ainsi que les partis de gauche et de droite/RN ne font l'objet d'aucune mention directe. L'attention est exclusivement portée sur le chef de l'État, Emmanuel Macron, dont l'exercice du pouvoir et le profil sont interrogés via les propos et citations rapportés par l'invitée."
+    "ai_score": 45,
+    "ai_justification": "Le cadrage éditorial privilégie une lecture critique de la posture présidentielle, qualifiée d'infantile, tout en traitant des enjeux de souveraineté internationale et de sécurité économique. L'agenda-setting se concentre sur les institutions et la géopolitique, délaissant les thématiques sociales au profit d'une analyse centrée sur l'autorité et la stabilité.",
+    "ai_parties_study": "La France Insoumise et la gauche ne sont pas mentionnées dans ces bandeaux. Le traitement se focalise sur l'exécutif (Emmanuel Macron), critiqué via une citation personnelle, et sur des enjeux de politique étrangère (USA, Chine, Ukraine). Le ton est analytique et factuel, sans intervention directe des partis politiques."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 25.8,
+      "weighted_share_pct": 25.7,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 35,
-      "weighted_share_pct": 22.2,
+      "weighted_share_pct": 22.1,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 36,
-      "weighted_share_pct": 16.5,
+      "weighted_share_pct": 16.4,
       "color": "#64748b",
       "orientation": "neutre"
     },
@@ -65,8 +65,8 @@
     },
     {
       "theme": "International & Géopolitique",
-      "unique_banners": 19,
-      "weighted_share_pct": 8.2,
+      "unique_banners": 20,
+      "weighted_share_pct": 8.6,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -1755,7 +1755,7 @@
     },
     {
       "hour": "17h",
-      "count": 4
+      "count": 5
     },
     {
       "hour": "18h",
@@ -1901,7 +1901,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 2
+      "count": 3
     }
   ],
   "top_keywords": [
@@ -1954,9 +1954,61 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-22T09:30:33+01:00",
+  "updated_at": "2026-12-22T17:07:55+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 45,
+      "label_positionnement": "Droite libérale-conservatrice",
+      "justification_impartiale": "Le cadrage éditorial privilégie une lecture critique de la posture présidentielle, qualifiée d'infantile, tout en traitant des enjeux de souveraineté internationale et de sécurité économique. L'agenda-setting se concentre sur les institutions et la géopolitique, délaissant les thématiques sociales au profit d'une analyse centrée sur l'autorité et la stabilité.",
+      "etude_lfi_et_partis": "La France Insoumise et la gauche ne sont pas mentionnées dans ces bandeaux. Le traitement se focalise sur l'exécutif (Emmanuel Macron), critiqué via une citation personnelle, et sur des enjeux de politique étrangère (USA, Chine, Ukraine). Le ton est analytique et factuel, sans intervention directe des partis politiques.",
+      "resume_journee": "La séquence se concentre sur la critique de la communication présidentielle, les tensions géopolitiques internationales et les enjeux de cybersécurité financière. L'actualité est dominée par les relations diplomatiques et les risques de déstabilisation globale.",
+      "themes_principaux": [
+        {
+          "theme": "Politique intérieure",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "Macron",
+            "critique",
+            "posture"
+          ]
+        },
+        {
+          "theme": "Géopolitique",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Finul",
+            "Chine",
+            "Ukraine",
+            "Trump"
+          ]
+        },
+        {
+          "theme": "Sécurité et économie",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "cyberattaques",
+            "BCE",
+            "vigilance"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Critique de la posture présidentielle qualifiée d'enfantine par Catherine Nay",
+        "Tensions commerciales sino-américaines sur les technologies",
+        "Appel à la vigilance de la BCE face aux cyberattaques"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information privilégie une approche centrée sur la personnalité du chef de l'État et les risques systémiques internationaux, reflétant une ligne éditoriale axée sur la critique du pouvoir et la sécurité globale.",
+      "date": "2026-12-22 17:07",
+      "day_only": "2026-12-22",
+      "model_used": "gemini-3.1-flash-lite",
+      "banners_analyzed": 3,
+      "last_banner_id": "2026-12-22-00146",
+      "generated_at": "2026-12-22T17:07:55+01:00"
+    },
     {
       "score_axe_politique": 15,
       "label_positionnement": "Centre-droit / Analyse institutionnelle",
@@ -3945,37 +3997,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-12-08-00100",
       "generated_at": "2026-12-08T02:51:59+01:00"
-    },
-    {
-      "score_axe_politique": 15,
-      "label_positionnement": "Centre-droit / Factuel",
-      "justification_impartiale": "L'unique bandeau analysé concerne une déclaration factuelle sur la stratégie interne de la droite et du centre en vue de la présidentielle. Le cadrage est informatif et descriptif, sans surenchère lexicale ni parti pris idéologique apparent sur cet extrait très court.",
-      "etude_lfi_et_partis": "À 12:59:58, le bandeau aborde la droite, le centre et le camp présidentiel via la déclaration de Gabriel Attal. La France Insoumise (LFI) et les autres forces de gauche ne sont pas mentionnées dans cette capture unique. Le ton employé est purement factuel.",
-      "resume_journee": "La séquence capturée traite de l'actualité politique institutionnelle et des alliances pour la prochaine élection présidentielle. Elle met en avant les constats de Gabriel Attal quant aux blocages d'une primaire à droite et au centre.",
-      "themes_principaux": [
-        {
-          "theme": "Vie politique & Élection présidentielle",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "PRÉSIDENTIELLE",
-            "G. Attal",
-            "primaire",
-            "droite",
-            "centre"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Constat de Gabriel Attal sur l'impasse de la primaire à droite et au centre"
-      ],
-      "observation_editoriale": "Échantillon composé d'un unique bandeau fil info à caractère strictement évènementiel et politique, ne permettant pas de caractériser une ligne éditoriale globale sur la tranche.",
-      "date": "2026-12-07 13:00",
-      "day_only": "2026-12-07",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-12-07-00098",
-      "generated_at": "2026-12-07T13:00:14+01:00"
     }
   ]
 }

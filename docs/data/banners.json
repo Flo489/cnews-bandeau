@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-22-00146",
+    "date_local": "2026-12-22",
+    "first_seen": "2026-12-22T17:07:34+01:00",
+    "last_seen": "2026-12-22T17:07:34+01:00",
+    "sample_count": 1,
+    "ticker_text": "GUERRE EN UKRAINE V. Zelensky dit avoir discuté avec D. Trump, à la veille d'un cessez-le-feu à l'occasion des fêtes de fin d'année.",
+    "subject_surtitre": "LOUIS DE RAGUENEL JOURNALISTE EUROPE 1",
+    "subject_title": "CYBERATTAQUES : LA BCE APPELLE A LA VIGILANCE",
+    "show_name": "PUNCHLINE",
+    "source_id": "x3b68jn",
+    "primary_theme": "International & Géopolitique",
+    "orientation": "neutre",
+    "axis_score": 5,
+    "parties": []
+  },
+  {
     "id": "2026-12-22-00145",
     "date_local": "2026-12-22",
     "first_seen": "2026-12-22T02:52:25+01:00",
