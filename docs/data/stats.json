@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 146,
-  "subject_banners_count": 125,
-  "ticker_banners_count": 135,
+  "total_unique_banners": 148,
+  "subject_banners_count": 127,
+  "ticker_banners_count": 137,
   "capture_metrics": {
-    "total_frames_checked": 393,
-    "accepted_frames": 280,
+    "total_frames_checked": 396,
+    "accepted_frames": 283,
     "rejected_ads_or_jingles": 113,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 96,
@@ -12,68 +12,68 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-22T22:28:28.000+0100",
-    "last_status": "filtered:no_cnews_logo_ad_or_jingle"
+    "last_run_at": "2026-12-23T02:41:55.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 40,
-    "label": "Droite libérale-conservatrice",
+    "score": 46,
+    "label": "Droite",
     "right_themes_pct": 42,
     "neutral_themes_pct": 48,
     "left_themes_pct": 10,
-    "methodology": "Indice calculé de manière impartiale sur 146 bandeaux distincts (280 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 148 bandeaux distincts (283 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 36,
-    "ai_score": 45,
-    "ai_justification": "Le cadrage éditorial privilégie une lecture critique de la posture présidentielle, qualifiée d'infantile, tout en traitant des enjeux de souveraineté internationale et de sécurité économique. L'agenda-setting se concentre sur les institutions et la géopolitique, délaissant les thématiques sociales au profit d'une analyse centrée sur l'autorité et la stabilité.",
-    "ai_parties_study": "La France Insoumise et la gauche ne sont pas mentionnées dans ces bandeaux. Le traitement se focalise sur l'exécutif (Emmanuel Macron), critiqué via une citation personnelle, et sur des enjeux de politique étrangère (USA, Chine, Ukraine). Le ton est analytique et factuel, sans intervention directe des partis politiques."
+    "ai_score": 55,
+    "ai_justification": "Le positionnement reflète une focalisation sur les questions internationales et la gestion financière publique (dette record), tout en mettant en avant les tensions et recompositions à gauche liées aux alliances avec LFI.",
+    "ai_parties_study": "À 02:41:52, mention de La France Insoumise (LFI) à travers le départ d'A. Kessaci des Écologistes motivé par le rejet de l'alliance avec LFI, mettant en lumière les divisions de la gauche sur un ton factuel mais orienté vers la critique de cette union."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 25.7,
+      "weighted_share_pct": 25.4,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
-      "unique_banners": 35,
-      "weighted_share_pct": 22.1,
+      "unique_banners": 36,
+      "weighted_share_pct": 22.6,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 36,
-      "weighted_share_pct": 16.4,
+      "weighted_share_pct": 16.3,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 28,
-      "weighted_share_pct": 12.9,
+      "weighted_share_pct": 12.7,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 10.4,
+      "weighted_share_pct": 10.2,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 20,
-      "weighted_share_pct": 8.6,
+      "weighted_share_pct": 8.5,
       "color": "#475569",
       "orientation": "neutre"
     },
     {
       "theme": "Économie, Fiscalité & Carburants",
-      "unique_banners": 6,
-      "weighted_share_pct": 3.9,
+      "unique_banners": 7,
+      "weighted_share_pct": 4.2,
       "color": "#d97706",
       "orientation": "droite"
     }
@@ -84,12 +84,13 @@
       "party_name": "La France Insoumise (LFI)",
       "party_short": "LFI (France Insoumise)",
       "color": "#c2410c",
-      "total_mentions": 11,
-      "weighted_occurrences": 15,
+      "total_mentions": 12,
+      "weighted_occurrences": 17,
       "critique_count": 4,
-      "neutre_count": 7,
+      "neutre_count": 8,
       "tribune_count": 0,
       "active_hours": [
+        "02h (1)",
         "03h (1)",
         "04h (1)",
         "05h (1)",
@@ -168,6 +169,13 @@
           "stance": "Critique / Polémique",
           "excerpt": "PROJET D'ATTENTAT La France insoumise accuse le ministre de l'Intérieur, Laurent Nuñez, de «minimiser» les menaces la concernant.",
           "reason": "Citation ironique ou angle critique sur la candidature / les prises de position de LFI."
+        },
+        {
+          "time": "02:41",
+          "hour": "02h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "POUIAUE A. Kessaci annonce rejoindre Raphaël Glucksmann, juste après avoir quitté Les Écologistes en raison de l'alliance avec LFI.",
+          "reason": "Mention factuelle dans le fil d'information ou le titre."
         }
       ]
     },
@@ -176,12 +184,13 @@
       "party_name": "Gauche (PS, Écologistes, PCF & Mouvements)",
       "party_short": "Gauche / PS / Écolos",
       "color": "#e11d48",
-      "total_mentions": 7,
-      "weighted_occurrences": 27,
+      "total_mentions": 8,
+      "weighted_occurrences": 29,
       "critique_count": 5,
-      "neutre_count": 2,
+      "neutre_count": 3,
       "tribune_count": 0,
       "active_hours": [
+        "02h (1)",
         "03h (1)",
         "19h (3)",
         "20h (2)",
@@ -221,6 +230,13 @@
           "hour": "03h",
           "stance": "Neutre / Factuel",
           "excerpt": "PRESIDENTIETLE Y. Jadot annonce quitter Les Ecologistes après la main tendue de Marine Tondelier à Jean-Luc Mélenchon.",
+          "reason": "Mention factuelle dans le fil d'information ou le titre."
+        },
+        {
+          "time": "02:41",
+          "hour": "02h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "POUIAUE A. Kessaci annonce rejoindre Raphaël Glucksmann, juste après avoir quitté Les Écologistes en raison de l'alliance avec LFI.",
           "reason": "Mention factuelle dans le fil d'information ou le titre."
         }
       ]
@@ -669,8 +685,8 @@
     },
     {
       "hour": "02h",
-      "LFI": 0,
-      "GAUCHE": 0,
+      "LFI": 1,
+      "GAUCHE": 1,
       "GOUV": 6,
       "LR": 0,
       "RN_DROITE_ID": 0,
@@ -1682,6 +1698,24 @@
       "stance": "Neutre / Factuel",
       "excerpt": "CATHERINE NAY AUTEUR DE \"CE PAYS DONT LE PRINCE EST UN ENFANT\" (PLON) — \"MOI JE SUIS TOUJOURS UN ENFANT\" (E. MACRON)",
       "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "02:41",
+      "hour": "02h",
+      "party_id": "LFI",
+      "party_short": "LFI (France Insoumise)",
+      "stance": "Neutre / Factuel",
+      "excerpt": "POUIAUE A. Kessaci annonce rejoindre Raphaël Glucksmann, juste après avoir quitté Les Écologistes en raison de l'alliance avec LFI.",
+      "reason": "Mention factuelle dans le fil d'information ou le titre."
+    },
+    {
+      "time": "02:41",
+      "hour": "02h",
+      "party_id": "GAUCHE",
+      "party_short": "Gauche / PS / Écolos",
+      "stance": "Neutre / Factuel",
+      "excerpt": "POUIAUE A. Kessaci annonce rejoindre Raphaël Glucksmann, juste après avoir quitté Les Écologistes en raison de l'alliance avec LFI.",
+      "reason": "Mention factuelle dans le fil d'information ou le titre."
     }
   ],
   "hourly_distribution": [
@@ -1695,7 +1729,7 @@
     },
     {
       "hour": "02h",
-      "count": 11
+      "count": 13
     },
     {
       "hour": "03h",
@@ -1783,10 +1817,6 @@
     }
   ],
   "daily_counts": [
-    {
-      "date": "2026-11-23",
-      "count": 1
-    },
     {
       "date": "2026-11-24",
       "count": 2
@@ -1902,6 +1932,10 @@
     {
       "date": "2026-12-22",
       "count": 3
+    },
+    {
+      "date": "2026-12-23",
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1930,6 +1964,10 @@
       "count": 11
     },
     {
+      "keyword": "trump",
+      "count": 11
+    },
+    {
       "keyword": "racisme",
       "count": 10
     },
@@ -1948,15 +1986,62 @@
     {
       "keyword": "saint",
       "count": 10
-    },
-    {
-      "keyword": "nicolas",
-      "count": 10
     }
   ],
-  "updated_at": "2026-12-22T22:28:34+01:00",
+  "updated_at": "2026-12-23T02:42:07+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 55,
+      "label_positionnement": "Droite",
+      "justification_impartiale": "Le positionnement reflète une focalisation sur les questions internationales et la gestion financière publique (dette record), tout en mettant en avant les tensions et recompositions à gauche liées aux alliances avec LFI.",
+      "etude_lfi_et_partis": "À 02:41:52, mention de La France Insoumise (LFI) à travers le départ d'A. Kessaci des Écologistes motivé par le rejet de l'alliance avec LFI, mettant en lumière les divisions de la gauche sur un ton factuel mais orienté vers la critique de cette union.",
+      "resume_journee": "L'antenne aborde la visite diplomatique de G. Eisenkot chez D. Trump, la question de la dette publique avec un emprunt record prévu pour 2027, ainsi que les recompositions politiques à gauche autour de Raphaël Glucksmann et LFI.",
+      "themes_principaux": [
+        {
+          "theme": "Économie et Finances publiques",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "dette",
+            "emprunt",
+            "Agence France Trésor"
+          ]
+        },
+        {
+          "theme": "Politique nationale et partis",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "alliance",
+            "LFI",
+            "Glucksmann",
+            "Écologistes"
+          ]
+        },
+        {
+          "theme": "Géopolitique",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "Trump",
+            "visite",
+            "Eisenkot"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "La France empruntera 340 milliards d'euros en 2027, un nouveau record selon l'Agence France Trésor.",
+        "A. Kessaci quitte Les Écologistes pour rejoindre Raphaël Glucksmann en raison de l'alliance avec LFI."
+      ],
+      "observation_editoriale": "La hiérarchie de l'information combine des sujets régaliens et économiques lourds avec des actualités de stratégie politique interne à la gauche, illustrant une mise en avant des fractures de l'opposition.",
+      "date": "2026-12-23 02:42",
+      "day_only": "2026-12-23",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-23-00148",
+      "generated_at": "2026-12-23T02:42:07+01:00"
+    },
     {
       "score_axe_politique": 45,
       "label_positionnement": "Droite libérale-conservatrice",
@@ -3957,46 +4042,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-12-08-00100",
       "generated_at": "2026-12-08T09:23:45+01:00"
-    },
-    {
-      "score_axe_politique": 10,
-      "label_positionnement": "Neutre / Information factuelle",
-      "justification_impartiale": "L'échantillon très court (deux bandeaux 'fil info' nocturnes) présente un traitement strictement descriptif et factuel de l'actualité. La présence d'un sujet de fait divers/justice (décès d'un tueur en série) et d'un sujet social/gouvernemental (repas étudiants à 1 euro) équilibre l'agenda sans cadrage idéologique ou polémique décelable.",
-      "etude_lfi_et_partis": "Aucune mention ni critique de La France Insoumise (LFI), de Jean-Luc Mélenchon ou de la Gauche n'est présente dans cet extrait. Le Gouvernement est mentionné de façon neutre à 02:51:49 à travers l'annonce factuelle du ministre de l'Enseignement supérieur P. Baptiste concernant une mesure sociale.",
-      "resume_journee": "L'actualité dans cet extrait de fil info est marquée par le décès du tueur en série Francis Heaulme en détention et par l'annonce gouvernementale d'une hausse des repas universitaires à 1 euro pour 2027.",
-      "themes_principaux": [
-        {
-          "theme": "Justice / Faits divers",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "tueur en série",
-            "Francis Heaulme",
-            "détention"
-          ]
-        },
-        {
-          "theme": "Social / Éducation",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "universités",
-            "ministre",
-            "repas à 1 euro"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Mort en détention du tueur en série Francis Heaulme à 67 ans (02:51:43)",
-        "Annonce par le ministre P. Baptiste de 15 millions de repas universitaires à 1€ supplémentaires d'ici 2027 (02:51:49)"
-      ],
-      "observation_editoriale": "L'échantillon nocturne analysé se compose exclusivement de dépêches d'actualité en continu ('Fil info'), caractérisées par un ton purement informatif sans débat ni plateau d'intervenants.",
-      "date": "2026-12-08 02:51",
-      "day_only": "2026-12-08",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-12-08-00100",
-      "generated_at": "2026-12-08T02:51:59+01:00"
     }
   ]
 }
