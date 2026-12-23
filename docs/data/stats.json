@@ -24,8 +24,8 @@
     "methodology": "Indice calculé de manière impartiale sur 148 bandeaux distincts (283 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 36,
     "ai_score": 55,
-    "ai_justification": "Le positionnement reflète une focalisation sur les questions internationales et la gestion financière publique (dette record), tout en mettant en avant les tensions et recompositions à gauche liées aux alliances avec LFI.",
-    "ai_parties_study": "À 02:41:52, mention de La France Insoumise (LFI) à travers le départ d'A. Kessaci des Écologistes motivé par le rejet de l'alliance avec LFI, mettant en lumière les divisions de la gauche sur un ton factuel mais orienté vers la critique de cette union."
+    "ai_justification": "Le positionnement reflète l'actualité institutionnelle et internationale traitée à travers le prisme de la dette publique et de la géopolitique. Les choix de sujets, bien que factuels, s'inscrivent dans une ligne éditoriale axée sur les grands équilibres financiers et les recompositions à gauche.",
+    "ai_parties_study": "À 02:41:52, le fil info mentionne le départ d'Amine Kessaci des Écologistes et son ralliement à Raphaël Glucksmann, motivé par un désaccord avec l'alliance conclue avec La France Insoumise (LFI). Cette mention met en lumière les tensions internes au sein de la gauche et les fractures stratégiques liées à LFI."
   },
   "themes_breakdown": [
     {
@@ -1988,9 +1988,60 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-23T02:42:07+01:00",
+  "updated_at": "2026-12-23T04:28:06+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 55,
+      "label_positionnement": "Droite",
+      "justification_impartiale": "Le positionnement reflète l'actualité institutionnelle et internationale traitée à travers le prisme de la dette publique et de la géopolitique. Les choix de sujets, bien que factuels, s'inscrivent dans une ligne éditoriale axée sur les grands équilibres financiers et les recompositions à gauche.",
+      "etude_lfi_et_partis": "À 02:41:52, le fil info mentionne le départ d'Amine Kessaci des Écologistes et son ralliement à Raphaël Glucksmann, motivé par un désaccord avec l'alliance conclue avec La France Insoumise (LFI). Cette mention met en lumière les tensions internes au sein de la gauche et les fractures stratégiques liées à LFI.",
+      "resume_journee": "L'antenne aborde des sujets économiques et politiques nationaux et internationaux, notamment le niveau record de la dette publique prévu pour 2027 et les mouvements au sein de la classe politique de gauche. La visite de G. Eisenkot chez Donald Trump est également mise en avant dans le cadre de la politique internationale.",
+      "themes_principaux": [
+        {
+          "theme": "Économie et Finances publiques",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "dette publique",
+            "emprunt",
+            "Agence France Trésor"
+          ]
+        },
+        {
+          "theme": "Politique nationale et recomposition à gauche",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "Les Écologistes",
+            "LFI",
+            "Raphaël Glucksmann",
+            "alliance"
+          ]
+        },
+        {
+          "theme": "Géopolitique internationale",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "Donald Trump",
+            "visite",
+            "international"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "La France empruntera 340 milliards d'euros en 2027, un nouveau record selon l'Agence France Trésor.",
+        "Amine Kessaci quitte Les Écologistes en raison de l'alliance avec LFI et rejoint Raphaël Glucksmann."
+      ],
+      "observation_editoriale": "La hiérarchie de l'information combine des indicateurs macro-économiques majeurs et des faits d'actualité politique interne, illustrant les divisions de la gauche tout en informant sur les perspectives financières de l'État.",
+      "date": "2026-12-23 04:28",
+      "day_only": "2026-12-23",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-23-00148",
+      "generated_at": "2026-12-23T04:28:06+01:00"
+    },
     {
       "score_axe_politique": 55,
       "label_positionnement": "Droite",
@@ -4002,46 +4053,6 @@
       "banners_analyzed": 3,
       "last_banner_id": "2026-12-08-00101",
       "generated_at": "2026-12-08T13:49:43+01:00"
-    },
-    {
-      "score_axe_politique": 0,
-      "label_positionnement": "Neutre / Factuel",
-      "justification_impartiale": "Les deux bandeaux analysés relèvent de la brève d'actualité factuelle sans cadrage idéologique ou partisan visible. L'un traite d'un fait divers judiciaire (décès de Francis Heaulme) et l'autre d'une mesure sociale gouvernementale (repas étudiants à 1 euro), garantissant une neutralité de traitement.",
-      "etude_lfi_et_partis": "La France Insoumise (LFI), Jean-Luc Mélenchon et les partis d'opposition ne sont pas mentionnés dans ces séquences. Le gouvernement est abordé de manière factuelle et institutionnelle à 02:51:49 à travers l'annonce du ministre de l'Enseignement supérieur P. Baptiste.",
-      "resume_journee": "L'antenne relaye dans son fil info l'annonce du décès du tueur en série Francis Heaulme en détention à 67 ans. Sur le plan des politiques publiques, l'accent est mis sur la reconduction et l'extension du dispositif des repas à 1 euro pour les étudiants d'ici 2027.",
-      "themes_principaux": [
-        {
-          "theme": "Justice / Faits divers",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "tueur en série",
-            "Francis Heaulme",
-            "détention"
-          ]
-        },
-        {
-          "theme": "Social / Enseignement supérieur",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "ministre",
-            "repas à 1 euro",
-            "université"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Mort en détention du tueur en série Francis Heaulme à 67 ans",
-        "Annonce de 15 millions de repas à 1 euro supplémentaires pour les étudiants en 2027"
-      ],
-      "observation_editoriale": "Sur cette très courte séquence du fil info, la hiérarchie de l'information respecte une stricte neutralité d'agence de presse, combinant faits divers d'intérêt national et annonces gouvernementales à portée sociale.",
-      "date": "2026-12-08 09:23",
-      "day_only": "2026-12-08",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-12-08-00100",
-      "generated_at": "2026-12-08T09:23:45+01:00"
     }
   ]
 }
