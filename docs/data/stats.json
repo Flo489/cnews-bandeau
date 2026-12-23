@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 148,
+  "total_unique_banners": 149,
   "subject_banners_count": 127,
-  "ticker_banners_count": 137,
+  "ticker_banners_count": 138,
   "capture_metrics": {
-    "total_frames_checked": 399,
-    "accepted_frames": 283,
+    "total_frames_checked": 401,
+    "accepted_frames": 285,
     "rejected_ads_or_jingles": 116,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 99,
@@ -12,47 +12,47 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-23T08:55:16.000+0100",
-    "last_status": "filtered:no_cnews_logo_ad_or_jingle"
+    "last_run_at": "2026-12-23T16:40:04.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 46,
-    "label": "Droite",
+    "score": 35,
+    "label": "Centre-droit / Cadrage d'actualité avec focus critique sur la gauche",
     "right_themes_pct": 42,
     "neutral_themes_pct": 48,
     "left_themes_pct": 10,
-    "methodology": "Indice calculé de manière impartiale sur 148 bandeaux distincts (283 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
-    "deterministic_score": 36,
-    "ai_score": 55,
-    "ai_justification": "Le positionnement reflète l'actualité institutionnelle et internationale traitée à travers le prisme de la dette publique et de la géopolitique. Les choix de sujets, bien que factuels, s'inscrivent dans une ligne éditoriale axée sur les grands équilibres financiers et les recompositions à gauche.",
-    "ai_parties_study": "À 02:41:52, le fil info mentionne le départ d'Amine Kessaci des Écologistes et son ralliement à Raphaël Glucksmann, motivé par un désaccord avec l'alliance conclue avec La France Insoumise (LFI). Cette mention met en lumière les tensions internes au sein de la gauche et les fractures stratégiques liées à LFI."
+    "methodology": "Indice calculé de manière impartiale sur 149 bandeaux distincts (285 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "deterministic_score": 35,
+    "ai_score": 35,
+    "ai_justification": "La sélection d'actualité alterne entre faits géopolitiques internationaux factuels et thématiques chères au centre-droit, comme la dénonciation de la dette publique record et le soulignement des dissensions internes à la gauche face à La France Insoumise. L'agenda favorise des sujets mettant en valeur les fragilités budgétaires du gouvernement et les tensions partisanes de l'opposition de gauche.",
+    "ai_parties_study": "À 02:41:52, La France Insoumise (LFI) est évoquée sous un angle défavorable à travers l'annonce de la démission d'Amine Kessaci des Écologistes, justifiée par son refus de l'alliance avec LFI. Le Gouvernement est quant à lui sous tension implicite à 02:41:49 via le chiffre record de la dette publique (340 milliards d'euros). Raphaël Glucksmann et Les Écologistes sont mentionnés factuellement dans le cadre des recompositions de la gauche non-insoumise."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 25.4,
+      "weighted_share_pct": 25.3,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 36,
-      "weighted_share_pct": 22.6,
+      "weighted_share_pct": 22.5,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 36,
-      "weighted_share_pct": 16.3,
+      "weighted_share_pct": 16.1,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 28,
-      "weighted_share_pct": 12.7,
+      "weighted_share_pct": 12.6,
       "color": "#dc2626",
       "orientation": "droite"
     },
@@ -65,8 +65,8 @@
     },
     {
       "theme": "International & Géopolitique",
-      "unique_banners": 20,
-      "weighted_share_pct": 8.5,
+      "unique_banners": 21,
+      "weighted_share_pct": 9.1,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -1785,7 +1785,7 @@
     },
     {
       "hour": "16h",
-      "count": 6
+      "count": 7
     },
     {
       "hour": "17h",
@@ -1935,7 +1935,7 @@
     },
     {
       "date": "2026-12-23",
-      "count": 2
+      "count": 3
     }
   ],
   "top_keywords": [
@@ -1988,9 +1988,62 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-23T08:55:20+01:00",
+  "updated_at": "2026-12-23T16:40:16+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 35,
+      "label_positionnement": "Centre-droit / Cadrage d'actualité avec focus critique sur la gauche",
+      "justification_impartiale": "La sélection d'actualité alterne entre faits géopolitiques internationaux factuels et thématiques chères au centre-droit, comme la dénonciation de la dette publique record et le soulignement des dissensions internes à la gauche face à La France Insoumise. L'agenda favorise des sujets mettant en valeur les fragilités budgétaires du gouvernement et les tensions partisanes de l'opposition de gauche.",
+      "etude_lfi_et_partis": "À 02:41:52, La France Insoumise (LFI) est évoquée sous un angle défavorable à travers l'annonce de la démission d'Amine Kessaci des Écologistes, justifiée par son refus de l'alliance avec LFI. Le Gouvernement est quant à lui sous tension implicite à 02:41:49 via le chiffre record de la dette publique (340 milliards d'euros). Raphaël Glucksmann et Les Écologistes sont mentionnés factuellement dans le cadre des recompositions de la gauche non-insoumise.",
+      "resume_journee": "L'antenne s'articule autour des tensions géopolitiques internationales (relations USA/Israël et incident aérien russo-finlandais) ainsi que des sujets d'actualité nationale marquant le débat politique et économique. Les annonces budgétaires majeures et les mouvements au sein de la gauche constituent les axes majeurs du fil d'information.",
+      "themes_principaux": [
+        {
+          "theme": "Géopolitique et défense internationale",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Eisenkot",
+            "Trump",
+            "Finlande",
+            "Russie"
+          ]
+        },
+        {
+          "theme": "Économie et finances publiques",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "dette publique",
+            "340 milliards",
+            "record",
+            "emprunt"
+          ]
+        },
+        {
+          "theme": "Vie politique et recomposition de la gauche",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "Kessaci",
+            "Glucksmann",
+            "LFI",
+            "Écologistes"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Dette publique : la France prévoit d'emprunter 340 milliards d'euros en 2027, un niveau record d'après l'Agence France Trésor.",
+        "Défection au sein des Écologistes : Amine Kessaci rejoint Raphaël Glucksmann par rejet de l'alliance avec LFI."
+      ],
+      "observation_editoriale": "Le fil d'information combine dépêches factuelles d'agences officielles (Agence France Trésor, armée finlandaise) et mise en exergue de fractures au sein de la gauche, structurant une hiérarchie de l'information orientée sur les fragilités économiques et politiques nationales.",
+      "date": "2026-12-23 16:40",
+      "day_only": "2026-12-23",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 3,
+      "last_banner_id": "2026-12-23-00149",
+      "generated_at": "2026-12-23T16:40:16+01:00"
+    },
     {
       "score_axe_politique": 55,
       "label_positionnement": "Droite",
@@ -4005,54 +4058,6 @@
       "banners_analyzed": 3,
       "last_banner_id": "2026-12-08-00101",
       "generated_at": "2026-12-09T08:47:11+01:00"
-    },
-    {
-      "score_axe_politique": 45,
-      "label_positionnement": "Droite libérale-conservatrice",
-      "justification_impartiale": "Le positionnement est déterminé par une sélection de sujets mêlant faits divers criminels, gestion gouvernementale et actualité politique internationale marquée par la montée des droites radicales. L'agenda-setting privilégie une information factuelle sur les institutions et la sécurité, sans recours explicite à un vocabulaire militant dans ces bandeaux spécifiques.",
-      "etude_lfi_et_partis": "LFI et la gauche ne sont pas mentionnés dans ces bandeaux. Le gouvernement est cité de manière neutre via une mesure sociale (13:49:25). L'élection d'un candidat de l'AfD en Allemagne est traitée comme une information factuelle internationale, sans commentaire éditorial explicite dans le texte du bandeau.",
-      "resume_journee": "La séquence se concentre sur trois piliers : le décès d'une figure criminelle historique, une annonce budgétaire gouvernementale concernant la précarité étudiante et une percée électorale de la droite radicale en Allemagne.",
-      "themes_principaux": [
-        {
-          "theme": "Faits divers",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Francis Heaulme",
-            "décès"
-          ]
-        },
-        {
-          "theme": "Politique gouvernementale",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "P. Baptiste",
-            "repas à 1 euro"
-          ]
-        },
-        {
-          "theme": "Politique internationale",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "Allemagne",
-            "AFD",
-            "élection"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Décès de Francis Heaulme",
-        "Élection d'un cadre de l'AfD en Saxe-Anhalt"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information suit un format de fil d'actualité classique, alternant entre des sujets de société, des annonces ministérielles et des développements politiques européens, sans hiérarchisation émotionnelle apparente dans ces extraits.",
-      "date": "2026-12-08 13:49",
-      "day_only": "2026-12-08",
-      "model_used": "gemini-3.1-flash-lite",
-      "banners_analyzed": 3,
-      "last_banner_id": "2026-12-08-00101",
-      "generated_at": "2026-12-08T13:49:43+01:00"
     }
   ]
 }
