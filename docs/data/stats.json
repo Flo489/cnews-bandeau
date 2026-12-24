@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 150,
-  "subject_banners_count": 128,
-  "ticker_banners_count": 139,
+  "total_unique_banners": 151,
+  "subject_banners_count": 129,
+  "ticker_banners_count": 140,
   "capture_metrics": {
-    "total_frames_checked": 405,
-    "accepted_frames": 286,
+    "total_frames_checked": 406,
+    "accepted_frames": 287,
     "rejected_ads_or_jingles": 119,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 102,
@@ -12,47 +12,47 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-24T02:19:25.000+0100",
+    "last_run_at": "2026-12-24T08:36:40.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 28,
-    "label": "Centre-droit / Neutre à orientation culturelle",
+    "score": 45,
+    "label": "Droite conservatrice",
     "right_themes_pct": 42,
     "neutral_themes_pct": 48,
     "left_themes_pct": 10,
-    "methodology": "Indice calculé de manière impartiale sur 150 bandeaux distincts (286 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 151 bandeaux distincts (287 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 35,
-    "ai_score": 20,
-    "ai_justification": "L'unique bandeau disponible se concentre sur un hommage culturel à l'acteur Clint Eastwood et un point factuel sur la guerre en Ukraine, ce qui ne reflète pas une orientation politique marquée à cet instant précis de la nuit.",
-    "ai_parties_study": "Aucune mention de La France Insoumise (LFI), de la gauche, du gouvernement ou de la droite n'est recensée dans le flux analysé à cette heure (02:19), maintenant une neutralité par omission."
+    "ai_score": 55,
+    "ai_justification": "Le corpus présente un mélange d'actualité culturelle neutre et d'actualité internationale factuelle, tempéré par un débat sociétal à fort cadrage identitaire et sécuritaire ('racisme anti-blancs' à propos du drame de Crépol). La mise en avant de cette thématique avec l'invitation d'un avocat de l'association des victimes reflète une orientation éditoriale marquée à droite.",
+    "ai_parties_study": "Aucune mention directe ou explicite de La France Insoumise (LFI), du Gouvernement ou des autres formations politiques n'est relevée sur ces bandeaux. Le sujet de 08:36 sur Crépol et le 'racisme anti-blancs' constitue néanmoins un thème d'affrontement politique classique entre la droite/extrême droite et la gauche."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 25.2,
+      "weighted_share_pct": 25.1,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 36,
-      "weighted_share_pct": 22.4,
+      "weighted_share_pct": 22.3,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 36,
-      "weighted_share_pct": 16.1,
+      "weighted_share_pct": 16.0,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 28,
-      "weighted_share_pct": 12.6,
+      "weighted_share_pct": 12.5,
       "color": "#dc2626",
       "orientation": "droite"
     },
@@ -65,8 +65,8 @@
     },
     {
       "theme": "International & Géopolitique",
-      "unique_banners": 22,
-      "weighted_share_pct": 9.4,
+      "unique_banners": 23,
+      "weighted_share_pct": 9.8,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -1753,7 +1753,7 @@
     },
     {
       "hour": "08h",
-      "count": 8
+      "count": 9
     },
     {
       "hour": "09h",
@@ -1935,7 +1935,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 1
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1944,11 +1944,11 @@
       "count": 18
     },
     {
-      "keyword": "droite",
-      "count": 15
+      "keyword": "noél",
+      "count": 16
     },
     {
-      "keyword": "noél",
+      "keyword": "droite",
       "count": 15
     },
     {
@@ -1956,7 +1956,15 @@
       "count": 14
     },
     {
+      "keyword": "racisme",
+      "count": 12
+    },
+    {
       "keyword": "extrême",
+      "count": 12
+    },
+    {
+      "keyword": "trump",
       "count": 12
     },
     {
@@ -1964,12 +1972,8 @@
       "count": 11
     },
     {
-      "keyword": "trump",
+      "keyword": "ukraine",
       "count": 11
-    },
-    {
-      "keyword": "racisme",
-      "count": 10
     },
     {
       "keyword": "antiblanc",
@@ -1982,15 +1986,62 @@
     {
       "keyword": "relique",
       "count": 10
-    },
-    {
-      "keyword": "saint",
-      "count": 10
     }
   ],
-  "updated_at": "2026-12-24T04:33:09+01:00",
+  "updated_at": "2026-12-24T08:36:55+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 55,
+      "label_positionnement": "Droite conservatrice",
+      "justification_impartiale": "Le corpus présente un mélange d'actualité culturelle neutre et d'actualité internationale factuelle, tempéré par un débat sociétal à fort cadrage identitaire et sécuritaire ('racisme anti-blancs' à propos du drame de Crépol). La mise en avant de cette thématique avec l'invitation d'un avocat de l'association des victimes reflète une orientation éditoriale marquée à droite.",
+      "etude_lfi_et_partis": "Aucune mention directe ou explicite de La France Insoumise (LFI), du Gouvernement ou des autres formations politiques n'est relevée sur ces bandeaux. Le sujet de 08:36 sur Crépol et le 'racisme anti-blancs' constitue néanmoins un thème d'affrontement politique classique entre la droite/extrême droite et la gauche.",
+      "resume_journee": "Les séquences analysées mettent en avant un hommage culturel suite au décès de Clint Eastwood (02:19) ainsi qu'une discussion judiciaire sur le drame de Crépol (08:36). Le fil d'information continu reste centré sur les réactions internationales (Zelensky, Trump) concernant la trêve de Noël en Ukraine.",
+      "themes_principaux": [
+        {
+          "theme": "Justice & Société",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "Crépol",
+            "racisme anti-blancs",
+            "victimes",
+            "juges"
+          ]
+        },
+        {
+          "theme": "Culture",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Clint Eastwood",
+            "hommage"
+          ]
+        },
+        {
+          "theme": "Géopolitique",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Ukraine",
+            "Zelensky",
+            "Trump",
+            "trêve de Noël"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "CRÉPOL/RACISME ANTI-BLANCS : UNE BATAILLE DE JUGES ?",
+        "CLINT EASTWOOD : LE BON S'EN EST ALLÉ"
+      ],
+      "observation_editoriale": "Le fil d'information adopte un traitement factuel de l'actualité internationale, tandis que le titre du débat du matin privilégie une formulation orientée sur un débat de société clivant.",
+      "date": "2026-12-24 08:36",
+      "day_only": "2026-12-24",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-24-00151",
+      "generated_at": "2026-12-24T08:36:55+01:00"
+    },
     {
       "score_axe_politique": 20,
       "label_positionnement": "Centre-droit / Neutre à orientation culturelle",
@@ -4001,47 +4052,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-12-10-00105",
       "generated_at": "2026-12-10T12:23:25+01:00"
-    },
-    {
-      "score_axe_politique": 60,
-      "label_positionnement": "Droite conservatrice",
-      "justification_impartiale": "Le thème principal du débat met l'accent sur la récidive dans le trafic de stupéfiants, qualifiée explicitement de 'problème majeur', ce qui relève d'un cadrage axé sur la sécurité et la sévérité pénale. Les faits d'actualité associés dans le fil d'information relèvent de la chronique judiciaire et de la géopolitique internationale, traitées sous un angle factuel.",
-      "etude_lfi_et_partis": "La France Insoumise (LFI) et la Droite/RN ne sont pas directement mentionnées dans ces séquences. À 01:39:40, le Parti Socialiste (PS) est évoqué à travers l'agression d'une de ses élues (Julie Martinez), un fait traité sous un angle purement factuel et judiciaire (mise en examen du suspect).",
-      "resume_journee": "L'antenne consacre son sujet de débat principal aux problématiques de récidive liées au trafic de stupéfiants. En parallèle, le fil d'information déroule des faits de violences physiques en France et les déclarations stratégiques de Benjamin Netanyahou concernant l'Iran.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et Justice",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "trafic de stupéfiants",
-            "récidive",
-            "violences",
-            "mis en examen"
-          ]
-        },
-        {
-          "theme": "Géopolitique et Relations internationales",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Israël",
-            "Netanyahou",
-            "Iran"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Trafic de stupéfiants et récidive qualifiée de problème majeur",
-        "Mise en examen du suspect de l'agression de l'élue PS Julie Martinez"
-      ],
-      "observation_editoriale": "La simultanéité d'un plateau de débat sur la récidive criminelle et d'un fil info rapportant une agression d'élue renforce la prédominance des thématiques sécuritaires dans la hiérarchie de l'information.",
-      "date": "2026-12-10 01:39",
-      "day_only": "2026-12-10",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-12-10-00105",
-      "generated_at": "2026-12-10T01:39:56+01:00"
     }
   ]
 }
