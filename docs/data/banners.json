@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-24-00150",
+    "date_local": "2026-12-24",
+    "first_seen": "2026-12-24T02:19:25+01:00",
+    "last_seen": "2026-12-24T02:19:25+01:00",
+    "sample_count": 1,
+    "ticker_text": "GUERRE EN UKRAINE V. Zelensky promet dans une allocution de «répondre» à toute violation de la trêve de Noël par la Russie.",
+    "subject_surtitre": "",
+    "subject_title": "CLINT EASTWOOD : LE BON S'EN EST ALLE",
+    "show_name": "L'ÉDITION DE LA NUIT",
+    "source_id": "x3b68jn",
+    "primary_theme": "International & Géopolitique",
+    "orientation": "neutre",
+    "axis_score": 5,
+    "parties": []
+  },
+  {
     "id": "2026-12-23-00149",
     "date_local": "2026-12-23",
     "first_seen": "2026-12-23T16:40:01+01:00",

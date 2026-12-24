@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 149,
-  "subject_banners_count": 127,
-  "ticker_banners_count": 138,
+  "total_unique_banners": 150,
+  "subject_banners_count": 128,
+  "ticker_banners_count": 139,
   "capture_metrics": {
-    "total_frames_checked": 404,
-    "accepted_frames": 285,
+    "total_frames_checked": 405,
+    "accepted_frames": 286,
     "rejected_ads_or_jingles": 119,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 102,
@@ -12,33 +12,33 @@
       "no_cnews_banner_bar": 13,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-23T21:55:46.000+0100",
-    "last_status": "filtered:no_cnews_logo_ad_or_jingle"
+    "last_run_at": "2026-12-24T02:19:25.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 35,
-    "label": "Centre-droit / Cadrage d'actualité avec focus critique sur la gauche",
+    "score": 28,
+    "label": "Centre-droit / Culturel",
     "right_themes_pct": 42,
     "neutral_themes_pct": 48,
     "left_themes_pct": 10,
-    "methodology": "Indice calculé de manière impartiale sur 149 bandeaux distincts (285 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 150 bandeaux distincts (286 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 35,
-    "ai_score": 35,
-    "ai_justification": "La sélection d'actualité alterne entre faits géopolitiques internationaux factuels et thématiques chères au centre-droit, comme la dénonciation de la dette publique record et le soulignement des dissensions internes à la gauche face à La France Insoumise. L'agenda favorise des sujets mettant en valeur les fragilités budgétaires du gouvernement et les tensions partisanes de l'opposition de gauche.",
-    "ai_parties_study": "À 02:41:52, La France Insoumise (LFI) est évoquée sous un angle défavorable à travers l'annonce de la démission d'Amine Kessaci des Écologistes, justifiée par son refus de l'alliance avec LFI. Le Gouvernement est quant à lui sous tension implicite à 02:41:49 via le chiffre record de la dette publique (340 milliards d'euros). Raphaël Glucksmann et Les Écologistes sont mentionnés factuellement dans le cadre des recompositions de la gauche non-insoumise."
+    "ai_score": 20,
+    "ai_justification": "Le contenu analyse se concentre sur une figure culturelle internationale et le suivi factuel du conflit en Ukraine, sans orientation partisane marquée dans cette séquence nocturne spécifique.",
+    "ai_parties_study": "Aucune mention explicite de La France Insoumise, de la gauche, du gouvernement ou de la droite/RN dans ce bandeau factuel et culturel de fin de nuit (02:19)."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 25.3,
+      "weighted_share_pct": 25.2,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 36,
-      "weighted_share_pct": 22.5,
+      "weighted_share_pct": 22.4,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
@@ -59,14 +59,14 @@
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 10.2,
+      "weighted_share_pct": 10.1,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "International & Géopolitique",
-      "unique_banners": 21,
-      "weighted_share_pct": 9.1,
+      "unique_banners": 22,
+      "weighted_share_pct": 9.4,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -1729,7 +1729,7 @@
     },
     {
       "hour": "02h",
-      "count": 13
+      "count": 14
     },
     {
       "hour": "03h",
@@ -1817,10 +1817,6 @@
     }
   ],
   "daily_counts": [
-    {
-      "date": "2026-11-24",
-      "count": 2
-    },
     {
       "date": "2026-11-25",
       "count": 4
@@ -1936,6 +1932,10 @@
     {
       "date": "2026-12-23",
       "count": 3
+    },
+    {
+      "date": "2026-12-24",
+      "count": 1
     }
   ],
   "top_keywords": [
@@ -1949,7 +1949,7 @@
     },
     {
       "keyword": "noél",
-      "count": 14
+      "count": 15
     },
     {
       "keyword": "macron",
@@ -1988,9 +1988,48 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-23T21:55:49+01:00",
+  "updated_at": "2026-12-24T02:19:39+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 20,
+      "label_positionnement": "Centre-droit / Culturel",
+      "justification_impartiale": "Le contenu analyse se concentre sur une figure culturelle internationale et le suivi factuel du conflit en Ukraine, sans orientation partisane marquée dans cette séquence nocturne spécifique.",
+      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise, de la gauche, du gouvernement ou de la droite/RN dans ce bandeau factuel et culturel de fin de nuit (02:19).",
+      "resume_journee": "L'antenne propose une transition entre un hommage culturel à l'acteur Clint Eastwood et un point d'information géopolitique sur le conflit en Ukraine et la trêve de Noël.",
+      "themes_principaux": [
+        {
+          "theme": "Culture et Médias",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "Clint Eastwood",
+            "hommage"
+          ]
+        },
+        {
+          "theme": "International / Géopolitique",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "Guerre en Ukraine",
+            "Zelensky",
+            "Russie"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Hommage télévisuel à Clint Eastwood",
+        "Point d'information sur la trêve de Noël en Ukraine"
+      ],
+      "observation_editoriale": "Traitement de nuit axé sur un mélange de culture classique et de suivi international standard, sans angle idéologique polémique.",
+      "date": "2026-12-24 02:19",
+      "day_only": "2026-12-24",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-24-00150",
+      "generated_at": "2026-12-24T02:19:39+01:00"
+    },
     {
       "score_axe_politique": 35,
       "label_positionnement": "Centre-droit / Cadrage d'actualité avec focus critique sur la gauche",
@@ -4006,58 +4045,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-12-09-00103",
       "generated_at": "2026-12-09T10:53:28+01:00"
-    },
-    {
-      "score_axe_politique": 0,
-      "label_positionnement": "Neutre & Factuel",
-      "justification_impartiale": "L'échantillon analysé se compose exclusivement de brèves d'information factuelles (fil info). Les thèmes abordés couvrent la justice/faits divers, une annonce sociale du gouvernement et de la politique internationale sans cadrage orienté ni jugement de valeur.",
-      "etude_lfi_et_partis": "La France Insoumise (LFI) et la gauche française ne sont pas mentionnées dans cet extrait. Le gouvernement est cité de façon neutre à 02:51:49 concernant une mesure pour les étudiants, et le parti d'extrême droite allemand AfD est mentionné factuellement à 13:49:25 à l'occasion d'un résultat électoral.",
-      "resume_journee": "L'antenne a relayé l'actualité judiciaire avec le décès du tueur en série Francis Heaulme, les annonces gouvernementales relatives aux repas étudiants à 1 euro, ainsi que les résultats des élections régionales en Allemagne.",
-      "themes_principaux": [
-        {
-          "theme": "Justice / Faits divers",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Francis Heaulme",
-            "tueur en série",
-            "détention"
-          ]
-        },
-        {
-          "theme": "Social / Enseignement supérieur",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "ministre",
-            "repas à 1 euro",
-            "universités"
-          ]
-        },
-        {
-          "theme": "International / Élections",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Allemagne",
-            "extrême droite",
-            "AfD",
-            "élection"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Mort en détention du tueur en série Francis Heaulme à 67 ans",
-        "Annonce de 15 millions de repas étudiants à 1 euro supplémentaires par le ministre P. Baptiste",
-        "Élection du candidat AfD Ulrich Siegmund en Saxe-Anhalt (Allemagne)"
-      ],
-      "observation_editoriale": "Format 'Fil info' purement factuel et descriptif, ne présentant pas de parti pris idéologique apparent sur la séquence observée.",
-      "date": "2026-12-08 08:47",
-      "day_only": "2026-12-08",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 3,
-      "last_banner_id": "2026-12-08-00101",
-      "generated_at": "2026-12-09T08:47:11+01:00"
     }
   ]
 }
