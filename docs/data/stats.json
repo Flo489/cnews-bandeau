@@ -17,15 +17,15 @@
   },
   "political_cursor": {
     "score": 28,
-    "label": "Centre-droit / Culturel",
+    "label": "Centre-droit / Neutre à orientation culturelle",
     "right_themes_pct": 42,
     "neutral_themes_pct": 48,
     "left_themes_pct": 10,
     "methodology": "Indice calculé de manière impartiale sur 150 bandeaux distincts (286 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 35,
     "ai_score": 20,
-    "ai_justification": "Le contenu analyse se concentre sur une figure culturelle internationale et le suivi factuel du conflit en Ukraine, sans orientation partisane marquée dans cette séquence nocturne spécifique.",
-    "ai_parties_study": "Aucune mention explicite de La France Insoumise, de la gauche, du gouvernement ou de la droite/RN dans ce bandeau factuel et culturel de fin de nuit (02:19)."
+    "ai_justification": "L'unique bandeau disponible se concentre sur un hommage culturel à l'acteur Clint Eastwood et un point factuel sur la guerre en Ukraine, ce qui ne reflète pas une orientation politique marquée à cet instant précis de la nuit.",
+    "ai_parties_study": "Aucune mention de La France Insoumise (LFI), de la gauche, du gouvernement ou de la droite n'est recensée dans le flux analysé à cette heure (02:19), maintenant une neutralité par omission."
   },
   "themes_breakdown": [
     {
@@ -1988,9 +1988,48 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-24T02:19:39+01:00",
+  "updated_at": "2026-12-24T04:33:09+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 20,
+      "label_positionnement": "Centre-droit / Neutre à orientation culturelle",
+      "justification_impartiale": "L'unique bandeau disponible se concentre sur un hommage culturel à l'acteur Clint Eastwood et un point factuel sur la guerre en Ukraine, ce qui ne reflète pas une orientation politique marquée à cet instant précis de la nuit.",
+      "etude_lfi_et_partis": "Aucune mention de La France Insoumise (LFI), de la gauche, du gouvernement ou de la droite n'est recensée dans le flux analysé à cette heure (02:19), maintenant une neutralité par omission.",
+      "resume_journee": "L'antenne nocturne se partage entre un sujet culturel mémoriel concernant Clint Eastwood et un point d'actualité internationale sur la guerre en Ukraine et la trêve de Noël.",
+      "themes_principaux": [
+        {
+          "theme": "Culture et Médias",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Clint Eastwood",
+            "hommage"
+          ]
+        },
+        {
+          "theme": "Géopolitique et International",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Guerre en Ukraine",
+            "Zelensky",
+            "trêve de Noël"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Hommage télévisuel à Clint Eastwood",
+        "Point d'information sur la trêve de Noël en Ukraine"
+      ],
+      "observation_editoriale": "Flux nocturne réduit à un unique bandeau thématique mêlant culture et information internationale standard, sans biais éditorial perceptible à cette heure.",
+      "date": "2026-12-24 04:33",
+      "day_only": "2026-12-24",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-24-00150",
+      "generated_at": "2026-12-24T04:33:09+01:00"
+    },
     {
       "score_axe_politique": 20,
       "label_positionnement": "Centre-droit / Culturel",
@@ -4003,48 +4042,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-12-10-00105",
       "generated_at": "2026-12-10T01:39:56+01:00"
-    },
-    {
-      "score_axe_politique": 10,
-      "label_positionnement": "Neutre / Infodivertissement et actualité internationale",
-      "justification_impartiale": "Sur cet extrait très court capturé à 10:53, l'antenne privilégie l'infodivertissement culturel et une brève d'actualité internationale au Liban. L'absence de sujets de politique intérieure française ou de thématiques sociétales polarisantes sur ces bandeaux rend l'ensemble factuel et neutre.",
-      "etude_lfi_et_partis": "Aucune mention de La France Insoumise (LFI), de Jean-Luc Mélenchon, de la Gauche, du Gouvernement ou du Rassemblement National/Droite n'apparaît dans cette séquence à 10:53. Le traitement partisan est totalement absent de ces deux bandeaux.",
-      "resume_journee": "À 10:53, la chaîne aborde la sortie culturelle d'un titre de Noël par Philippe Lellouche et la mise aux enchères de la robe de Lady Diana à New York. Le fil d'information signale également la réouverture de routes à Beyrouth par l'armée libanaise.",
-      "themes_principaux": [
-        {
-          "theme": "Culture & Infodivertissement",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Philippe Lellouche",
-            "Noël",
-            "Lady Diana",
-            "Revenge Dress"
-          ]
-        },
-        {
-          "theme": "Géopolitique internationale",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Liban",
-            "armée libanaise",
-            "Hezbollah",
-            "Beyrouth"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Promotion du titre de Noël de Philippe Lellouche",
-        "Actions de l'armée libanaise face aux partisans du Hezbollah à Beyrouth"
-      ],
-      "observation_editoriale": "La séquence analysée relève d'une parenthèse d'infodivertissement et de suivi d'actualité internationale, exempte de cadrage idéologique ou de hiérarchisation politique partisane.",
-      "date": "2026-12-09 10:53",
-      "day_only": "2026-12-09",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-12-09-00103",
-      "generated_at": "2026-12-09T10:53:28+01:00"
     }
   ]
 }
