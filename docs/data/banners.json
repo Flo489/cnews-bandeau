@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-24-00153",
+    "date_local": "2026-12-24",
+    "first_seen": "2026-12-24T21:39:28+01:00",
+    "last_seen": "2026-12-24T21:39:28+01:00",
+    "sample_count": 1,
+    "ticker_text": "LA LIBERTÉ DE RIRE 40 ANS DÉJA",
+    "subject_surtitre": "",
+    "subject_title": "",
+    "show_name": "",
+    "source_id": "x3b68jn",
+    "primary_theme": "Actualité générale & Société",
+    "orientation": "neutre",
+    "axis_score": 0,
+    "parties": []
+  },
+  {
     "id": "2026-12-24-00152",
     "date_local": "2026-12-24",
     "first_seen": "2026-12-24T16:07:31+01:00",
