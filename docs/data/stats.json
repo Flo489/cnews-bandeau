@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 154,
-  "subject_banners_count": 131,
-  "ticker_banners_count": 143,
+  "total_unique_banners": 155,
+  "subject_banners_count": 132,
+  "ticker_banners_count": 144,
   "capture_metrics": {
-    "total_frames_checked": 413,
-    "accepted_frames": 292,
+    "total_frames_checked": 414,
+    "accepted_frames": 293,
     "rejected_ads_or_jingles": 121,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 102,
@@ -12,40 +12,40 @@
       "no_cnews_banner_bar": 15,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-25T01:51:22.000+0100",
+    "last_run_at": "2026-12-25T08:21:10.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 38,
-    "label": "Centre-droit / Actualité institutionnelle",
+    "score": 40,
+    "label": "Droite",
     "right_themes_pct": 42,
     "neutral_themes_pct": 48,
     "left_themes_pct": 10,
-    "methodology": "Indice calculé de manière impartiale sur 154 bandeaux distincts (292 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 155 bandeaux distincts (293 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 35,
-    "ai_score": 40,
-    "ai_justification": "L'analyse du bandeau unique centré sur un conflit international humanitaire et un incident de cybersécurité institutionnelle reflètent une approche d'information générale, sans ancrage partisan prononcé sur cette séquence nocturne très courte.",
-    "ai_parties_study": "Aucune mention de La France Insoumise (LFI), de la Gauche, du Gouvernement ou de la Droite/RN n'est recensée dans ce flux unique capturé à 01h51."
+    "ai_score": 45,
+    "ai_justification": "Le positionnement reflète une focalisation sur les questions de sécurité des lieux de culte lors des fêtes de fin d'année et l'actualité institutionnelle régalienne. L'approche éditoriale met en avant l'ordre public et la protection du patrimoine cultuel.",
+    "ai_parties_study": "Aucune mention explicite de La France Insoumise, de Jean-Luc Mélenchon ou des autres partis politiques n'a été relevée dans les bandeaux analysés de cette séquence."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
-      "unique_banners": 13,
-      "weighted_share_pct": 24.7,
+      "unique_banners": 14,
+      "weighted_share_pct": 24.9,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 36,
-      "weighted_share_pct": 21.9,
+      "weighted_share_pct": 21.8,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 37,
-      "weighted_share_pct": 16.1,
+      "weighted_share_pct": 16.0,
       "color": "#64748b",
       "orientation": "neutre"
     },
@@ -59,7 +59,7 @@
     {
       "theme": "International & Géopolitique",
       "unique_banners": 24,
-      "weighted_share_pct": 10.3,
+      "weighted_share_pct": 10.2,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -1753,7 +1753,7 @@
     },
     {
       "hour": "08h",
-      "count": 9
+      "count": 10
     },
     {
       "hour": "09h",
@@ -1935,13 +1935,13 @@
     },
     {
       "date": "2026-12-25",
-      "count": 1
+      "count": 2
     }
   ],
   "top_keywords": [
     {
       "keyword": "noél",
-      "count": 19
+      "count": 22
     },
     {
       "keyword": "hausse",
@@ -1988,9 +1988,58 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-25T04:16:09+01:00",
+  "updated_at": "2026-12-25T08:21:24+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 45,
+      "label_positionnement": "Droite",
+      "justification_impartiale": "Le positionnement reflète une focalisation sur les questions de sécurité des lieux de culte lors des fêtes de fin d'année et l'actualité institutionnelle régalienne. L'approche éditoriale met en avant l'ordre public et la protection du patrimoine cultuel.",
+      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise, de Jean-Luc Mélenchon ou des autres partis politiques n'a été relevée dans les bandeaux analysés de cette séquence.",
+      "resume_journee": "La matinale aborde principalement l'actualité internationale avec la situation en Ukraine à l'occasion de Noël, ainsi que la sécurité des lieux de culte en France renforcée pour les fêtes, complétée par une information sur une cyberattaque.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et cultes",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "sécurité",
+            "lieux de culte",
+            "Noël"
+          ]
+        },
+        {
+          "theme": "International",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "Kiev",
+            "guerre",
+            "Ukraine"
+          ]
+        },
+        {
+          "theme": "Cybercriminalité",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "cyberattaque",
+            "ministère de l'Intérieur"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "KIEV : DES CHANTS DE NOÉL POUR OUBLIER LA GUERRE",
+        "NOÉL : LA SÉCURITÉ DES LIEUX DE CULTE RENFORCÉE"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information accorde une place importante aux enjeux sécuritaires liés aux célébrations religieuses, combinée à une couverture internationale axée sur le facteur humain des conflits.",
+      "date": "2026-12-25 08:21",
+      "day_only": "2026-12-25",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-25-00155",
+      "generated_at": "2026-12-25T08:21:24+01:00"
+    },
     {
       "score_axe_politique": 40,
       "label_positionnement": "Centre-droit / Actualité institutionnelle",
@@ -4048,46 +4097,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-12-12-00110",
       "generated_at": "2026-12-12T13:23:41+01:00"
-    },
-    {
-      "score_axe_politique": 20,
-      "label_positionnement": "Centre-droit",
-      "justification_impartiale": "Le positionnement reflète un équilibre entre des thématiques de la vie quotidienne (pouvoir d'achat et inflation alimentaire) et des sujets régaliens institutionnels (sécurité et narcotrafic outre-mer), traités de manière factuelle à cette heure tardive.",
-      "etude_lfi_et_partis": "À 01:47, mention institutionnelle de l'action du Président de la République (exécutif) concernant le renforcement des moyens contre le narcotrafic aux Antilles, sans mention directe de La France Insoumise ou des partis d'opposition sur ce créneau horaire.",
-      "resume_journee": "L'antenne aborde brièvement l'inflation liée aux fêtes de fin d'année et l'action gouvernementale en matière de sécurité dans les territoires ultramarins.",
-      "themes_principaux": [
-        {
-          "theme": "Pouvoir d'achat",
-          "occurrences": 1,
-          "orientation": "centre",
-          "mots_cles": [
-            "dinde",
-            "Noël",
-            "cher"
-          ]
-        },
-        {
-          "theme": "Sécurité / Narcotrafic",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "Antilles",
-            "Macron",
-            "narcotrafic"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Hausse du prix de la dinde de Noël",
-        "Renforcement des moyens contre le narcotrafic aux Antilles annoncé par Emmanuel Macron"
-      ],
-      "observation_editoriale": "Édition de nuit resserrée sur des actualités de fin de cycle journalistique, combinant préoccupations économiques des ménages et suivi de l'action régalienne.",
-      "date": "2026-12-12 01:48",
-      "day_only": "2026-12-12",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-12-12-00110",
-      "generated_at": "2026-12-12T01:48:13+01:00"
     }
   ]
 }
