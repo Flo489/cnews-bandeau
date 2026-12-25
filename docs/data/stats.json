@@ -3,17 +3,17 @@
   "subject_banners_count": 132,
   "ticker_banners_count": 144,
   "capture_metrics": {
-    "total_frames_checked": 414,
+    "total_frames_checked": 417,
     "accepted_frames": 293,
-    "rejected_ads_or_jingles": 121,
+    "rejected_ads_or_jingles": 124,
     "rejected_reasons": {
-      "no_cnews_logo_ad_or_jingle": 102,
+      "no_cnews_logo_ad_or_jingle": 105,
       "empty_ocr_text": 3,
       "no_cnews_banner_bar": 15,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-25T08:21:10.000+0100",
-    "last_status": "broadcast_captured"
+    "last_run_at": "2026-12-25T15:59:40.000+0100",
+    "last_status": "filtered:no_cnews_logo_ad_or_jingle"
   },
   "political_cursor": {
     "score": 40,
@@ -1988,7 +1988,7 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-25T08:21:24+01:00",
+  "updated_at": "2026-12-25T15:59:42+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
     {
