@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 153,
-  "subject_banners_count": 130,
-  "ticker_banners_count": 142,
+  "total_unique_banners": 154,
+  "subject_banners_count": 131,
+  "ticker_banners_count": 143,
   "capture_metrics": {
-    "total_frames_checked": 411,
-    "accepted_frames": 290,
+    "total_frames_checked": 413,
+    "accepted_frames": 292,
     "rejected_ads_or_jingles": 121,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 102,
@@ -12,47 +12,47 @@
       "no_cnews_banner_bar": 15,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-24T21:39:34.000+0100",
-    "last_status": "filtered:no_cnews_banner_bar"
+    "last_run_at": "2026-12-25T01:51:22.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 50,
-    "label": "Droite conservatrice et sécuritaire",
-    "right_themes_pct": 41,
-    "neutral_themes_pct": 49,
+    "score": 18,
+    "label": "Neutre / Factuel",
+    "right_themes_pct": 42,
+    "neutral_themes_pct": 48,
     "left_themes_pct": 10,
-    "methodology": "Indice calculé de manière impartiale sur 153 bandeaux distincts (290 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 49% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 154 bandeaux distincts (292 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 35,
-    "ai_score": 65,
-    "ai_justification": "La sélection des thèmes privilégie des sujets chers à la droite conservatrice, comme la défense des forces de l'ordre et le concept de 'racisme anti-blancs' lié à l'affaire de Crépol. L'actualité internationale (guerre en Ukraine) apporte un contrepoids factuel dans le fil d'information, mais le cadrage des débats principaux reste ancré sur les enjeux sécuritaires et identitaires.",
-    "ai_parties_study": "Aucun parti politique (LFI, RN, Renaissance) n'est explicitement cité dans les quatre bandeaux analysés. Toutefois, la thématique du 'racisme anti-blancs' abordée à 08h36 s'inscrit dans un débat d'idées souvent opposé aux grilles de lecture de La France Insoumise et de la gauche, tandis que la mise en avant du 'sacrifice' des forces de l'ordre à 16h07 résonne avec les thématiques sécuritaires traditionnelles de la droite."
+    "ai_score": 0,
+    "ai_justification": "L'unique bandeau disponible traite d'un sujet international à dimension humaine (Noël à Kiev) et d'un fait d'actualité sécuritaire factuel (cyberattaque du ministère de l'Intérieur). En l'absence de débat politique intérieur ou de cadrage orienté, le positionnement retenu est strictement neutre.",
+    "ai_parties_study": "Aucune formation politique (LFI, Gauche, Gouvernement, Droite/RN) n'est mentionnée ou prise à partie dans cette séquence de 01:51."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 13,
-      "weighted_share_pct": 24.8,
+      "weighted_share_pct": 24.7,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 36,
-      "weighted_share_pct": 22.1,
+      "weighted_share_pct": 21.9,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 37,
-      "weighted_share_pct": 16.2,
+      "weighted_share_pct": 16.1,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
-      "unique_banners": 28,
-      "weighted_share_pct": 12.4,
+      "unique_banners": 29,
+      "weighted_share_pct": 13.0,
       "color": "#dc2626",
       "orientation": "droite"
     },
@@ -66,7 +66,7 @@
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 10.0,
+      "weighted_share_pct": 9.9,
       "color": "#2563eb",
       "orientation": "gauche"
     },
@@ -1725,7 +1725,7 @@
     },
     {
       "hour": "01h",
-      "count": 9
+      "count": 10
     },
     {
       "hour": "02h",
@@ -1817,10 +1817,6 @@
     }
   ],
   "daily_counts": [
-    {
-      "date": "2026-11-25",
-      "count": 4
-    },
     {
       "date": "2026-11-26",
       "count": 2
@@ -1936,16 +1932,20 @@
     {
       "date": "2026-12-24",
       "count": 4
+    },
+    {
+      "date": "2026-12-25",
+      "count": 1
     }
   ],
   "top_keywords": [
     {
-      "keyword": "hausse",
-      "count": 18
+      "keyword": "noél",
+      "count": 19
     },
     {
-      "keyword": "noél",
-      "count": 17
+      "keyword": "hausse",
+      "count": 18
     },
     {
       "keyword": "droite",
@@ -1976,21 +1976,61 @@
       "count": 11
     },
     {
+      "keyword": "guerre",
+      "count": 11
+    },
+    {
       "keyword": "antiblanc",
       "count": 10
     },
     {
       "keyword": "sopo",
       "count": 10
-    },
-    {
-      "keyword": "relique",
-      "count": 10
     }
   ],
-  "updated_at": "2026-12-24T21:39:41+01:00",
+  "updated_at": "2026-12-25T01:51:37+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 0,
+      "label_positionnement": "Neutre / Factuel",
+      "justification_impartiale": "L'unique bandeau disponible traite d'un sujet international à dimension humaine (Noël à Kiev) et d'un fait d'actualité sécuritaire factuel (cyberattaque du ministère de l'Intérieur). En l'absence de débat politique intérieur ou de cadrage orienté, le positionnement retenu est strictement neutre.",
+      "etude_lfi_et_partis": "Aucune formation politique (LFI, Gauche, Gouvernement, Droite/RN) n'est mentionnée ou prise à partie dans cette séquence de 01:51.",
+      "resume_journee": "L'antenne aborde à 01:51 les célébrations de Noël à Kiev comme parenthèse au conflit ukrainien. Le fil d'information annonce en parallèle l'ouverture d'une enquête judiciaire après une cyberattaque visant le ministère de l'Intérieur.",
+      "themes_principaux": [
+        {
+          "theme": "International & Guerre en Ukraine",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Kiev",
+            "chants de Noël",
+            "guerre"
+          ]
+        },
+        {
+          "theme": "Sécurité nationale & Cybercriminalité",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "cyberattaque",
+            "ministère de l'Intérieur",
+            "enquête"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Kiev : chants de Noël pour oublier la guerre",
+        "Cyberattaque contre la messagerie du ministère de l'Intérieur"
+      ],
+      "observation_editoriale": "Analyse portant sur un échantillon minimal (1 seul bandeau à 01:51:16). L'information y est traitée de manière factuelle et descriptive sans éléments de polémique partisane.",
+      "date": "2026-12-25 01:51",
+      "day_only": "2026-12-25",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-25-00154",
+      "generated_at": "2026-12-25T01:51:37+01:00"
+    },
     {
       "score_axe_politique": 65,
       "label_positionnement": "Droite conservatrice et sécuritaire",
@@ -4039,36 +4079,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-12-11-00109",
       "generated_at": "2026-12-11T13:11:20+01:00"
-    },
-    {
-      "score_axe_politique": 35,
-      "label_positionnement": "Centre-droit / Droite républicaine",
-      "justification_impartiale": "Le bandeau unique analysé porte sur les perspectives politiques de la droite et du centre-droit en vue de l'élection présidentielle de 2027, à travers l'intervention d'Hervé Morin consacrée à David Lisnard. Le cadrage est axé sur les dynamiques internes et les figures de la droite républicaine.",
-      "etude_lfi_et_partis": "À 08h29, l'antenne donne la parole à Hervé Morin (Les Centristes) pour évoquer le rôle et les défis de David Lisnard (LR). La France Insoumise, la gauche et le gouvernement ne sont pas évoqués dans ce bandeau.",
-      "resume_journee": "La séquence analysée aborde les enjeux stratégiques de la droite en vue de l'élection présidentielle de 2027. L'attention est portée sur la figure de David Lisnard commentée par Hervé Morin.",
-      "themes_principaux": [
-        {
-          "theme": "Élection présidentielle 2027 / Vie politique à droite",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "2027",
-            "David Lisnard",
-            "Hervé Morin",
-            "défis"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Débat sur les défis de David Lisnard en vue de 2027 avec Hervé Morin"
-      ],
-      "observation_editoriale": "Échantillon composé d'une seule capture d'écran centrée sur la politique intérieure et le débat d'idées au sein du centre-droit.",
-      "date": "2026-12-11 08:30",
-      "day_only": "2026-12-11",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-12-11-00109",
-      "generated_at": "2026-12-11T08:30:11+01:00"
     }
   ]
 }
