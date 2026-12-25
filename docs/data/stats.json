@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 18,
-    "label": "Neutre / Factuel",
+    "score": 38,
+    "label": "Centre-droit / Actualité institutionnelle",
     "right_themes_pct": 42,
     "neutral_themes_pct": 48,
     "left_themes_pct": 10,
     "methodology": "Indice calculé de manière impartiale sur 154 bandeaux distincts (292 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 35,
-    "ai_score": 0,
-    "ai_justification": "L'unique bandeau disponible traite d'un sujet international à dimension humaine (Noël à Kiev) et d'un fait d'actualité sécuritaire factuel (cyberattaque du ministère de l'Intérieur). En l'absence de débat politique intérieur ou de cadrage orienté, le positionnement retenu est strictement neutre.",
-    "ai_parties_study": "Aucune formation politique (LFI, Gauche, Gouvernement, Droite/RN) n'est mentionnée ou prise à partie dans cette séquence de 01:51."
+    "ai_score": 40,
+    "ai_justification": "L'analyse du bandeau unique centré sur un conflit international humanitaire et un incident de cybersécurité institutionnelle reflètent une approche d'information générale, sans ancrage partisan prononcé sur cette séquence nocturne très courte.",
+    "ai_parties_study": "Aucune mention de La France Insoumise (LFI), de la Gauche, du Gouvernement ou de la Droite/RN n'est recensée dans ce flux unique capturé à 01h51."
   },
   "themes_breakdown": [
     {
@@ -1988,9 +1988,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-25T01:51:37+01:00",
+  "updated_at": "2026-12-25T04:16:09+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 40,
+      "label_positionnement": "Centre-droit / Actualité institutionnelle",
+      "justification_impartiale": "L'analyse du bandeau unique centré sur un conflit international humanitaire et un incident de cybersécurité institutionnelle reflètent une approche d'information générale, sans ancrage partisan prononcé sur cette séquence nocturne très courte.",
+      "etude_lfi_et_partis": "Aucune mention de La France Insoumise (LFI), de la Gauche, du Gouvernement ou de la Droite/RN n'est recensée dans ce flux unique capturé à 01h51.",
+      "resume_journee": "L'antenne traite de sujets factuels et institutionnels, notamment la situation en Ukraine à travers un angle culturel et de résilience, ainsi qu'une cyberattaque visant le ministère de l'Intérieur.",
+      "themes_principaux": [
+        {
+          "theme": "International & Défense",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "Kiev",
+            "Guerre",
+            "Chants de Noël"
+          ]
+        },
+        {
+          "theme": "Sécurité & Cyberattaque",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "Cyberattaque",
+            "Ministère de l'Intérieur",
+            "Enquête"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "KIEV : DES CHANTS DE NOÉL POUR OUBLIER LA GUERRE",
+        "CYBERATTAQUE : Un système de messagerie du ministère de l'Intérieur visé"
+      ],
+      "observation_editoriale": "Le volume de données extrêmement restreint (un seul bandeau capturé) limite l'analyse approfondie de l'agenda-setting sur l'ensemble de la journée.",
+      "date": "2026-12-25 04:16",
+      "day_only": "2026-12-25",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-25-00154",
+      "generated_at": "2026-12-25T04:16:09+01:00"
+    },
     {
       "score_axe_politique": 0,
       "label_positionnement": "Neutre / Factuel",
@@ -4048,37 +4088,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-12-12-00110",
       "generated_at": "2026-12-12T01:48:13+01:00"
-    },
-    {
-      "score_axe_politique": 30,
-      "label_positionnement": "Centre-droit / Droite parlementaire",
-      "justification_impartiale": "L'unique bandeau analysé porte sur la perspective de l'élection présidentielle de 2027 au sein de la droite et du centre-droit, en donnant la parole à Hervé Morin à propos de David Lisnard. Le cadrage est axé sur la vie politique interne des partis du centre et de la droite républicaine sans aborder de sujets polémiques ou sécuritaires sur cette séquence.",
-      "etude_lfi_et_partis": "La France Insoumise (LFI) ainsi que la gauche ne sont pas mentionnées dans cet unique bandeau (08:29:55). Le traitement est centré de manière neutre sur des figures du centre-droit (Hervé Morin) et de la droite républicaine (David Lisnard).",
-      "resume_journee": "La séquence analysée traite de l'échiquier politique en vue de l'élection présidentielle de 2027. L'accent est mis sur les figures du centre-droit et de la droite parlementaire, notamment les ambitions et défis de David Lisnard commentés par Hervé Morin.",
-      "themes_principaux": [
-        {
-          "theme": "Politique nationale / Élection présidentielle 2027",
-          "occurrences": 1,
-          "orientation": "centre-droit",
-          "mots_cles": [
-            "2027",
-            "défis",
-            "David Lisnard",
-            "Hervé Morin",
-            "Les Centristes"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "2027 : Les prochains défis pour David Lisnard (intervenant : Hervé Morin)"
-      ],
-      "observation_editoriale": "Échantillon restreint à un seul bandeau axé sur la politique institutionnelle et les dynamiques internes à la droite et au centre en vue de 2027.",
-      "date": "2026-12-11 13:11",
-      "day_only": "2026-12-11",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-12-11-00109",
-      "generated_at": "2026-12-11T13:11:20+01:00"
     }
   ]
 }
