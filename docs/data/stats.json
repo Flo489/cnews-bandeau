@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 155,
-  "subject_banners_count": 132,
-  "ticker_banners_count": 144,
+  "total_unique_banners": 156,
+  "subject_banners_count": 133,
+  "ticker_banners_count": 145,
   "capture_metrics": {
-    "total_frames_checked": 420,
-    "accepted_frames": 293,
+    "total_frames_checked": 421,
+    "accepted_frames": 294,
     "rejected_ads_or_jingles": 127,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 105,
@@ -12,26 +12,26 @@
       "no_cnews_banner_bar": 18,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-25T21:30:25.000+0100",
-    "last_status": "filtered:no_cnews_banner_bar"
+    "last_run_at": "2026-12-26T01:31:31.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
     "score": 40,
-    "label": "Droite",
+    "label": "Centre-droit à tendance sécuritaire",
     "right_themes_pct": 42,
     "neutral_themes_pct": 48,
     "left_themes_pct": 10,
-    "methodology": "Indice calculé de manière impartiale sur 155 bandeaux distincts (293 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 156 bandeaux distincts (294 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 35,
     "ai_score": 45,
-    "ai_justification": "Le positionnement reflète une focalisation sur les questions de sécurité des lieux de culte lors des fêtes de fin d'année et l'actualité institutionnelle régalienne. L'approche éditoriale met en avant l'ordre public et la protection du patrimoine cultuel.",
-    "ai_parties_study": "Aucune mention explicite de La France Insoumise, de Jean-Luc Mélenchon ou des autres partis politiques n'a été relevée dans les bandeaux analysés de cette séquence."
+    "ai_justification": "L'analyse du bandeau met en avant un fait divers criminel sous un angle judiciaire et une actualité géopolitique internationale liée à la sécurité frontalière, thématiques traditionnellement privilégiées par les lignes éditoriales orientées vers la sécurité et l'autorité.",
+    "ai_parties_study": "Aucune mention explicite de La France Insoumise, de la gauche, du gouvernement ou de la droite/RN dans le bandeau capturé à 01:31. Le traitement se concentre sur un fait divers et une alerte géopolitique sans polariser le débat politique national."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 14,
-      "weighted_share_pct": 24.9,
+      "weighted_share_pct": 24.8,
       "color": "#991b1b",
       "orientation": "droite"
     },
@@ -44,15 +44,15 @@
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 37,
-      "weighted_share_pct": 16.0,
+      "unique_banners": 38,
+      "weighted_share_pct": 16.3,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 29,
-      "weighted_share_pct": 13.0,
+      "weighted_share_pct": 12.9,
       "color": "#dc2626",
       "orientation": "droite"
     },
@@ -1725,7 +1725,7 @@
     },
     {
       "hour": "01h",
-      "count": 10
+      "count": 11
     },
     {
       "hour": "02h",
@@ -1817,10 +1817,6 @@
     }
   ],
   "daily_counts": [
-    {
-      "date": "2026-11-26",
-      "count": 2
-    },
     {
       "date": "2026-11-27",
       "count": 4
@@ -1936,6 +1932,10 @@
     {
       "date": "2026-12-25",
       "count": 2
+    },
+    {
+      "date": "2026-12-26",
+      "count": 1
     }
   ],
   "top_keywords": [
@@ -1988,9 +1988,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-25T21:30:29+01:00",
+  "updated_at": "2026-12-26T01:31:50+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 45,
+      "label_positionnement": "Centre-droit à tendance sécuritaire",
+      "justification_impartiale": "L'analyse du bandeau met en avant un fait divers criminel sous un angle judiciaire et une actualité géopolitique internationale liée à la sécurité frontalière, thématiques traditionnellement privilégiées par les lignes éditoriales orientées vers la sécurité et l'autorité.",
+      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise, de la gauche, du gouvernement ou de la droite/RN dans le bandeau capturé à 01:31. Le traitement se concentre sur un fait divers et une alerte géopolitique sans polariser le débat politique national.",
+      "resume_journee": "La tranche horaire nocturne se focalise sur l'actualité judiciaire avec un point sur un suspect présenté devant un juge, ainsi que sur les tensions géopolitiques internationales impliquant la Russie et la Finlande.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et Justice",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "suspect",
+            "juge",
+            "bébés"
+          ]
+        },
+        {
+          "theme": "Géopolitique et Défense",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "Finlande",
+            "Russie",
+            "espace aérien"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Présentation d'un suspect devant le juge dans l'affaire 'bébés/pantin'",
+        "Violation présumée de l'espace aérien finlandais par un avion militaire russe"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information associe un fait divers à fort impact émotionnel et une information de politique étrangère, maintenant un format d'information en continu centré sur l'actualité immédiate.",
+      "date": "2026-12-26 01:31",
+      "day_only": "2026-12-26",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-26-00156",
+      "generated_at": "2026-12-26T01:31:50+01:00"
+    },
     {
       "score_axe_politique": 45,
       "label_positionnement": "Droite",
@@ -4056,47 +4096,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-12-13-00111",
       "generated_at": "2026-12-13T06:59:28+01:00"
-    },
-    {
-      "score_axe_politique": 15,
-      "label_positionnement": "Neutre / Centre-Droit",
-      "justification_impartiale": "L'unique extrait analysé combine une préoccupation socio-économique du quotidien (l'inflation et le coût de la vie durant les fêtes) avec l'actualité sécuritaire du gouvernement (lutte contre le narcotrafic aux Antilles). La formulation demeure factuelle et institutionnelle, sans biais partisan marqué.",
-      "etude_lfi_et_partis": "La France Insoumise (LFI) et la Gauche ne sont pas mentionnées dans ce bandeau unique capturé à 01:47:52. Le gouvernement (Emmanuel Macron) est cité de manière factuelle et neutre à travers l'annonce d'un renforcement des moyens de lutte contre le narcotrafic en Martinique.",
-      "resume_journee": "Le sujet principal du débat porte sur la hausse des prix des denrées alimentaires à l'approche des fêtes de fin d'année, illustrée par le coût de la dinde de Noël. Le fil d'information synthétise quant à lui le déplacement d'Emmanuel Macron en Martinique et ses annonces sécuritaires contre le narcotrafic.",
-      "themes_principaux": [
-        {
-          "theme": "Pouvoir d'achat et inflation",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "dinde de Noël",
-            "plus chère",
-            "prix"
-          ]
-        },
-        {
-          "theme": "Sécurité et narcotrafic",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "narcotrafic",
-            "Macron",
-            "Antilles",
-            "moyens"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Hausses de prix pour les repas de Noël (dinde)",
-        "Annonces d'Emmanuel Macron en Martinique sur le narcotrafic aux Antilles"
-      ],
-      "observation_editoriale": "Analyse réalisée sur un échantillon restreint à un seul bandeau TV, associant un sujet d'actualité de consommation à une annonce de politique sécuritaire de l'exécutif.",
-      "date": "2026-12-12 13:23",
-      "day_only": "2026-12-12",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-12-12-00110",
-      "generated_at": "2026-12-12T13:23:41+01:00"
     }
   ]
 }
