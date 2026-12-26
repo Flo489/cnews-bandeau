@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 156,
-  "subject_banners_count": 133,
-  "ticker_banners_count": 145,
+  "total_unique_banners": 158,
+  "subject_banners_count": 135,
+  "ticker_banners_count": 147,
   "capture_metrics": {
-    "total_frames_checked": 421,
-    "accepted_frames": 294,
+    "total_frames_checked": 423,
+    "accepted_frames": 296,
     "rejected_ads_or_jingles": 127,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 105,
@@ -12,61 +12,61 @@
       "no_cnews_banner_bar": 18,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-26T01:31:31.000+0100",
+    "last_run_at": "2026-12-26T07:36:31.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 25,
-    "label": "Neutre avec focalisation faits divers",
+    "score": 30,
+    "label": "Centre-droit axé faits divers et sécurité",
     "right_themes_pct": 42,
     "neutral_themes_pct": 48,
     "left_themes_pct": 10,
-    "methodology": "Indice calculé de manière impartiale sur 156 bandeaux distincts (294 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 158 bandeaux distincts (296 échantillons pondérés par leur durée à l'antenne) : 42% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 48% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 35,
-    "ai_score": 15,
-    "ai_justification": "L'unique bandeau disponible traite d'une affaire judiciaire locale et d'une brève internationale. La formulation est factuelle et informative, sans marqueur partisan explicite.",
-    "ai_parties_study": "Aucune formation politique (LFI, Gauche, Gouvernement, RN) n'est abordée dans ce bandeau unique (01:31:31). Le traitement se limite aux informations factuelles de police-justice et de diplomatie internationale."
+    "ai_score": 25,
+    "ai_justification": "L'échantillon analysé se concentre principalement sur des faits divers et des événements d'actualité tragiques ou sécuritaires (affaire judiciaire à Pantin, altercation à Saint-Ouen). En l'absence de débats partisans ou de sujets politiques doctrinaux sur ces trois séquences, le positionnement reflète un agenda centré sur la justice et les faits de violence, traduisant un cadrage sécuritaire modéré.",
+    "ai_parties_study": "Aucun parti politique (La France Insoumise, le Gouvernement, le RN ou la Gauche) n'est mentionné ou pris pour cible dans les bandeaux capturés à 01h31 et 07h36. Le traitement est purement factuel et judiciaire, sans polarisation partisane directe sur ce corpus d'extraits."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 14,
-      "weighted_share_pct": 24.8,
+      "weighted_share_pct": 24.7,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 36,
-      "weighted_share_pct": 21.8,
+      "weighted_share_pct": 21.6,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 38,
-      "weighted_share_pct": 16.3,
+      "unique_banners": 40,
+      "weighted_share_pct": 16.9,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 29,
-      "weighted_share_pct": 12.9,
+      "weighted_share_pct": 12.8,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 24,
-      "weighted_share_pct": 10.2,
+      "weighted_share_pct": 10.1,
       "color": "#475569",
       "orientation": "neutre"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 9.9,
+      "weighted_share_pct": 9.8,
       "color": "#2563eb",
       "orientation": "gauche"
     },
@@ -1749,7 +1749,7 @@
     },
     {
       "hour": "07h",
-      "count": 0
+      "count": 2
     },
     {
       "hour": "08h",
@@ -1935,7 +1935,7 @@
     },
     {
       "date": "2026-12-26",
-      "count": 1
+      "count": 3
     }
   ],
   "top_keywords": [
@@ -1988,9 +1988,60 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-26T04:12:59+01:00",
+  "updated_at": "2026-12-26T07:36:48+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 25,
+      "label_positionnement": "Centre-droit axé faits divers et sécurité",
+      "justification_impartiale": "L'échantillon analysé se concentre principalement sur des faits divers et des événements d'actualité tragiques ou sécuritaires (affaire judiciaire à Pantin, altercation à Saint-Ouen). En l'absence de débats partisans ou de sujets politiques doctrinaux sur ces trois séquences, le positionnement reflète un agenda centré sur la justice et les faits de violence, traduisant un cadrage sécuritaire modéré.",
+      "etude_lfi_et_partis": "Aucun parti politique (La France Insoumise, le Gouvernement, le RN ou la Gauche) n'est mentionné ou pris pour cible dans les bandeaux capturés à 01h31 et 07h36. Le traitement est purement factuel et judiciaire, sans polarisation partisane directe sur ce corpus d'extraits.",
+      "resume_journee": "Les sujets de débat diffusés se focalisent sur des faits divers marquants en région parisienne, notamment des affaires judiciaires et l'intervention de Teddy Riner dans une altercation à Saint-Ouen. Les fils d'actualité défilants couvrent des tensions géopolitiques internationales ainsi que des drames locaux (disparition d'une mineure et accident ferroviaire).",
+      "themes_principaux": [
+        {
+          "theme": "Faits divers et Justice",
+          "occurrences": 3,
+          "orientation": "droite",
+          "mots_cles": [
+            "suspect",
+            "juge",
+            "bagarre",
+            "Saint-Ouen"
+          ]
+        },
+        {
+          "theme": "Géopolitique et Sécurité internationale",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Finlande",
+            "avion militaire",
+            "russe"
+          ]
+        },
+        {
+          "theme": "Drames humains et Accidents",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "disparition",
+            "accident",
+            "train"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Intervention de Teddy Riner mettant fin à une bagarre à Saint-Ouen",
+        "Affaire des bébés de Pantin : présentation du suspect devant le juge"
+      ],
+      "observation_editoriale": "La hiérarchisation privilégie l'actualité liée à l'ordre public et aux faits divers en titre principal, reléguant la géopolitique internationale et les accidents locaux au défilement secondaire du fil info.",
+      "date": "2026-12-26 07:36",
+      "day_only": "2026-12-26",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 3,
+      "last_banner_id": "2026-12-26-00158",
+      "generated_at": "2026-12-26T07:36:48+01:00"
+    },
     {
       "score_axe_politique": 15,
       "label_positionnement": "Neutre avec focalisation faits divers",
@@ -4077,35 +4128,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-12-13-00112",
       "generated_at": "2026-12-13T22:20:40+01:00"
-    },
-    {
-      "score_axe_politique": 0,
-      "label_positionnement": "Centre/Neutre",
-      "justification_impartiale": "L'analyse d'un unique bandeau sportif neutre sur le football ne permet pas de caractériser une orientation politique marquée pour cette séquence, positionnant par défaut le score au centre.",
-      "etude_lfi_et_partis": "Aucune mention de La France Insoumise, de la gauche, du gouvernement ou de la droite n'est présente dans le bandeau analysé à 06:59:19.",
-      "resume_journee": "L'unique information relevée concerne l'actualité sportive avec la victoire du Paris Saint-Germain face au Paris FC en Ligue 1.",
-      "themes_principaux": [
-        {
-          "theme": "Sport",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "football",
-            "PSG",
-            "Ligue 1"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Victoire du PSG face au PFC (2-0) en Ligue 1"
-      ],
-      "observation_editoriale": "Échantillon unique et non politique, insuffisant pour dresser une observation approfondie de la ligne éditoriale globale sur la tranche.",
-      "date": "2026-12-13 11:07",
-      "day_only": "2026-12-13",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-12-13-00111",
-      "generated_at": "2026-12-13T11:07:58+01:00"
     }
   ]
 }
