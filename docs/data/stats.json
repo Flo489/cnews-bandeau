@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 163,
-  "subject_banners_count": 140,
-  "ticker_banners_count": 150,
+  "total_unique_banners": 164,
+  "subject_banners_count": 141,
+  "ticker_banners_count": 151,
   "capture_metrics": {
-    "total_frames_checked": 434,
-    "accepted_frames": 301,
+    "total_frames_checked": 436,
+    "accepted_frames": 303,
     "rejected_ads_or_jingles": 133,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 105,
@@ -12,54 +12,54 @@
       "no_cnews_banner_bar": 24,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-27T02:46:52.000+0100",
+    "last_run_at": "2026-12-27T08:52:04.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
     "score": 27,
-    "label": "Centre / Neutre",
+    "label": "Centre droit",
     "right_themes_pct": 41,
     "neutral_themes_pct": 49,
     "left_themes_pct": 10,
-    "methodology": "Indice calculé de manière impartiale sur 163 bandeaux distincts (301 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 49% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 164 bandeaux distincts (303 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 49% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 34,
     "ai_score": 20,
-    "ai_justification": "L'échantillon analysé à cette heure nocturne se compose principalement de brèves d'actualité factuelles et sportives, sans orientation idéologique marquée ni ciblage partisan. L'absence de débats polémiques ou sociétaux ramène temporairement le curseur vers une neutralité relative.",
-    "ai_parties_study": "Aucune mention de La France Insoumise, de Jean-Luc Mélenchon, du Gouvernement ou des autres partis politiques n'est relevée dans les bandeaux capturés à 02:46, le contenu se limitant à des faits divers, des actualités internationales et du sport."
+    "ai_justification": "L'échantillon des bandeaux de cette tranche horaire se concentre principalement sur l'actualité sportive (rugby, football) et des faits divers (disparition), ainsi que sur des dépêches internationales factuelles. L'absence de sujets éminemment politiques ou polémiques dans ces extraits précis ne permet pas de caractériser un ancrage idéologique marqué, orientant le score vers un centre neutre avec une légère inclinaison contextuelle propre à la chaîne.",
+    "ai_parties_study": "Aucune mention de La France Insoumise, de Jean-Luc Mélenchon, du Gouvernement ou des autres partis politiques n'apparaît dans les bandeaux capturés pour cette période. Le traitement se limite strictement à l'information sportive et aux faits divers."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 14,
-      "weighted_share_pct": 24.3,
+      "weighted_share_pct": 24.1,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 36,
-      "weighted_share_pct": 21.3,
+      "weighted_share_pct": 21.1,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 44,
-      "weighted_share_pct": 17.9,
+      "unique_banners": 45,
+      "weighted_share_pct": 18.5,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 29,
-      "weighted_share_pct": 12.6,
+      "weighted_share_pct": 12.5,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 25,
-      "weighted_share_pct": 10.3,
+      "weighted_share_pct": 10.2,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -1753,7 +1753,7 @@
     },
     {
       "hour": "08h",
-      "count": 10
+      "count": 11
     },
     {
       "hour": "09h",
@@ -1935,7 +1935,7 @@
     },
     {
       "date": "2026-12-27",
-      "count": 2
+      "count": 3
     }
   ],
   "top_keywords": [
@@ -1988,9 +1988,61 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-27T03:41:57+01:00",
+  "updated_at": "2026-12-27T08:52:13+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 20,
+      "label_positionnement": "Centre droit",
+      "justification_impartiale": "L'échantillon des bandeaux de cette tranche horaire se concentre principalement sur l'actualité sportive (rugby, football) et des faits divers (disparition), ainsi que sur des dépêches internationales factuelles. L'absence de sujets éminemment politiques ou polémiques dans ces extraits précis ne permet pas de caractériser un ancrage idéologique marqué, orientant le score vers un centre neutre avec une légère inclinaison contextuelle propre à la chaîne.",
+      "etude_lfi_et_partis": "Aucune mention de La France Insoumise, de Jean-Luc Mélenchon, du Gouvernement ou des autres partis politiques n'apparaît dans les bandeaux capturés pour cette période. Le traitement se limite strictement à l'information sportive et aux faits divers.",
+      "resume_journee": "La matinale aborde des sujets sportifs majeurs, notamment les rencontres de rugby (Racing 92 contre Stade Français) et de football (Premier League), ainsi que l'évolution de l'enquête concernant la disparition de la jeune Joy.",
+      "themes_principaux": [
+        {
+          "theme": "Sport",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Racing 92",
+            "Stade Français",
+            "City",
+            "Arsenal"
+          ]
+        },
+        {
+          "theme": "Faits divers",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Disparition",
+            "Joy Valentin",
+            "Nancy",
+            "canal"
+          ]
+        },
+        {
+          "theme": "International",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Israël",
+            "Hezbollah",
+            "Liban"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "L'élargissement des recherches et la saisine de la section de recherche de Nancy suite à la disparition de Joy, 15 ans.",
+        "L'actualité sportive centrée sur le rugby francilien et le championnat anglais."
+      ],
+      "observation_editoriale": "La hiérarchie de l'information sur cet échantillon réduit privilégie le sport et le suivi des faits divers, délaissant temporairement le débat politique national.",
+      "date": "2026-12-27 08:52",
+      "day_only": "2026-12-27",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 3,
+      "last_banner_id": "2026-12-27-00164",
+      "generated_at": "2026-12-27T08:52:13+01:00"
+    },
     {
       "score_axe_politique": 20,
       "label_positionnement": "Centre / Neutre",
@@ -4108,46 +4160,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-12-15-00115",
       "generated_at": "2026-12-15T17:54:34+01:00"
-    },
-    {
-      "score_axe_politique": 45,
-      "label_positionnement": "Centre-droit à Droite conservatrice",
-      "justification_impartiale": "Le cadrage du bandeau met l'accent sur les perturbations de l'ordre public avec le blocage de l'université de Nantes, un thème récurrent dans l'agenda des médias de droite axé sur la continuité des services et la sécurité. Le fil d'actualité traite de manière factuelle de l'actualité internationale des géants de la tech au sommet du G20.",
-      "etude_lfi_et_partis": "À 08:05:04, aucun parti politique n'est directement nommé dans le bandeau. Toutefois, la couverture des blocages universitaires s'inscrit implicitement dans la critique des mouvements d'extrême gauche et des protestations étudiantes souvent associées à La France Insoumise par la chaîne.",
-      "resume_journee": "L'antenne traite du blocage persistant de l'université de Nantes à 08:05. En parallèle, le fil d'information rend compte de la présence des grands patrons de la tech (Musk, Altman, Cook) au dîner officiel du sommet du G20.",
-      "themes_principaux": [
-        {
-          "theme": "Ordre public et Éducation",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "Nantes",
-            "université",
-            "bloquée"
-          ]
-        },
-        {
-          "theme": "Économie et Tech internationale",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "G20",
-            "patrons",
-            "tech",
-            "Musk"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "NANTES : L'UNIVERSITÉ EST ENCORE BLOQUÉE !"
-      ],
-      "observation_editoriale": "Le choix d'accorder le titre principal du débat à la situation de blocage universitaire privilégie une entrée thématique sous l'angle du dysfonctionnement des institutions d'enseignement face aux mouvements sociaux.",
-      "date": "2026-12-15 08:05",
-      "day_only": "2026-12-15",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-12-15-00115",
-      "generated_at": "2026-12-15T08:05:22+01:00"
     }
   ]
 }
