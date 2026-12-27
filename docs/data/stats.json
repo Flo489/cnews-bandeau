@@ -1,37 +1,37 @@
 {
-  "total_unique_banners": 164,
-  "subject_banners_count": 141,
+  "total_unique_banners": 165,
+  "subject_banners_count": 142,
   "ticker_banners_count": 151,
   "capture_metrics": {
-    "total_frames_checked": 436,
-    "accepted_frames": 303,
-    "rejected_ads_or_jingles": 133,
+    "total_frames_checked": 439,
+    "accepted_frames": 304,
+    "rejected_ads_or_jingles": 135,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 105,
       "empty_ocr_text": 3,
-      "no_cnews_banner_bar": 24,
+      "no_cnews_banner_bar": 26,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-27T08:52:04.000+0100",
-    "last_status": "broadcast_captured"
+    "last_run_at": "2026-12-27T16:04:49.000+0100",
+    "last_status": "filtered:no_cnews_banner_bar"
   },
   "political_cursor": {
-    "score": 27,
-    "label": "Centre droit",
-    "right_themes_pct": 41,
-    "neutral_themes_pct": 49,
+    "score": 40,
+    "label": "Centre-droit à tendance institutionnelle",
+    "right_themes_pct": 40,
+    "neutral_themes_pct": 50,
     "left_themes_pct": 10,
-    "methodology": "Indice calculé de manière impartiale sur 164 bandeaux distincts (303 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 49% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 165 bandeaux distincts (304 échantillons pondérés par leur durée à l'antenne) : 40% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 50% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 34,
-    "ai_score": 20,
-    "ai_justification": "L'échantillon des bandeaux de cette tranche horaire se concentre principalement sur l'actualité sportive (rugby, football) et des faits divers (disparition), ainsi que sur des dépêches internationales factuelles. L'absence de sujets éminemment politiques ou polémiques dans ces extraits précis ne permet pas de caractériser un ancrage idéologique marqué, orientant le score vers un centre neutre avec une légère inclinaison contextuelle propre à la chaîne.",
-    "ai_parties_study": "Aucune mention de La France Insoumise, de Jean-Luc Mélenchon, du Gouvernement ou des autres partis politiques n'apparaît dans les bandeaux capturés pour cette période. Le traitement se limite strictement à l'information sportive et aux faits divers."
+    "ai_score": 45,
+    "ai_justification": "L'échantillon des bandeaux se concentre majoritairement sur des faits divers, de l'actualité internationale, des résultats sportifs et une amorce de débat sur l'argent public, sans orientation idéologique marquée sur ces segments précis.",
+    "ai_parties_study": "Aucune mention explicite de La France Insoumise, de Jean-Luc Mélenchon, de la Gauche, du Gouvernement ou du Rassemblement National dans les bandeaux capturés pour cet échantillon."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 14,
-      "weighted_share_pct": 24.1,
+      "weighted_share_pct": 24.0,
       "color": "#991b1b",
       "orientation": "droite"
     },
@@ -44,8 +44,8 @@
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 45,
-      "weighted_share_pct": 18.5,
+      "unique_banners": 46,
+      "weighted_share_pct": 18.8,
       "color": "#64748b",
       "orientation": "neutre"
     },
@@ -66,14 +66,14 @@
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 9.6,
+      "weighted_share_pct": 9.5,
       "color": "#2563eb",
       "orientation": "gauche"
     },
     {
       "theme": "Économie, Fiscalité & Carburants",
       "unique_banners": 7,
-      "weighted_share_pct": 4.0,
+      "weighted_share_pct": 3.9,
       "color": "#d97706",
       "orientation": "droite"
     }
@@ -1785,7 +1785,7 @@
     },
     {
       "hour": "16h",
-      "count": 8
+      "count": 9
     },
     {
       "hour": "17h",
@@ -1935,7 +1935,7 @@
     },
     {
       "date": "2026-12-27",
-      "count": 3
+      "count": 4
     }
   ],
   "top_keywords": [
@@ -1988,9 +1988,68 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-27T08:52:13+01:00",
+  "updated_at": "2026-12-27T16:04:59+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 45,
+      "label_positionnement": "Centre-droit à tendance institutionnelle",
+      "justification_impartiale": "L'échantillon des bandeaux se concentre majoritairement sur des faits divers, de l'actualité internationale, des résultats sportifs et une amorce de débat sur l'argent public, sans orientation idéologique marquée sur ces segments précis.",
+      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise, de Jean-Luc Mélenchon, de la Gauche, du Gouvernement ou du Rassemblement National dans les bandeaux capturés pour cet échantillon.",
+      "resume_journee": "L'antenne alterne entre actualité sportive (rugby, football), faits divers (enquête sur la disparition de Joy Valentin) et actualité internationale (frappes de l'armée israélienne au Liban), complétée par une amorce de débat sur l'argent public.",
+      "themes_principaux": [
+        {
+          "theme": "Sport",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Racing 92",
+            "Stade Français",
+            "City",
+            "Arsenal"
+          ]
+        },
+        {
+          "theme": "Faits divers",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Disparition",
+            "Joy Valentin",
+            "Nancy"
+          ]
+        },
+        {
+          "theme": "International",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Israël",
+            "Hezbollah",
+            "Liban"
+          ]
+        },
+        {
+          "theme": "Économie / Société",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Argent public"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Élargissement du périmètre de recherche et saisie de la section de recherche de Nancy dans l'affaire Joy Valentin",
+        "Frappe de l'armée israélienne visant un responsable du Hezbollah au Liban"
+      ],
+      "observation_editoriale": "Cet échantillon réduit présente une structure informationnelle classique axée sur le sport, les faits divers et l'actualité internationale, typique des tranches d'information continue hors grands rendez-vous politiques.",
+      "date": "2026-12-27 16:04",
+      "day_only": "2026-12-27",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 4,
+      "last_banner_id": "2026-12-27-00165",
+      "generated_at": "2026-12-27T16:04:59+01:00"
+    },
     {
       "score_axe_politique": 20,
       "label_positionnement": "Centre droit",
@@ -4120,46 +4179,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-12-16-00116",
       "generated_at": "2026-12-16T03:55:55+01:00"
-    },
-    {
-      "score_axe_politique": 55,
-      "label_positionnement": "Droite conservatrice",
-      "justification_impartiale": "Le choix de mettre en exergue le blocage d'une université souligne une préoccupation pour l'ordre public et le fonctionnement des institutions académiques, thématique récurrente dans le traitement médiatique de droite. L'absence de contexte sur les revendications sociales des étudiants renforce une lecture centrée sur la perturbation de l'ordre établi.",
-      "etude_lfi_et_partis": "Le traitement est factuel mais orienté par le choix du sujet : le blocage universitaire est souvent associé dans la ligne éditoriale de la chaîne aux mouvements de gauche radicale ou LFI, bien que ces derniers ne soient pas explicitement nommés à 08:05. Aucun autre parti n'est mentionné dans ce bandeau.",
-      "resume_journee": "La séquence se concentre sur deux axes : une problématique locale de blocage universitaire à Nantes et une actualité internationale liée à la présence de dirigeants de la tech au G20.",
-      "themes_principaux": [
-        {
-          "theme": "Ordre public et éducation",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "blocage",
-            "université",
-            "Nantes"
-          ]
-        },
-        {
-          "theme": "Économie et G20",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "G20",
-            "tech",
-            "Musk"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Blocage de l'université de Nantes",
-        "Participation des dirigeants de la tech au dîner officiel du G20"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information privilégie un fait divers national lié à l'ordre public plutôt que les enjeux diplomatiques globaux du G20, relégués au fil info.",
-      "date": "2026-12-15 17:54",
-      "day_only": "2026-12-15",
-      "model_used": "gemini-3.1-flash-lite",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-12-15-00115",
-      "generated_at": "2026-12-15T17:54:34+01:00"
     }
   ]
 }
