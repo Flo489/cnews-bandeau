@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 17,
-    "label": "Neutre / Factuel (Échantillon apolytique)",
+    "score": 27,
+    "label": "Centre / Neutre",
     "right_themes_pct": 41,
     "neutral_themes_pct": 49,
     "left_themes_pct": 10,
     "methodology": "Indice calculé de manière impartiale sur 163 bandeaux distincts (301 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 49% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 34,
-    "ai_score": 0,
-    "ai_justification": "Sur cet extrait nocturne composé de deux bandeaux, l'agenda est consacré à l'actualité sportive (rugby), aux faits divers (disparition) et à l'actualité internationale (Moyen-Orient). Aucune orientation politique, partisanerie ou cadrage idéologique spécifique n'est perceptible dans les titres diffusés.",
-    "ai_parties_study": "Aucune mention de La France Insoumise (LFI), de la Gauche, du Gouvernement ni de la Droite/RN n'est présente dans cet extrait capturé à 02h46. Le contenu est exempt de commentaires ou d'analyses politiques."
+    "ai_score": 20,
+    "ai_justification": "L'échantillon analysé à cette heure nocturne se compose principalement de brèves d'actualité factuelles et sportives, sans orientation idéologique marquée ni ciblage partisan. L'absence de débats polémiques ou sociétaux ramène temporairement le curseur vers une neutralité relative.",
+    "ai_parties_study": "Aucune mention de La France Insoumise, de Jean-Luc Mélenchon, du Gouvernement ou des autres partis politiques n'est relevée dans les bandeaux capturés à 02:46, le contenu se limitant à des faits divers, des actualités internationales et du sport."
   },
   "themes_breakdown": [
     {
@@ -1988,9 +1988,59 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-27T02:47:06+01:00",
+  "updated_at": "2026-12-27T03:41:57+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 20,
+      "label_positionnement": "Centre / Neutre",
+      "justification_impartiale": "L'échantillon analysé à cette heure nocturne se compose principalement de brèves d'actualité factuelles et sportives, sans orientation idéologique marquée ni ciblage partisan. L'absence de débats polémiques ou sociétaux ramène temporairement le curseur vers une neutralité relative.",
+      "etude_lfi_et_partis": "Aucune mention de La France Insoumise, de Jean-Luc Mélenchon, du Gouvernement ou des autres partis politiques n'est relevée dans les bandeaux capturés à 02:46, le contenu se limitant à des faits divers, des actualités internationales et du sport.",
+      "resume_journee": "L'antenne nocturne traite d'actualités variées comprenant le sport (rugby avec le Racing 92 et le Stade Français), un point sur la situation au Liban concernant l'armée israélienne et le Hezbollah, ainsi qu'une information sur une enquête de disparition.",
+      "themes_principaux": [
+        {
+          "theme": "Sport",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Racing 92",
+            "Stade Français",
+            "Rugby"
+          ]
+        },
+        {
+          "theme": "International",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Armée israélienne",
+            "Hezbollah",
+            "Liban"
+          ]
+        },
+        {
+          "theme": "Faits divers",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Disparition",
+            "Joy Valentin",
+            "Recherches"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Annonce de la rencontre sportive entre le Racing 92 et le Stade Français.",
+        "Point sur l'enquête de disparition concernant Joy Valentin et les recherches en cours."
+      ],
+      "observation_editoriale": "La hiérarchie de l'information à cette heure tardive met en avant le sport et les actualités internationales/faits divers de manière classique, loin des grands débats politiques diurnes.",
+      "date": "2026-12-27 03:41",
+      "day_only": "2026-12-27",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-27-00163",
+      "generated_at": "2026-12-27T03:41:57+01:00"
+    },
     {
       "score_axe_politique": 0,
       "label_positionnement": "Neutre / Factuel (Échantillon apolytique)",
@@ -4098,47 +4148,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-12-15-00115",
       "generated_at": "2026-12-15T08:05:22+01:00"
-    },
-    {
-      "score_axe_politique": 20,
-      "label_positionnement": "Centre droit / Divertissement",
-      "justification_impartiale": "Le positionnement reflète une séquence centrée sur la culture et le divertissement (invitation d'un humoriste des Chevaliers du Fiel) combinée à de l'actualité internationale factuelle, sans orientation idéologique marquée sur cette tranche horaire précise.",
-      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise, de la gauche, du gouvernement ou du Rassemblement National dans les bandeaux capturés à 10:36, l'antenne étant consacrée à un entretien culturel et à des brèves internationales (Yémen, Espagne).",
-      "resume_journee": "L'antenne alterne entre l'actualité internationale (frappe au Yémen, transition politique en Espagne) et une séquence culturelle avec l'humoriste Éric Carrière du duo Les Chevaliers du Fiel.",
-      "themes_principaux": [
-        {
-          "theme": "Culture et Divertissement",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Chevaliers du Fiel",
-            "vacances à Dubaï",
-            "humoriste"
-          ]
-        },
-        {
-          "theme": "International",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Yémen",
-            "Arabie saoudite",
-            "Espagne",
-            "passation de pouvoir"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Intervention de l'humoriste Éric Carrière sur le plateau à propos du spectacle Les Chevaliers du Fiel",
-        "Fil d'actualité internationale mentionnant une frappe au Yémen et la situation politique en Espagne"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information associe un traitement classique de l'actualité géopolitique à une interview d'invité culturel, constituant une pause non polémique dans la grille des programmes.",
-      "date": "2026-12-14 11:54",
-      "day_only": "2026-12-14",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-12-14-00114",
-      "generated_at": "2026-12-14T11:54:03+01:00"
     }
   ]
 }
