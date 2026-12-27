@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-27-00163",
+    "date_local": "2026-12-27",
+    "first_seen": "2026-12-27T02:46:52+01:00",
+    "last_seen": "2026-12-27T02:46:52+01:00",
+    "sample_count": 1,
+    "ticker_text": "DISPARITION La trottinette et le téléphone de Joy Valentin ont été retrouvés dans un canal, le périmètre de recherche a été élargi.",
+    "subject_surtitre": "",
+    "subject_title": "LE RACING 92 RECOIT LE STADE FRANCAIS CE DIMANCHE",
+    "show_name": "L'ÉDITION DE LA NUIT",
+    "source_id": "x3b68jn",
+    "primary_theme": "Actualité générale & Société",
+    "orientation": "neutre",
+    "axis_score": 0,
+    "parties": []
+  },
+  {
+    "id": "2026-12-27-00162",
+    "date_local": "2026-12-27",
+    "first_seen": "2026-12-27T02:46:46+01:00",
+    "last_seen": "2026-12-27T02:46:46+01:00",
+    "sample_count": 1,
+    "ticker_text": "INTERNATIONAL L'armée israélienne dit avoir frappé un haut responsable militaire du Hezbollah dans le centre du Liban.",
+    "subject_surtitre": "",
+    "subject_title": "LE RACING 92 RECOIT LE STADE FRANÇAIS CE DIMANCHE",
+    "show_name": "L'ÉDITION DE LA NUIT",
+    "source_id": "x3b68jn",
+    "primary_theme": "Actualité générale & Société",
+    "orientation": "neutre",
+    "axis_score": 0,
+    "parties": []
+  },
+  {
     "id": "2026-12-26-00161",
     "date_local": "2026-12-26",
     "first_seen": "2026-12-26T19:28:55+01:00",

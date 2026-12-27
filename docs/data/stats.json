@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 161,
-  "subject_banners_count": 138,
-  "ticker_banners_count": 148,
+  "total_unique_banners": 163,
+  "subject_banners_count": 140,
+  "ticker_banners_count": 150,
   "capture_metrics": {
-    "total_frames_checked": 432,
-    "accepted_frames": 299,
+    "total_frames_checked": 434,
+    "accepted_frames": 301,
     "rejected_ads_or_jingles": 133,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 105,
@@ -12,61 +12,61 @@
       "no_cnews_banner_bar": 24,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-26T23:21:37.000+0100",
-    "last_status": "filtered:no_cnews_banner_bar"
+    "last_run_at": "2026-12-27T02:46:52.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 40,
-    "label": "Centre-droite à droite",
+    "score": 17,
+    "label": "Neutre / Factuel (Échantillon apolytique)",
     "right_themes_pct": 41,
     "neutral_themes_pct": 49,
     "left_themes_pct": 10,
-    "methodology": "Indice calculé de manière impartiale sur 161 bandeaux distincts (299 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 49% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 163 bandeaux distincts (301 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 49% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 34,
-    "ai_score": 45,
-    "ai_justification": "L'antenne accorde une place importante aux faits divers, à la sécurité et à des sujets culturels ou sociétaux variés, typiques de la ligne éditoriale de la chaîne. Les thématiques internationales (Finlande, Ukraine) et locales se mêlent sans qu'un clivage partisan explicite ne domine dans les bandeaux fournis pour cette séquence horaire.",
-    "ai_parties_study": "Aucune mention explicite de La France Insoumise (LFI), de Jean-Luc Mélenchon, du Gouvernement ou d'autres partis politiques n'apparaît dans les bandeaux capturés pour cette tranche horaire. Le traitement se concentre sur des faits divers, des actualités internationales et des sujets culturels."
+    "ai_score": 0,
+    "ai_justification": "Sur cet extrait nocturne composé de deux bandeaux, l'agenda est consacré à l'actualité sportive (rugby), aux faits divers (disparition) et à l'actualité internationale (Moyen-Orient). Aucune orientation politique, partisanerie ou cadrage idéologique spécifique n'est perceptible dans les titres diffusés.",
+    "ai_parties_study": "Aucune mention de La France Insoumise (LFI), de la Gauche, du Gouvernement ni de la Droite/RN n'est présente dans cet extrait capturé à 02h46. Le contenu est exempt de commentaires ou d'analyses politiques."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 14,
-      "weighted_share_pct": 24.4,
+      "weighted_share_pct": 24.3,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 36,
-      "weighted_share_pct": 21.4,
+      "weighted_share_pct": 21.3,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 42,
-      "weighted_share_pct": 17.4,
+      "unique_banners": 44,
+      "weighted_share_pct": 17.9,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 29,
-      "weighted_share_pct": 12.7,
+      "weighted_share_pct": 12.6,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 25,
-      "weighted_share_pct": 10.4,
+      "weighted_share_pct": 10.3,
       "color": "#475569",
       "orientation": "neutre"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 9.7,
+      "weighted_share_pct": 9.6,
       "color": "#2563eb",
       "orientation": "gauche"
     },
@@ -1729,7 +1729,7 @@
     },
     {
       "hour": "02h",
-      "count": 14
+      "count": 16
     },
     {
       "hour": "03h",
@@ -1817,10 +1817,6 @@
     }
   ],
   "daily_counts": [
-    {
-      "date": "2026-11-27",
-      "count": 4
-    },
     {
       "date": "2026-11-28",
       "count": 2
@@ -1936,6 +1932,10 @@
     {
       "date": "2026-12-26",
       "count": 6
+    },
+    {
+      "date": "2026-12-27",
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1972,6 +1972,10 @@
       "count": 12
     },
     {
+      "keyword": "français",
+      "count": 11
+    },
+    {
       "keyword": "justice",
       "count": 11
     },
@@ -1982,15 +1986,62 @@
     {
       "keyword": "antiblanc",
       "count": 10
-    },
-    {
-      "keyword": "sopo",
-      "count": 10
     }
   ],
-  "updated_at": "2026-12-26T23:21:42+01:00",
+  "updated_at": "2026-12-27T02:47:06+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 0,
+      "label_positionnement": "Neutre / Factuel (Échantillon apolytique)",
+      "justification_impartiale": "Sur cet extrait nocturne composé de deux bandeaux, l'agenda est consacré à l'actualité sportive (rugby), aux faits divers (disparition) et à l'actualité internationale (Moyen-Orient). Aucune orientation politique, partisanerie ou cadrage idéologique spécifique n'est perceptible dans les titres diffusés.",
+      "etude_lfi_et_partis": "Aucune mention de La France Insoumise (LFI), de la Gauche, du Gouvernement ni de la Droite/RN n'est présente dans cet extrait capturé à 02h46. Le contenu est exempt de commentaires ou d'analyses politiques.",
+      "resume_journee": "Les bandeaux mettent en avant l'affiche de Top 14 entre le Racing 92 et le Stade Français. Le fil d'information déroule des brèves consacrées à une frappe militaire israélienne au Liban et aux recherches concernant la disparition de Joy Valentin.",
+      "themes_principaux": [
+        {
+          "theme": "Sport (Rugby)",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Racing 92",
+            "Stade Français",
+            "rugby"
+          ]
+        },
+        {
+          "theme": "International / Géopolitique",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "armée israélienne",
+            "Hezbollah",
+            "Liban"
+          ]
+        },
+        {
+          "theme": "Faits divers / Disparition",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "disparition",
+            "trottinette",
+            "canal"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Annonce du match de rugby Racing 92 / Stade Français",
+        "Frappe de l'armée israélienne visant un responsable du Hezbollah au Liban",
+        "Progression de l'enquête sur la disparition de Joy Valentin après la découverte d'effets personnels"
+      ],
+      "observation_editoriale": "Séquence nocturne factuelle et apolitique ne présentant pas de hiérarchisation orientée de l'information politique.",
+      "date": "2026-12-27 02:47",
+      "day_only": "2026-12-27",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-27-00163",
+      "generated_at": "2026-12-27T02:47:06+01:00"
+    },
     {
       "score_axe_politique": 45,
       "label_positionnement": "Centre-droite à droite",
@@ -4088,49 +4139,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-12-14-00114",
       "generated_at": "2026-12-14T11:54:03+01:00"
-    },
-    {
-      "score_axe_politique": 0,
-      "label_positionnement": "Neutre / Culture & Actualité internationale",
-      "justification_impartiale": "Les deux bandeaux capturés à 10:36 présentent un plateau consacré au divertissement et à la culture avec l'humoriste Éric Carrière, associé à un fil d'information strictement factuel sur la politique étrangère (Yémen, Espagne). En l'absence de thèmes clivants ou de cadrage orienté sur la politique intérieure française dans cette séquence, le positionnement est factuellement neutre.",
-      "etude_lfi_et_partis": "À 10:36, aucune mention ni critique ne vise La France Insoumise (LFI), Jean-Luc Mélenchon, le Gouvernement français ou la Droite/RN. Le seul sujet partisan abordé concerne la politique intérieure espagnole (passation de pouvoir entre Pedro Sánchez et Alberto Núñez Feijóo), traité sur un ton purement factuel et descriptif dans le bandeau déroulant.",
-      "resume_journee": "La séquence analysée est centrée sur un échange culturel avec le duo d'humoristes Les Chevaliers du Fiel pour leur spectacle 'Vacances à Dubaï'. En bas d'écran, le fil d'information égrène des dépêches internationales factuelles concernant un bombardement au Yémen et la transition politique en Espagne.",
-      "themes_principaux": [
-        {
-          "theme": "Culture & Divertissement",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Les Chevaliers du Fiel",
-            "Éric Carrière",
-            "humoriste",
-            "Vacances à Dubaï"
-          ]
-        },
-        {
-          "theme": "Actualité internationale & Géopolitique",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Yémen",
-            "Arabie saoudite",
-            "Espagne",
-            "Pedro Sanchez",
-            "Feijoo"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Séquence plateau : Entretien avec l'humoriste Éric Carrière au sujet du spectacle 'Vacances à Dubaï'",
-        "Fil d'info : Frappe au Yémen attribuée à l'Arabie saoudite et passation de pouvoir en Espagne"
-      ],
-      "observation_editoriale": "On observe une dissociation nette entre le sujet principal du plateau, dédié au divertissement et au spectacle vivant à cette heure matinale, et le fil d'actualité secondaire qui traite d'affaires internationales graves de manière synthétique et factuelle.",
-      "date": "2026-12-14 10:36",
-      "day_only": "2026-12-14",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-12-14-00114",
-      "generated_at": "2026-12-14T10:36:56+01:00"
     }
   ]
 }
