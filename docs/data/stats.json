@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 165,
-  "subject_banners_count": 142,
-  "ticker_banners_count": 151,
+  "total_unique_banners": 166,
+  "subject_banners_count": 143,
+  "ticker_banners_count": 152,
   "capture_metrics": {
-    "total_frames_checked": 439,
-    "accepted_frames": 304,
+    "total_frames_checked": 440,
+    "accepted_frames": 305,
     "rejected_ads_or_jingles": 135,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 105,
@@ -12,40 +12,40 @@
       "no_cnews_banner_bar": 26,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-27T16:04:49.000+0100",
-    "last_status": "filtered:no_cnews_banner_bar"
+    "last_run_at": "2026-12-27T20:41:49.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 40,
-    "label": "Centre-droit à tendance institutionnelle",
-    "right_themes_pct": 40,
-    "neutral_themes_pct": 50,
+    "score": 27,
+    "label": "Centre-droit modéré",
+    "right_themes_pct": 41,
+    "neutral_themes_pct": 49,
     "left_themes_pct": 10,
-    "methodology": "Indice calculé de manière impartiale sur 165 bandeaux distincts (304 échantillons pondérés par leur durée à l'antenne) : 40% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 50% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 166 bandeaux distincts (305 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 49% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 34,
-    "ai_score": 45,
-    "ai_justification": "L'échantillon des bandeaux se concentre majoritairement sur des faits divers, de l'actualité internationale, des résultats sportifs et une amorce de débat sur l'argent public, sans orientation idéologique marquée sur ces segments précis.",
-    "ai_parties_study": "Aucune mention explicite de La France Insoumise, de Jean-Luc Mélenchon, de la Gauche, du Gouvernement ou du Rassemblement National dans les bandeaux capturés pour cet échantillon."
+    "ai_score": 20,
+    "ai_justification": "L'échantillon analysé présente une prédominance de sujets sportifs, de faits divers et de patrimoine historique, s'éloignant des polémiques politiques habituelles de la chaîne. Le score reflète une neutralité factuelle sur ces séquences spécifiques, bien que le choix des sujets privilégie une approche conservatrice axée sur la préservation du patrimoine et la gestion des deniers publics.",
+    "ai_parties_study": "Aucune mention explicite de La France Insoumise, de la Gauche, du Gouvernement ou du Rassemblement National n'est relevée dans les bandeaux fournis. Le traitement est exclusivement informatif et factuel, sans tonalité partisane ou critique envers les forces politiques."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 14,
-      "weighted_share_pct": 24.0,
+      "weighted_share_pct": 23.9,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 36,
-      "weighted_share_pct": 21.1,
+      "weighted_share_pct": 21.0,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 46,
-      "weighted_share_pct": 18.8,
+      "weighted_share_pct": 18.7,
       "color": "#64748b",
       "orientation": "neutre"
     },
@@ -72,8 +72,8 @@
     },
     {
       "theme": "Économie, Fiscalité & Carburants",
-      "unique_banners": 7,
-      "weighted_share_pct": 3.9,
+      "unique_banners": 8,
+      "weighted_share_pct": 4.3,
       "color": "#d97706",
       "orientation": "droite"
     }
@@ -1801,7 +1801,7 @@
     },
     {
       "hour": "20h",
-      "count": 11
+      "count": 12
     },
     {
       "hour": "21h",
@@ -1935,7 +1935,7 @@
     },
     {
       "date": "2026-12-27",
-      "count": 4
+      "count": 5
     }
   ],
   "top_keywords": [
@@ -1968,12 +1968,12 @@
       "count": 12
     },
     {
-      "keyword": "trump",
+      "keyword": "français",
       "count": 12
     },
     {
-      "keyword": "français",
-      "count": 11
+      "keyword": "trump",
+      "count": 12
     },
     {
       "keyword": "justice",
@@ -1988,9 +1988,61 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-27T16:04:59+01:00",
+  "updated_at": "2026-12-27T20:42:05+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 20,
+      "label_positionnement": "Centre-droit modéré",
+      "justification_impartiale": "L'échantillon analysé présente une prédominance de sujets sportifs, de faits divers et de patrimoine historique, s'éloignant des polémiques politiques habituelles de la chaîne. Le score reflète une neutralité factuelle sur ces séquences spécifiques, bien que le choix des sujets privilégie une approche conservatrice axée sur la préservation du patrimoine et la gestion des deniers publics.",
+      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise, de la Gauche, du Gouvernement ou du Rassemblement National n'est relevée dans les bandeaux fournis. Le traitement est exclusivement informatif et factuel, sans tonalité partisane ou critique envers les forces politiques.",
+      "resume_journee": "La programmation se concentre sur l'actualité sportive, le suivi d'une enquête judiciaire concernant une disparition, et des sujets de société comme la gestion des fonds publics et la préservation du patrimoine gaullien. Un fait divers international tragique au Cameroun complète ce panorama.",
+      "themes_principaux": [
+        {
+          "theme": "Sport",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Racing 92",
+            "Stade Français",
+            "City",
+            "Arsenal"
+          ]
+        },
+        {
+          "theme": "Faits divers",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Disparition",
+            "Joy Valentin",
+            "Enquête"
+          ]
+        },
+        {
+          "theme": "Patrimoine et Société",
+          "occurrences": 2,
+          "orientation": "droite",
+          "mots_cles": [
+            "Colombey",
+            "De Gaulle",
+            "Argent public"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Disparition de Joy Valentin : élargissement des recherches",
+        "Préservation de la maison du Général de Gaulle à Colombey",
+        "Bilan humain tragique lors d'un concert à Yaoundé"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information est ici classique, privilégiant le sport et les faits divers, ce qui contraste avec la ligne éditoriale habituelle de la chaîne centrée sur le débat politique et sociétal.",
+      "date": "2026-12-27 20:42",
+      "day_only": "2026-12-27",
+      "model_used": "gemini-3.1-flash-lite",
+      "banners_analyzed": 5,
+      "last_banner_id": "2026-12-27-00166",
+      "generated_at": "2026-12-27T20:42:05+01:00"
+    },
     {
       "score_axe_politique": 45,
       "label_positionnement": "Centre-droit à tendance institutionnelle",
@@ -4139,46 +4191,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-12-16-00116",
       "generated_at": "2026-12-16T11:14:49+01:00"
-    },
-    {
-      "score_axe_politique": 5,
-      "label_positionnement": "Neutre / Informatif",
-      "justification_impartiale": "Le contenu analysé se limite à une information sportive et une brève factuelle concernant une transition administrative au sein de l'Association des Maires de France. L'absence de commentaire éditorial ou de cadrage idéologique sur ces sujets ne permet pas de déceler un biais politique marqué sur ce créneau horaire.",
-      "etude_lfi_et_partis": "Le Parti Socialiste (PS) est mentionné de manière neutre à 03:55:34 dans le cadre d'une succession institutionnelle (J.F. Debat remplaçant D. Lisnard à l'AMF). Aucune mention de LFI, du Gouvernement ou du RN n'est relevée dans ce segment.",
-      "resume_journee": "La séquence se concentre sur un résultat sportif concernant l'équipe de France de handball féminin et sur une information institutionnelle relative à la gouvernance de l'Association des Maires de France.",
-      "themes_principaux": [
-        {
-          "theme": "Sport",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Euro",
-            "Handball",
-            "Bleues"
-          ]
-        },
-        {
-          "theme": "Politique institutionnelle",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "AMF",
-            "Lisnard",
-            "Debat"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Résultat de l'Euro de handball féminin",
-        "Changement de présidence à l'Association des Maires de France"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information est ici purement factuelle, traitant d'une dépêche d'agence sans mise en perspective polémique ou éditoriale.",
-      "date": "2026-12-16 03:55",
-      "day_only": "2026-12-16",
-      "model_used": "gemini-3.1-flash-lite",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-12-16-00116",
-      "generated_at": "2026-12-16T03:55:55+01:00"
     }
   ]
 }

@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-27-00166",
+    "date_local": "2026-12-27",
+    "first_seen": "2026-12-27T20:41:49+01:00",
+    "last_seen": "2026-12-27T20:41:49+01:00",
+    "sample_count": 1,
+    "ticker_text": "CAMEROUN Le bilan du mouvement de foule survenu hier soir à Yaoundé, lors du concert du rappeur francais Tiakola, s’est alourdi à 21 morts.",
+    "subject_surtitre": "MARC WARNOD CHEF D'ENTREPRISE",
+    "subject_title": "COLOMBEY : LA MAISON DU GÊNÊRAL DE GAULLE PRESERVÉE",
+    "show_name": "L'HEURE WEEK-END DES PROS 2",
+    "source_id": "x3b68jn",
+    "primary_theme": "Économie, Fiscalité & Carburants",
+    "orientation": "droite",
+    "axis_score": 35,
+    "parties": []
+  },
+  {
     "id": "2026-12-27-00165",
     "date_local": "2026-12-27",
     "first_seen": "2026-12-27T16:04:43+01:00",
