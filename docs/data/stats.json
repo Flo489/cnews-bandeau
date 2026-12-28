@@ -16,16 +16,16 @@
     "last_status": "filtered:no_cnews_logo_ad_or_jingle"
   },
   "political_cursor": {
-    "score": 27,
-    "label": "Centre-droit modéré",
+    "score": 32,
+    "label": "Centre-droit / Conservatisme modéré",
     "right_themes_pct": 41,
     "neutral_themes_pct": 49,
     "left_themes_pct": 10,
     "methodology": "Indice calculé de manière impartiale sur 166 bandeaux distincts (305 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 49% sur l'actualité internationale ou institutionnelle factuelle, et 10% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 34,
-    "ai_score": 20,
-    "ai_justification": "L'échantillon analysé présente une prédominance de sujets sportifs, de faits divers et de patrimoine historique, s'éloignant des polémiques politiques habituelles de la chaîne. Le score reflète une neutralité factuelle sur ces séquences spécifiques, bien que le choix des sujets privilégie une approche conservatrice axée sur la préservation du patrimoine et la gestion des deniers publics.",
-    "ai_parties_study": "Aucune mention explicite de La France Insoumise, de la Gauche, du Gouvernement ou du Rassemblement National n'est relevée dans les bandeaux fournis. Le traitement est exclusivement informatif et factuel, sans tonalité partisane ou critique envers les forces politiques."
+    "ai_score": 30,
+    "ai_justification": "L'échantillon analysé présente une dominante de sujets neutres (sport, fait divers) combinée à des choix d'agenda caractérisés par le traitement des finances publiques et de la mémoire patrimoniale gaulliste. L'invitation d'un chef d'entreprise et le cadrage sur la gestion de l'argent public traduisent une sensibilité économique libérale-conservatrice.",
+    "ai_parties_study": "Aucune mention explicite de La France Insoumise (LFI), de Jean-Luc Mélenchon ni d'autres formations politiques partisanes n'apparaît dans cet échantillon de bandeaux. Le traitement politique s'effectue sous l'angle thématique et institutionnel, notamment à 16:04:43 (Argent public) et à 20:41:49 (Mémoire du Général de Gaulle)."
   },
   "themes_breakdown": [
     {
@@ -1988,9 +1988,80 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-28T00:19:26+01:00",
+  "updated_at": "2026-12-28T04:01:43+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 30,
+      "label_positionnement": "Centre-droit / Conservatisme modéré",
+      "justification_impartiale": "L'échantillon analysé présente une dominante de sujets neutres (sport, fait divers) combinée à des choix d'agenda caractérisés par le traitement des finances publiques et de la mémoire patrimoniale gaulliste. L'invitation d'un chef d'entreprise et le cadrage sur la gestion de l'argent public traduisent une sensibilité économique libérale-conservatrice.",
+      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise (LFI), de Jean-Luc Mélenchon ni d'autres formations politiques partisanes n'apparaît dans cet échantillon de bandeaux. Le traitement politique s'effectue sous l'angle thématique et institutionnel, notamment à 16:04:43 (Argent public) et à 20:41:49 (Mémoire du Général de Gaulle).",
+      "resume_journee": "La séquence étudiée est partagée entre le suivi de l'actualité sportive et des faits divers (disparition de Joy, drame au Cameroun), complétée par des débats thématiques axés sur l'économie publique et le patrimoine national.",
+      "themes_principaux": [
+        {
+          "theme": "Sport",
+          "occurrences": 3,
+          "orientation": "neutre",
+          "mots_cles": [
+            "racing 92",
+            "stade français",
+            "city",
+            "arsenal"
+          ]
+        },
+        {
+          "theme": "Faits divers et disparitions",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "disparition",
+            "joy valentin",
+            "recherches",
+            "cameroun"
+          ]
+        },
+        {
+          "theme": "Finances publiques",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "argent public",
+            "chef d'entreprise"
+          ]
+        },
+        {
+          "theme": "Patrimoine et Mémoire nationale",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "colombey",
+            "général de gaulle",
+            "préservée"
+          ]
+        },
+        {
+          "theme": "International et Géopolitique",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "armée israélienne",
+            "hezbollah",
+            "liban"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Séquence consacrée à la préservation de la maison du Général de Gaulle à Colombey (20:41:49)",
+        "Thématique dédiée à la gestion de l'argent public (16:04:43)"
+      ],
+      "observation_editoriale": "L'antenne accorde une place importante à l'information factuelle sportive et sociétale en dehors des heures de grande écoute, avant de resserrer son agenda éditorial sur des enjeux fiscaux et patrimoniaux lors des tranches d'information de l'après-midi et du soir.",
+      "date": "2026-12-27 04:01",
+      "day_only": "2026-12-27",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 5,
+      "last_banner_id": "2026-12-27-00166",
+      "generated_at": "2026-12-28T04:01:43+01:00"
+    },
     {
       "score_axe_politique": 20,
       "label_positionnement": "Centre-droit modéré",
@@ -4151,46 +4222,6 @@
       "banners_analyzed": 3,
       "last_banner_id": "2026-12-16-00118",
       "generated_at": "2026-12-16T15:10:41+01:00"
-    },
-    {
-      "score_axe_politique": 0,
-      "label_positionnement": "Neutre / Information factuelle et sportive",
-      "justification_impartiale": "L'unique bandeau disponible traite d'un résultat sportif (handball féminin) et d'une actualité institutionnelle factuelle relative à la présidence de l'Association des Maires de France (AMF). En l'absence de thèmes idéologiques ou de cadrage orienté, le traitement reste strictement neutre.",
-      "etude_lfi_et_partis": "La France Insoumise (LFI) n'est pas mentionnée dans la séquence capturée. Le fil d'information aborde la politique locale/institutionnelle à 03:55:34 en mentionnant le passage de relais temporaire entre David Lisnard (LR) et Jean-François Debat (PS) à la tête de l'AMF, sur un ton factuel et descriptif.",
-      "resume_journee": "La séquence analysée est centrée sur le bilan sportif de l'équipe de France féminine de handball à l'Euro. En fil d'information, la chaîne fait part d'un changement de gouvernance temporaire au sein de l'Association des Maires de France.",
-      "themes_principaux": [
-        {
-          "theme": "Sport (Euro de Handball)",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "EURO DE HANDBALL",
-            "BLEUES"
-          ]
-        },
-        {
-          "theme": "Vie politique & Institutionnelle",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "AMF",
-            "Lisnard",
-            "PS",
-            "J.F. Debat"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Euro de handball : retour sur le parcours des Bleues",
-        "Mise en réserve de David Lisnard à la présidence de l'AMF au profit de Jean-François Debat (PS)"
-      ],
-      "observation_editoriale": "Échantillon composé d'une seule capture associant un titre principal consacré au sport et un fil d'actualité factuel sur la politique institutionnelle locale, sans polarisation observable.",
-      "date": "2026-12-16 11:14",
-      "day_only": "2026-12-16",
-      "model_used": "gemini-3.5-flash",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-12-16-00116",
-      "generated_at": "2026-12-16T11:14:49+01:00"
     }
   ]
 }
