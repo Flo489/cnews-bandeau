@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 40,
-    "label": "Droite critique & Thématique sécuritaire",
+    "score": 50,
+    "label": "Droite",
     "right_themes_pct": 41,
     "neutral_themes_pct": 50,
     "left_themes_pct": 9,
     "methodology": "Indice calculé de manière impartiale sur 168 bandeaux distincts (307 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 50% sur l'actualité internationale ou institutionnelle factuelle, et 9% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 34,
-    "ai_score": 45,
-    "ai_justification": "Le titre de débat aborde la question du coût des émeutes en adoptant un cadrage critique vis-à-vis du gouvernement, accusé de faire peser la charge financière sur les travailleurs. La thématique des émeutes relève de l'agenda sécuritaire tout en exploitant le levier du ras-le-bol fiscal, récurrent sur la droite du spectre politique.",
-    "ai_parties_study": "À 04:59, le gouvernement est ciblé à travers la présence d'Éléonore Caroit (ministre déléguée), avec un cadrage défavorable quant à sa politique budgétaire et fiscale ('L'État fait payer les travailleurs'). Aucune mention explicite de La France Insoumise ou des partis de gauche n'apparaît dans cet unique extrait."
+    "ai_score": 65,
+    "ai_justification": "Le traitement de l'actualité met en avant une critique de la gestion étatique à travers le prisme de la fiscalité pesant sur les travailleurs. Le choix du cadrage lexical autour de la garantie émeutes oriente le débat vers les conséquences économiques des troubles urbains.",
+    "ai_parties_study": "Aucune mention explicite de La France Insoumise ou d'autres partis politiques dans ce bandeau unique de début de matinée à 04:59, l'accent étant mis sur une critique de l'action ministérielle et des répercussions pour les travailleurs."
   },
   "themes_breakdown": [
     {
@@ -2004,9 +2004,38 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-29T05:00:11+01:00",
+  "updated_at": "2026-12-29T05:47:22+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 65,
+      "label_positionnement": "Droite",
+      "justification_impartiale": "Le traitement de l'actualité met en avant une critique de la gestion étatique à travers le prisme de la fiscalité pesant sur les travailleurs. Le choix du cadrage lexical autour de la garantie émeutes oriente le débat vers les conséquences économiques des troubles urbains.",
+      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise ou d'autres partis politiques dans ce bandeau unique de début de matinée à 04:59, l'accent étant mis sur une critique de l'action ministérielle et des répercussions pour les travailleurs.",
+      "resume_journee": "La matinale aborde les questions économiques et les conséquences financières des émeutes pour les travailleurs, en lien avec les déclarations ministérielles.",
+      "themes_principaux": [
+        {
+          "theme": "Économie et Fiscalité",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "travailleurs",
+            "État",
+            "garantie émeutes"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Garantie émeutes : L'État fait payer les travailleurs"
+      ],
+      "observation_editoriale": "Le flux d'information matinal s'ouvre sur un angle contestataire de la politique gouvernementale en matière d'indemnisation des émeutes, ciblant la charge financière reportée sur les actifs.",
+      "date": "2026-12-29 05:47",
+      "day_only": "2026-12-29",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-29-00168",
+      "generated_at": "2026-12-29T05:47:22+01:00"
+    },
     {
       "score_axe_politique": 45,
       "label_positionnement": "Droite critique & Thématique sécuritaire",
@@ -4155,56 +4184,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-12-17-00122",
       "generated_at": "2026-12-17T04:23:22+01:00"
-    },
-    {
-      "score_axe_politique": 30,
-      "label_positionnement": "Centre-droit / Neutre",
-      "justification_impartiale": "Le contenu principal est axé sur une thématique sociétale et culturelle (le style BCBG), ce qui neutralise temporairement le positionnement politique habituel de la chaîne. La mention du RN dans le fil info est traitée de manière factuelle et procédurale, sans commentaire éditorial associé.",
-      "etude_lfi_et_partis": "La France Insoumise et la gauche ne sont pas mentionnées dans ces bandeaux. Le Rassemblement National est évoqué à 03:33:46 via une information judiciaire factuelle concernant le pourvoi en cassation de Marine Le Pen. Le traitement est neutre et purement informatif.",
-      "resume_journee": "La séquence se concentre sur une analyse lexicale et sociologique du style BCBG. Le fil d'actualité complète ces informations par un point sur une procédure judiciaire concernant le RN et un échange de prisonniers entre l'Ukraine et la Russie.",
-      "themes_principaux": [
-        {
-          "theme": "Société et culture",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "BCBG",
-            "lexique",
-            "style"
-          ]
-        },
-        {
-          "theme": "Justice",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "RN",
-            "Marine Le Pen",
-            "Cour de cassation"
-          ]
-        },
-        {
-          "theme": "International",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "Ukraine",
-            "Russie",
-            "prisonniers"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Analyse du lexique BCBG par Aymeric Mantoux",
-        "Calendrier judiciaire du pourvoi de Marine Le Pen fixé au 4 mars"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information privilégie un sujet de divertissement culturel en plateau, reléguant les actualités politiques et internationales au fil défilant, ce qui est conforme à une programmation de nuit.",
-      "date": "2026-12-17 03:34",
-      "day_only": "2026-12-17",
-      "model_used": "gemini-3.1-flash-lite",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-12-17-00122",
-      "generated_at": "2026-12-17T03:34:10+01:00"
     }
   ]
 }
