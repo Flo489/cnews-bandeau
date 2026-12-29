@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-29-00168",
+    "date_local": "2026-12-29",
+    "first_seen": "2026-12-29T04:59:55+01:00",
+    "last_seen": "2026-12-29T04:59:55+01:00",
+    "sample_count": 1,
+    "ticker_text": "",
+    "subject_surtitre": "ELEONORE CAROIT MINISTRE DELÉGUEE AUX AFFAIRES ÉTRANGÉRES",
+    "subject_title": "GARANTIE ÉMEUTES : L'ÉTAT FAIT PAYER LES TRAVAILLEURS",
+    "show_name": "LE GRAND RENDEZ-VOUS",
+    "source_id": "x3b68jn",
+    "primary_theme": "Sécurité, Justice & Ordre public",
+    "orientation": "droite",
+    "axis_score": 65,
+    "parties": [
+      {
+        "party_id": "GOUV",
+        "party_name": "Gouvernement & Camp présidentiel",
+        "party_short": "Gouvernement / Macron",
+        "stance": "Neutre / Factuel",
+        "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence).",
+        "hour": "04h",
+        "excerpt": "ELEONORE CAROIT MINISTRE DELÉGUEE AUX AFFAIRES ÉTRANGÉRES — GARANTIE ÉMEUTES : L'ÉTAT FAIT PAYER LES TRAVAILLEURS"
+      }
+    ]
+  },
+  {
     "id": "2026-12-28-00167",
     "date_local": "2026-12-28",
     "first_seen": "2026-12-28T22:35:04+01:00",

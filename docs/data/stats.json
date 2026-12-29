@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 167,
-  "subject_banners_count": 144,
+  "total_unique_banners": 168,
+  "subject_banners_count": 145,
   "ticker_banners_count": 152,
   "capture_metrics": {
-    "total_frames_checked": 449,
-    "accepted_frames": 306,
+    "total_frames_checked": 450,
+    "accepted_frames": 307,
     "rejected_ads_or_jingles": 143,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 113,
@@ -12,47 +12,47 @@
       "no_cnews_banner_bar": 26,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-28T22:35:07.000+0100",
-    "last_status": "filtered:no_cnews_logo_ad_or_jingle"
+    "last_run_at": "2026-12-29T04:59:55.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
     "score": 40,
-    "label": "Centre-droit à droite",
+    "label": "Droite critique & Thématique sécuritaire",
     "right_themes_pct": 41,
     "neutral_themes_pct": 50,
     "left_themes_pct": 9,
-    "methodology": "Indice calculé de manière impartiale sur 167 bandeaux distincts (306 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 50% sur l'actualité internationale ou institutionnelle factuelle, et 9% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 168 bandeaux distincts (307 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 50% sur l'actualité internationale ou institutionnelle factuelle, et 9% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 34,
     "ai_score": 45,
-    "ai_justification": "Le choix d'inviter des auteurs commentant la politique américaine à travers un prisme critique des États-Unis et le traitement des relations internationales (Cuba) reflètent une sensibilité géopolitique souverainiste, typique de la ligne éditoriale de la chaîne.",
-    "ai_parties_study": "Aucune mention explicite de La France Insoumise (LFI), de la gauche, du gouvernement ou de la droite/RN dans le bandeau analysé à 22:35."
+    "ai_justification": "Le titre de débat aborde la question du coût des émeutes en adoptant un cadrage critique vis-à-vis du gouvernement, accusé de faire peser la charge financière sur les travailleurs. La thématique des émeutes relève de l'agenda sécuritaire tout en exploitant le levier du ras-le-bol fiscal, récurrent sur la droite du spectre politique.",
+    "ai_parties_study": "À 04:59, le gouvernement est ciblé à travers la présence d'Éléonore Caroit (ministre déléguée), avec un cadrage défavorable quant à sa politique budgétaire et fiscale ('L'État fait payer les travailleurs'). Aucune mention explicite de La France Insoumise ou des partis de gauche n'apparaît dans cet unique extrait."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 14,
-      "weighted_share_pct": 23.9,
+      "weighted_share_pct": 23.8,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 36,
-      "weighted_share_pct": 20.9,
+      "weighted_share_pct": 20.8,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 47,
-      "weighted_share_pct": 19.0,
+      "weighted_share_pct": 18.9,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
-      "unique_banners": 29,
-      "weighted_share_pct": 12.4,
+      "unique_banners": 30,
+      "weighted_share_pct": 12.7,
       "color": "#dc2626",
       "orientation": "droite"
     },
@@ -66,7 +66,7 @@
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 9.5,
+      "weighted_share_pct": 9.4,
       "color": "#2563eb",
       "orientation": "gauche"
     },
@@ -246,17 +246,17 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 41,
-      "weighted_occurrences": 94,
+      "total_mentions": 42,
+      "weighted_occurrences": 95,
       "critique_count": 2,
-      "neutre_count": 39,
+      "neutre_count": 40,
       "tribune_count": 0,
       "active_hours": [
         "00h (4)",
         "01h (3)",
         "02h (6)",
         "03h (1)",
-        "04h (1)",
+        "04h (2)",
         "06h (1)",
         "08h (1)",
         "09h (1)",
@@ -510,6 +510,13 @@
           "stance": "Neutre / Factuel",
           "excerpt": "CATHERINE NAY AUTEUR DE \"CE PAYS DONT LE PRINCE EST UN ENFANT\" (PLON) — \"MOI JE SUIS TOUJOURS UN ENFANT\" (E. MACRON)",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "04:59",
+          "hour": "04h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "ELEONORE CAROIT MINISTRE DELÉGUEE AUX AFFAIRES ÉTRANGÉRES — GARANTIE ÉMEUTES : L'ÉTAT FAIT PAYER LES TRAVAILLEURS",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
     },
@@ -717,7 +724,7 @@
       "hour": "04h",
       "LFI": 1,
       "GAUCHE": 0,
-      "GOUV": 1,
+      "GOUV": 2,
       "LR": 0,
       "RN_DROITE_ID": 0,
       "critiques": {
@@ -1716,6 +1723,15 @@
       "stance": "Neutre / Factuel",
       "excerpt": "POUIAUE A. Kessaci annonce rejoindre Raphaël Glucksmann, juste après avoir quitté Les Écologistes en raison de l'alliance avec LFI.",
       "reason": "Mention factuelle dans le fil d'information ou le titre."
+    },
+    {
+      "time": "04:59",
+      "hour": "04h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "ELEONORE CAROIT MINISTRE DELÉGUEE AUX AFFAIRES ÉTRANGÉRES — GARANTIE ÉMEUTES : L'ÉTAT FAIT PAYER LES TRAVAILLEURS",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
     }
   ],
   "hourly_distribution": [
@@ -1737,7 +1753,7 @@
     },
     {
       "hour": "04h",
-      "count": 5
+      "count": 6
     },
     {
       "hour": "05h",
@@ -1817,10 +1833,6 @@
     }
   ],
   "daily_counts": [
-    {
-      "date": "2026-11-29",
-      "count": 2
-    },
     {
       "date": "2026-11-30",
       "count": 2
@@ -1936,6 +1948,10 @@
     {
       "date": "2026-12-28",
       "count": 1
+    },
+    {
+      "date": "2026-12-29",
+      "count": 1
     }
   ],
   "top_keywords": [
@@ -1988,9 +2004,39 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-28T22:35:19+01:00",
+  "updated_at": "2026-12-29T05:00:11+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 45,
+      "label_positionnement": "Droite critique & Thématique sécuritaire",
+      "justification_impartiale": "Le titre de débat aborde la question du coût des émeutes en adoptant un cadrage critique vis-à-vis du gouvernement, accusé de faire peser la charge financière sur les travailleurs. La thématique des émeutes relève de l'agenda sécuritaire tout en exploitant le levier du ras-le-bol fiscal, récurrent sur la droite du spectre politique.",
+      "etude_lfi_et_partis": "À 04:59, le gouvernement est ciblé à travers la présence d'Éléonore Caroit (ministre déléguée), avec un cadrage défavorable quant à sa politique budgétaire et fiscale ('L'État fait payer les travailleurs'). Aucune mention explicite de La France Insoumise ou des partis de gauche n'apparaît dans cet unique extrait.",
+      "resume_journee": "L'échantillon répertorié traite des conséquences financières et assurantielles des émeutes. Le cadrage met l'accent sur l'effort financier demandé aux contribuables et travailleurs face à la réponse gouvernementale.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité & Fiscalité",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "garantie émeutes",
+            "État",
+            "travailleurs",
+            "financement"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "GARANTIE ÉMEUTES : L'ÉTAT FAIT PAYER LES TRAVAILLEURS (04:59:55)"
+      ],
+      "observation_editoriale": "Analyse basée sur un unique bandeau capturé à 04:59, ce qui limite la représentativité statistique globale mais illustre le cadrage d'un sujet sécuritaire sous l'angle de la dépense publique.",
+      "date": "2026-12-29 05:00",
+      "day_only": "2026-12-29",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-29-00168",
+      "generated_at": "2026-12-29T05:00:11+01:00"
+    },
     {
       "score_axe_politique": 45,
       "label_positionnement": "Centre-droit à droite",
@@ -4159,47 +4205,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-12-17-00122",
       "generated_at": "2026-12-17T03:34:10+01:00"
-    },
-    {
-      "score_axe_politique": 45,
-      "label_positionnement": "Droite libérale-conservatrice",
-      "justification_impartiale": "La ligne éditoriale privilégie des thématiques liées à la sécurité publique et à la critique de l'appareil judiciaire, tout en couvrant l'actualité institutionnelle. Le cadrage met en exergue les tensions entre l'exécutif et l'opposition, reflétant une ligne éditoriale centrée sur les enjeux de souveraineté et d'ordre public.",
-      "etude_lfi_et_partis": "Le traitement est factuel concernant le PS (nomination à l'AMF) et critique envers le RN, cité dans le cadre d'une injonction à la 'décence' par le Président de la République. La France Insoumise n'est pas mentionnée dans ces extraits, le focus étant mis sur les interactions entre le Gouvernement et le RN.",
-      "resume_journee": "La journée est marquée par des sujets institutionnels, notamment l'hommage national à Ginette Kolinka et les tensions politiques entre l'exécutif et le RN. L'actualité internationale et les faits divers judiciaires complètent le panorama informatif.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et Justice",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "narcotrafiquant",
-            "libération",
-            "procédure"
-          ]
-        },
-        {
-          "theme": "Vie politique",
-          "occurrences": 3,
-          "orientation": "centre",
-          "mots_cles": [
-            "Macron",
-            "RN",
-            "AMF",
-            "élections"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Injonction du Président Macron au RN à faire preuve de décence",
-        "Libération d'un narcotrafiquant suite à une erreur de procédure"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information alterne entre des sujets de société à forte charge émotionnelle ou sécuritaire et des séquences de politique intérieure, avec une mise en avant des failles du système judiciaire.",
-      "date": "2026-12-16 23:14",
-      "day_only": "2026-12-16",
-      "model_used": "gemini-3.1-flash-lite",
-      "banners_analyzed": 5,
-      "last_banner_id": "2026-12-16-00120",
-      "generated_at": "2026-12-16T23:14:48+01:00"
     }
   ]
 }
