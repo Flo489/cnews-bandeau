@@ -1,37 +1,37 @@
 {
-  "total_unique_banners": 168,
+  "total_unique_banners": 169,
   "subject_banners_count": 145,
-  "ticker_banners_count": 152,
+  "ticker_banners_count": 153,
   "capture_metrics": {
-    "total_frames_checked": 451,
-    "accepted_frames": 307,
-    "rejected_ads_or_jingles": 144,
+    "total_frames_checked": 454,
+    "accepted_frames": 308,
+    "rejected_ads_or_jingles": 146,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 113,
       "empty_ocr_text": 3,
-      "no_cnews_banner_bar": 27,
+      "no_cnews_banner_bar": 29,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-29T13:20:55.000+0100",
+    "last_run_at": "2026-12-29T21:16:44.000+0100",
     "last_status": "filtered:no_cnews_banner_bar"
   },
   "political_cursor": {
-    "score": 50,
-    "label": "Droite",
+    "score": 44,
+    "label": "Droite conservatrice et populiste",
     "right_themes_pct": 41,
     "neutral_themes_pct": 50,
     "left_themes_pct": 9,
-    "methodology": "Indice calculé de manière impartiale sur 168 bandeaux distincts (307 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 50% sur l'actualité internationale ou institutionnelle factuelle, et 9% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 169 bandeaux distincts (308 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 50% sur l'actualité internationale ou institutionnelle factuelle, et 9% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 34,
-    "ai_score": 65,
-    "ai_justification": "Le traitement de l'actualité met en avant une critique de la gestion étatique à travers le prisme de la fiscalité pesant sur les travailleurs. Le choix du cadrage lexical autour de la garantie émeutes oriente le débat vers les conséquences économiques des troubles urbains.",
-    "ai_parties_study": "Aucune mention explicite de La France Insoumise ou d'autres partis politiques dans ce bandeau unique de début de matinée à 04:59, l'accent étant mis sur une critique de l'action ministérielle et des répercussions pour les travailleurs."
+    "ai_score": 55,
+    "ai_justification": "Le bandeau analyse la réponse financière de l'État post-émeutes sous un angle fortement critique à l'égard de la pression fiscale imposée aux actifs. L'association des thématiques sécuritaires ('émeutes') et de la défense des 'travailleurs' face à la puissance publique illustre un cadrage typique d'une droite populiste anti-taxe.",
+    "ai_parties_study": "À 04:59:55, le Gouvernement est directement remis en cause à travers l'intervention d'Éléonore Caroit (Ministre déléguée), avec une formule incriminante pour l'exécutif. Aucun extrait ne traite explicitement de La France Insoumise (LFI) ni du Rassemblement National (RN) dans cet échantillon spécifique."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 14,
-      "weighted_share_pct": 23.8,
+      "weighted_share_pct": 23.7,
       "color": "#991b1b",
       "orientation": "droite"
     },
@@ -44,8 +44,8 @@
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 47,
-      "weighted_share_pct": 18.9,
+      "unique_banners": 48,
+      "weighted_share_pct": 19.2,
       "color": "#64748b",
       "orientation": "neutre"
     },
@@ -1821,7 +1821,7 @@
     },
     {
       "hour": "21h",
-      "count": 5
+      "count": 6
     },
     {
       "hour": "22h",
@@ -1951,7 +1951,7 @@
     },
     {
       "date": "2026-12-29",
-      "count": 1
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -2004,9 +2004,48 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-29T13:21:05+01:00",
+  "updated_at": "2026-12-29T21:16:55+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 55,
+      "label_positionnement": "Droite conservatrice et populiste",
+      "justification_impartiale": "Le bandeau analyse la réponse financière de l'État post-émeutes sous un angle fortement critique à l'égard de la pression fiscale imposée aux actifs. L'association des thématiques sécuritaires ('émeutes') et de la défense des 'travailleurs' face à la puissance publique illustre un cadrage typique d'une droite populiste anti-taxe.",
+      "etude_lfi_et_partis": "À 04:59:55, le Gouvernement est directement remis en cause à travers l'intervention d'Éléonore Caroit (Ministre déléguée), avec une formule incriminante pour l'exécutif. Aucun extrait ne traite explicitement de La France Insoumise (LFI) ni du Rassemblement National (RN) dans cet échantillon spécifique.",
+      "resume_journee": "L'antenne aborde la gestion économique post-émeutes en dénonçant le report du coût des dégradations sur les travailleurs. En parallèle, le fil info mentionne brièvement une actualité liée à Brigitte Bardot à 21:16:38.",
+      "themes_principaux": [
+        {
+          "theme": "Sécurité et fiscalité post-émeutes",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "émeutes",
+            "garantie",
+            "travailleurs",
+            "État"
+          ]
+        },
+        {
+          "theme": "Actualité culturelle / sociétale",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Bardot"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "GARANTIE ÉMEUTES : L'ÉTAT FAIT PAYER LES TRAVAILLEURS",
+        "Fil info : BARDOT"
+      ],
+      "observation_editoriale": "Le cadrage du titre de débat adopte un registre d'interpellation directe de l'action publique, opposant les contributeurs économiques au gouvernement.",
+      "date": "2026-12-29 21:16",
+      "day_only": "2026-12-29",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-29-00169",
+      "generated_at": "2026-12-29T21:16:55+01:00"
+    },
     {
       "score_axe_politique": 65,
       "label_positionnement": "Droite",
@@ -4144,46 +4183,6 @@
       "banners_analyzed": 3,
       "last_banner_id": "2026-12-17-00123",
       "generated_at": "2026-12-17T09:52:36+01:00"
-    },
-    {
-      "score_axe_politique": 40,
-      "label_positionnement": "Centre-droit",
-      "justification_impartiale": "La programmation nocturne analysée se concentre sur des sujets culturels et sociétaux traditionnels, en l'occurrence un lexique bourgeois et BCBG, complété par des dépêches d'actualité institutionnelle et judiciaire sans militantisme explicite.",
-      "etude_lfi_et_partis": "Aucune mention de La France Insoumise (LFI) ou de la gauche n'est relevée dans les bandeaux de cette tranche horaire nocturne (03h33). Le Rassemblement National est brièvement évoqué de manière strictement factuelle via le fil d'actualité concernant le pourvoi en cassation de Marine Le Pen.",
-      "resume_journee": "L'antenne nocturne s'articule autour d'une discussion culturelle sur les codes sociaux et vestimentaires traditionnels (le BCBG), couplée à un fil d'actualité factuel mentionnant la justice et le contexte international.",
-      "themes_principaux": [
-        {
-          "theme": "Culture et société",
-          "occurrences": 2,
-          "orientation": "centre",
-          "mots_cles": [
-            "BCBG",
-            "lexique",
-            "culture"
-          ]
-        },
-        {
-          "theme": "Actualité judiciaire et internationale",
-          "occurrences": 2,
-          "orientation": "centre",
-          "mots_cles": [
-            "Procès RN",
-            "Ukraine",
-            "Russie"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Présentation de l'ouvrage sur le style BCBG par Aymeric Mantoux à 03h33",
-        "Bref rappel du calendrier judiciaire pour le pourvoi de Marine Le Pen à la Cour de cassation"
-      ],
-      "observation_editoriale": "La tranche horaire étudiée privilégie un contenu culturel dépolitisé en plateau, soutenu par un fil d'information standard reprenant les dépêches généralistes.",
-      "date": "2026-12-17 04:23",
-      "day_only": "2026-12-17",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-12-17-00122",
-      "generated_at": "2026-12-17T04:23:22+01:00"
     }
   ]
 }
