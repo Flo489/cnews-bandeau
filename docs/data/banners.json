@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-30-00171",
+    "date_local": "2026-12-30",
+    "first_seen": "2026-12-30T18:29:59+01:00",
+    "last_seen": "2026-12-30T18:30:02+01:00",
+    "sample_count": 2,
+    "ticker_text": "JUSTICE Le ministère dénonce un «dysfonctionnement» qui relève de faits «incompréhensibles» après la libération de M. Kattoursi.",
+    "subject_surtitre": "",
+    "subject_title": "",
+    "show_name": "FACE A L'INFO LE 18H30",
+    "source_id": "x3b68jn",
+    "primary_theme": "Actualité générale & Société",
+    "orientation": "neutre",
+    "axis_score": 0,
+    "parties": []
+  },
+  {
     "id": "2026-12-30-00170",
     "date_local": "2026-12-30",
     "first_seen": "2026-12-30T02:24:38+01:00",

@@ -1,72 +1,72 @@
 {
-  "total_unique_banners": 170,
+  "total_unique_banners": 171,
   "subject_banners_count": 146,
-  "ticker_banners_count": 153,
+  "ticker_banners_count": 154,
   "capture_metrics": {
-    "total_frames_checked": 459,
-    "accepted_frames": 310,
-    "rejected_ads_or_jingles": 149,
+    "total_frames_checked": 462,
+    "accepted_frames": 312,
+    "rejected_ads_or_jingles": 150,
     "rejected_reasons": {
-      "no_cnews_logo_ad_or_jingle": 116,
+      "no_cnews_logo_ad_or_jingle": 117,
       "empty_ocr_text": 3,
       "no_cnews_banner_bar": 29,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-30T09:26:44.000+0100",
-    "last_status": "filtered:no_cnews_logo_ad_or_jingle"
+    "last_run_at": "2026-12-30T18:30:02.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 27,
-    "label": "Centre / Neutre",
+    "score": 40,
+    "label": "Centre-droit à Droite",
     "right_themes_pct": 41,
     "neutral_themes_pct": 50,
     "left_themes_pct": 9,
-    "methodology": "Indice calculé de manière impartiale sur 170 bandeaux distincts (310 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 50% sur l'actualité internationale ou institutionnelle factuelle, et 9% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 171 bandeaux distincts (312 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 50% sur l'actualité internationale ou institutionnelle factuelle, et 9% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 34,
-    "ai_score": 20,
-    "ai_justification": "Le bandeau analysé porte sur un sujet de société et de pouvoir d'achat (la hausse du prix des cigarettes), sans orientation partisane marquée ni cadrage idéologique spécifique à cette heure de la nuit.",
-    "ai_parties_study": "Aucune mention de La France Insoumise, de la gauche, du gouvernement ou de la droite n'est recensée dans ce flux nocturne limité à un seul bandeau thématique."
+    "ai_score": 45,
+    "ai_justification": "L'analyse des bandeaux montre un traitement de thématiques économiques du quotidien avec la hausse des prix (fiscalité) et un sujet régérien/sécuritaire lié à la justice. L'orientation générale reflète l'angle éditorial habituel de la chaîne centré sur l'ordre public et la pression fiscale.",
+    "ai_parties_study": "Aucune mention explicite de La France Insoumise (LFI) ou d'autres partis politiques dans les bandeaux capturés à cette tranche horaire précise (18:30). Le traitement se concentre sur l'actualité institutionnelle et régalienne (ministère de la Justice) sans mise en cause directe de formations politiques."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 14,
-      "weighted_share_pct": 23.5,
+      "weighted_share_pct": 23.4,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 36,
-      "weighted_share_pct": 20.6,
+      "weighted_share_pct": 20.5,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
-      "unique_banners": 48,
-      "weighted_share_pct": 19.0,
+      "unique_banners": 49,
+      "weighted_share_pct": 19.6,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 30,
-      "weighted_share_pct": 12.6,
+      "weighted_share_pct": 12.5,
       "color": "#dc2626",
       "orientation": "droite"
     },
     {
       "theme": "International & Géopolitique",
       "unique_banners": 25,
-      "weighted_share_pct": 10.0,
+      "weighted_share_pct": 9.9,
       "color": "#475569",
       "orientation": "neutre"
     },
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 9.4,
+      "weighted_share_pct": 9.3,
       "color": "#2563eb",
       "orientation": "gauche"
     },
@@ -1809,7 +1809,7 @@
     },
     {
       "hour": "18h",
-      "count": 3
+      "count": 4
     },
     {
       "hour": "19h",
@@ -1951,7 +1951,7 @@
     },
     {
       "date": "2026-12-30",
-      "count": 1
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1988,12 +1988,12 @@
       "count": 12
     },
     {
-      "keyword": "trump",
+      "keyword": "justice",
       "count": 12
     },
     {
-      "keyword": "justice",
-      "count": 11
+      "keyword": "trump",
+      "count": 12
     },
     {
       "keyword": "guerre",
@@ -2004,9 +2004,49 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-30T09:26:46+01:00",
+  "updated_at": "2026-12-30T18:30:15+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 45,
+      "label_positionnement": "Centre-droit à Droite",
+      "justification_impartiale": "L'analyse des bandeaux montre un traitement de thématiques économiques du quotidien avec la hausse des prix (fiscalité) et un sujet régérien/sécuritaire lié à la justice. L'orientation générale reflète l'angle éditorial habituel de la chaîne centré sur l'ordre public et la pression fiscale.",
+      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise (LFI) ou d'autres partis politiques dans les bandeaux capturés à cette tranche horaire précise (18:30). Le traitement se concentre sur l'actualité institutionnelle et régalienne (ministère de la Justice) sans mise en cause directe de formations politiques.",
+      "resume_journee": "L'antenne aborde des préoccupations concrètes touchant au pouvoir d'achat avec l'augmentation du prix des cigarettes au 1er janvier, ainsi qu'un dysfonctionnement au sein de l'appareil judiciaire suite à une libération controversée.",
+      "themes_principaux": [
+        {
+          "theme": "Fiscalité et Consommation",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "prix",
+            "cigarettes",
+            "hausse"
+          ]
+        },
+        {
+          "theme": "Justice et Sécurité",
+          "occurrences": 1,
+          "orientation": "droite",
+          "mots_cles": [
+            "ministère",
+            "dysfonctionnement",
+            "libération"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Hausse du prix des cigarettes prévue au 1er janvier",
+        "Réaction du ministère de la Justice après la libération de M. Kattoursi"
+      ],
+      "observation_editoriale": "La sélection des bandeaux reflète un équilibre entre des sujets économiques impactant directement les consommateurs et des faits divers à portée judiciaire et sécuritaire, typique de la grille des chaînes d'information en continu.",
+      "date": "2026-12-30 18:30",
+      "day_only": "2026-12-30",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-30-00171",
+      "generated_at": "2026-12-30T18:30:15+01:00"
+    },
     {
       "score_axe_politique": 20,
       "label_positionnement": "Centre / Neutre",
@@ -4101,57 +4141,6 @@
       "banners_analyzed": 5,
       "last_banner_id": "2026-12-17-00125",
       "generated_at": "2026-12-18T03:33:15+01:00"
-    },
-    {
-      "score_axe_politique": 55,
-      "label_positionnement": "Droite à droite conservatrice",
-      "justification_impartiale": "L'analyse des bandeaux montre un mélange de sujets culturels traditionnels (le BCBG), de faits divers liés à la justice (libération d'un narcotrafiquant) et de prospective politique centrée sur la droite (David Lisnard et Marine Le Pen). Le choix des thématiques reflète une focalisation sur les préoccupations sécuritaires et institutionnelles associées à la ligne éditoriale de la chaîne.",
-      "etude_lfi_et_partis": "Les partis de gauche et La France Insoumise ne font l'objet d'aucune mention directe dans les bandeaux analysés sur cette période. Le Rassemblement National est mentionné via le fil info concernant le pourvoi en cassation de Marine Le Pen à 03h33 de manière factuelle. La droite traditionnelle est abordée à 16h37 à travers l'hypothèse présidentielle concernant David Lisnard.",
-      "resume_journee": "La journée télévisuelle est marquée par des sujets socioculturels et stylistiques, l'actualité judiciaire et sécuritaire (procès du RN, libération d'un narcotrafiquant, préparation de manifestations), ainsi que des projections politiques pour l'élection présidentielle de 2027.",
-      "themes_principaux": [
-        {
-          "theme": "Politique nationale",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "Présidentielle 2027",
-            "David Lisnard",
-            "Marine Le Pen"
-          ]
-        },
-        {
-          "theme": "Sécurité et Justice",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "Procès RN",
-            "Narcotrafiquant",
-            "Manifestations"
-          ]
-        },
-        {
-          "theme": "Culture et Société",
-          "occurrences": 2,
-          "orientation": "centre",
-          "mots_cles": [
-            "BCBG",
-            "François Mitterrand",
-            "Lexique"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "La question de la capacité de David Lisnard à battre Marine Le Pen en 2027",
-        "L'annonce du pourvoi en cassation de Marine Le Pen fixé au 4 mars",
-        "La libération d'un narcotrafiquant suite à une erreur de procédure"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information combine des sujets de société décalés avec des marronniers sécuritaires et politiques, maintenant un équilibre entre divertissement culturel et actualité institutionnelle.",
-      "date": "2026-12-17 20:59",
-      "day_only": "2026-12-17",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 5,
-      "last_banner_id": "2026-12-17-00125",
-      "generated_at": "2026-12-17T20:59:40+01:00"
     }
   ]
 }
