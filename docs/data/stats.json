@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 20,
-    "label": "Neutre / Factuel",
+    "score": 27,
+    "label": "Centre / Neutre",
     "right_themes_pct": 41,
     "neutral_themes_pct": 50,
     "left_themes_pct": 9,
     "methodology": "Indice calculé de manière impartiale sur 170 bandeaux distincts (310 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 50% sur l'actualité internationale ou institutionnelle factuelle, et 9% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 34,
-    "ai_score": 5,
-    "ai_justification": "L'unique bandeau analysé concerne la hausse du prix des cigarettes au 1er janvier, un sujet d'actualité économique, fiscalité et santé publique neutre. Faute d'éléments de cadrage orientés ou de débats partisans observables sur ce court extrait, le positionnement reste quasi-neutre.",
-    "ai_parties_study": "Aucun parti politique (ni La France Insoumise, ni le Gouvernement, ni le RN) n'est mentionné dans ce bandeau capturé à 02:24:38. Le sujet traité est purement thématique et d'ordre général."
+    "ai_score": 20,
+    "ai_justification": "Le bandeau analysé porte sur un sujet de société et de pouvoir d'achat (la hausse du prix des cigarettes), sans orientation partisane marquée ni cadrage idéologique spécifique à cette heure de la nuit.",
+    "ai_parties_study": "Aucune mention de La France Insoumise, de la gauche, du gouvernement ou de la droite n'est recensée dans ce flux nocturne limité à un seul bandeau thématique."
   },
   "themes_breakdown": [
     {
@@ -2004,9 +2004,38 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-30T02:24:53+01:00",
+  "updated_at": "2026-12-30T04:36:42+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 20,
+      "label_positionnement": "Centre / Neutre",
+      "justification_impartiale": "Le bandeau analysé porte sur un sujet de société et de pouvoir d'achat (la hausse du prix des cigarettes), sans orientation partisane marquée ni cadrage idéologique spécifique à cette heure de la nuit.",
+      "etude_lfi_et_partis": "Aucune mention de La France Insoumise, de la gauche, du gouvernement ou de la droite n'est recensée dans ce flux nocturne limité à un seul bandeau thématique.",
+      "resume_journee": "L'antenne nocturne se concentre sur des aspects pratiques de la vie quotidienne, notamment l'évolution des prix à l'approche de la nouvelle année.",
+      "themes_principaux": [
+        {
+          "theme": "Consommation et fiscalité",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "prix",
+            "cigarettes",
+            "hausse"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Hausse du prix des cigarettes au 1er janvier"
+      ],
+      "observation_editoriale": "Flux nocturne très réduit ne permettant pas de relever une stratégie d'agenda-setting affirmée sur cette séquence isolée.",
+      "date": "2026-12-30 04:36",
+      "day_only": "2026-12-30",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-30-00170",
+      "generated_at": "2026-12-30T04:36:42+01:00"
+    },
     {
       "score_axe_politique": 5,
       "label_positionnement": "Neutre / Factuel",
@@ -4123,46 +4152,6 @@
       "banners_analyzed": 5,
       "last_banner_id": "2026-12-17-00125",
       "generated_at": "2026-12-17T20:59:40+01:00"
-    },
-    {
-      "score_axe_politique": 65,
-      "label_positionnement": "Droite à droite nationale",
-      "justification_impartiale": "La ligne éditoriale met en avant des sujets sécuritaires et judiciaires (narcotrafic, manifestations, procès RN) ainsi qu'une focalisation sur les échéances électorales et des profils politiques ancrés à droite (David Lisnard, Marine Le Pen). Le choix des thématiques privilégie une grille de lecture axée sur l'autorité et la politique nationale.",
-      "etude_lfi_et_partis": "Le Rassemblement National est mentionné via le pourvoi en cassation de Marine Le Pen à 03:33 et dans le cadre d'un débat sur la présidentielle 2027 face à David Lisnard à 16:37. La France Insoumise et la gauche institutionnelle ne font l'objet d'aucune mention directe dans ces bandeaux, l'attention se concentrant sur la droite et le centre-droit.",
-      "resume_journee": "Les flux d'information abordent des sujets culturels et sociétaux (le style BCBG), des faits divers judiciaires (libération d'un narcotraficant par vice de procédure), l'actualité internationale (guerre en Ukraine) et les projections pour l'élection présidentielle de 2027 avec un focus sur la sécurité et les figures de droite.",
-      "themes_principaux": [
-        {
-          "theme": "Politique nationale & Élections 2027",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "Présidentielle",
-            "Lisnard",
-            "Marine Le Pen"
-          ]
-        },
-        {
-          "theme": "Sécurité & Justice",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "Narcotrafiquant",
-            "Procès",
-            "Police"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Débat sur la capacité de David Lisnard à battre Marine Le Pen en 2027",
-        "Mention de la libération d'un narcotrafiquant suite à une erreur de procédure"
-      ],
-      "observation_editoriale": "La sélection des sujets alterne entre des marqueurs socioculturels traditionnels et des thématiques régaliennes et politiques, structurant l'agenda autour des questions d'autorité et de prospective électorale.",
-      "date": "2026-12-17 16:38",
-      "day_only": "2026-12-17",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 4,
-      "last_banner_id": "2026-12-17-00124",
-      "generated_at": "2026-12-17T16:38:02+01:00"
     }
   ]
 }
