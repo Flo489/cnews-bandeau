@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-31-00173",
+    "date_local": "2026-12-31",
+    "first_seen": "2026-12-31T11:33:26+01:00",
+    "last_seen": "2026-12-31T11:33:32+01:00",
+    "sample_count": 2,
+    "ticker_text": "GUERRE EN UKRAINE La Russie dit avoir de nouveau échangé 350 prisonniers de guerre de chaque camp avec l'Ukraine.",
+    "subject_surtitre": "",
+    "subject_title": "E. MACRON, PLUS IMPOPULAIRE QUE JAMAIS ?",
+    "show_name": "100% POLITIQUE MATIN",
+    "source_id": "x3b68jn",
+    "primary_theme": "Politique & Partis",
+    "orientation": "neutre",
+    "axis_score": 15,
+    "parties": [
+      {
+        "party_id": "GOUV",
+        "party_name": "Gouvernement & Camp présidentiel",
+        "party_short": "Gouvernement / Macron",
+        "stance": "Neutre / Factuel",
+        "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence).",
+        "hour": "11h",
+        "excerpt": "E. MACRON, PLUS IMPOPULAIRE QUE JAMAIS ?"
+      }
+    ]
+  },
+  {
     "id": "2026-12-31-00172",
     "date_local": "2026-12-31",
     "first_seen": "2026-12-31T03:57:17+01:00",

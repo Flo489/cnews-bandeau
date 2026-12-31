@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 172,
-  "subject_banners_count": 147,
-  "ticker_banners_count": 155,
+  "total_unique_banners": 173,
+  "subject_banners_count": 148,
+  "ticker_banners_count": 156,
   "capture_metrics": {
-    "total_frames_checked": 466,
-    "accepted_frames": 313,
+    "total_frames_checked": 468,
+    "accepted_frames": 315,
     "rejected_ads_or_jingles": 153,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 118,
@@ -12,47 +12,47 @@
       "no_cnews_banner_bar": 31,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-31T03:57:17.000+0100",
+    "last_run_at": "2026-12-31T11:33:32.000+0100",
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 16,
-    "label": "Neutre / Information factuelle et sportive",
-    "right_themes_pct": 41,
-    "neutral_themes_pct": 50,
+    "score": 39,
+    "label": "Centre-droit",
+    "right_themes_pct": 40,
+    "neutral_themes_pct": 51,
     "left_themes_pct": 9,
-    "methodology": "Indice calculé de manière impartiale sur 172 bandeaux distincts (313 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 50% sur l'actualité internationale ou institutionnelle factuelle, et 9% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "methodology": "Indice calculé de manière impartiale sur 173 bandeaux distincts (315 échantillons pondérés par leur durée à l'antenne) : 40% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 51% sur l'actualité internationale ou institutionnelle factuelle, et 9% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 33,
-    "ai_score": 0,
-    "ai_justification": "L'unique bandeau disponible à cet horaire nocturne traite d'actualité sportive internationale et de politique étrangère factuelle. L'absence de thématiques socio-politiques françaises ne permet pas de déceler de cadrage idéologique orienté sur cet extrait.",
-    "ai_parties_study": "Aucune formation politique française (ni La France Insoumise, ni le Gouvernement, ni la Droite/RN) n'est mentionnée ou abordée dans ce bandeau capturé à 03:57:17."
+    "ai_score": 45,
+    "ai_justification": "L'analyse des bandeaux montre une alternance entre un sujet sportif international et un sujet politique national centré sur la contestation de l'exécutif. La formulation du fil info adopte un ton factuel et neutre sur les affaires internationales sans orientation marquée.",
+    "ai_parties_study": "Aucune mention explicite de La France Insoumise (LFI) ou de Jean-Luc Mélenchon dans ces extraits. Le Gouvernement est mentionné à travers la question de l'impopularité d'Emmanuel Macron, abordée sous un angle critique mais journalistique à 11h33."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 14,
-      "weighted_share_pct": 23.3,
+      "weighted_share_pct": 23.2,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
-      "unique_banners": 36,
-      "weighted_share_pct": 20.4,
+      "unique_banners": 37,
+      "weighted_share_pct": 21.0,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 49,
-      "weighted_share_pct": 19.5,
+      "weighted_share_pct": 19.4,
       "color": "#64748b",
       "orientation": "neutre"
     },
     {
       "theme": "Sécurité, Justice & Ordre public",
       "unique_banners": 30,
-      "weighted_share_pct": 12.5,
+      "weighted_share_pct": 12.4,
       "color": "#dc2626",
       "orientation": "droite"
     },
@@ -66,7 +66,7 @@
     {
       "theme": "Social, Éducation & Services publics",
       "unique_banners": 8,
-      "weighted_share_pct": 9.3,
+      "weighted_share_pct": 9.2,
       "color": "#2563eb",
       "orientation": "gauche"
     },
@@ -246,10 +246,10 @@
       "party_name": "Gouvernement & Camp présidentiel",
       "party_short": "Gouvernement / Macron",
       "color": "#0284c7",
-      "total_mentions": 42,
-      "weighted_occurrences": 95,
+      "total_mentions": 43,
+      "weighted_occurrences": 97,
       "critique_count": 2,
-      "neutre_count": 40,
+      "neutre_count": 41,
       "tribune_count": 0,
       "active_hours": [
         "00h (4)",
@@ -261,6 +261,7 @@
         "08h (1)",
         "09h (1)",
         "10h (1)",
+        "11h (1)",
         "12h (1)",
         "13h (1)",
         "14h (1)",
@@ -516,6 +517,13 @@
           "hour": "04h",
           "stance": "Neutre / Factuel",
           "excerpt": "ELEONORE CAROIT MINISTRE DELÉGUEE AUX AFFAIRES ÉTRANGÉRES — GARANTIE ÉMEUTES : L'ÉTAT FAIT PAYER LES TRAVAILLEURS",
+          "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+        },
+        {
+          "time": "11:33",
+          "hour": "11h",
+          "stance": "Neutre / Factuel",
+          "excerpt": "E. MACRON, PLUS IMPOPULAIRE QUE JAMAIS ?",
           "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
         }
       ]
@@ -829,7 +837,7 @@
       "hour": "11h",
       "LFI": 2,
       "GAUCHE": 0,
-      "GOUV": 0,
+      "GOUV": 1,
       "LR": 0,
       "RN_DROITE_ID": 0,
       "critiques": {
@@ -1732,6 +1740,15 @@
       "stance": "Neutre / Factuel",
       "excerpt": "ELEONORE CAROIT MINISTRE DELÉGUEE AUX AFFAIRES ÉTRANGÉRES — GARANTIE ÉMEUTES : L'ÉTAT FAIT PAYER LES TRAVAILLEURS",
       "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
+    },
+    {
+      "time": "11:33",
+      "hour": "11h",
+      "party_id": "GOUV",
+      "party_short": "Gouvernement / Macron",
+      "stance": "Neutre / Factuel",
+      "excerpt": "E. MACRON, PLUS IMPOPULAIRE QUE JAMAIS ?",
+      "reason": "Annonce institutionnelle ou gouvernementale (ex: création de places en Licence)."
     }
   ],
   "hourly_distribution": [
@@ -1781,7 +1798,7 @@
     },
     {
       "hour": "11h",
-      "count": 2
+      "count": 3
     },
     {
       "hour": "12h",
@@ -1951,7 +1968,7 @@
     },
     {
       "date": "2026-12-31",
-      "count": 1
+      "count": 2
     }
   ],
   "top_keywords": [
@@ -1964,16 +1981,16 @@
       "count": 20
     },
     {
+      "keyword": "macron",
+      "count": 16
+    },
+    {
       "keyword": "droite",
       "count": 15
     },
     {
-      "keyword": "macron",
-      "count": 14
-    },
-    {
       "keyword": "ukraine",
-      "count": 14
+      "count": 15
     },
     {
       "keyword": "racisme",
@@ -1997,16 +2014,64 @@
     },
     {
       "keyword": "guerre",
-      "count": 11
+      "count": 12
     },
     {
-      "keyword": "antiblanc",
-      "count": 10
+      "keyword": "russie",
+      "count": 11
     }
   ],
-  "updated_at": "2026-12-31T04:47:05+01:00",
+  "updated_at": "2026-12-31T11:33:44+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 45,
+      "label_positionnement": "Centre-droit",
+      "justification_impartiale": "L'analyse des bandeaux montre une alternance entre un sujet sportif international et un sujet politique national centré sur la contestation de l'exécutif. La formulation du fil info adopte un ton factuel et neutre sur les affaires internationales sans orientation marquée.",
+      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise (LFI) ou de Jean-Luc Mélenchon dans ces extraits. Le Gouvernement est mentionné à travers la question de l'impopularité d'Emmanuel Macron, abordée sous un angle critique mais journalistique à 11h33.",
+      "resume_journee": "Les sujets abordés se concentrent sur l'actualité sportive internationale avec le championnat anglais de football et sur l'actualité politique intérieure avec l'impopularité présidentielle, complétés par des points de situation sur le conflit en Ukraine.",
+      "themes_principaux": [
+        {
+          "theme": "Politique nationale",
+          "occurrences": 1,
+          "orientation": "centre",
+          "mots_cles": [
+            "Macron",
+            "impopularité"
+          ]
+        },
+        {
+          "theme": "Sport",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Arsenal",
+            "Premier League"
+          ]
+        },
+        {
+          "theme": "International",
+          "occurrences": 2,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Ukraine",
+            "Russie",
+            "prisonniers"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Questionnement sur l'impopularité d'Emmanuel Macron",
+        "Point sur le conflit en Ukraine et les échanges de prisonniers"
+      ],
+      "observation_editoriale": "La hiérarchie de l'information combine un traitement classique de l'actualité sportive et géopolitique internationale avec une interrogation politique nationale à portée critique.",
+      "date": "2026-12-31 11:33",
+      "day_only": "2026-12-31",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 2,
+      "last_banner_id": "2026-12-31-00173",
+      "generated_at": "2026-12-31T11:33:44+01:00"
+    },
     {
       "score_axe_politique": 0,
       "label_positionnement": "Neutre / Information factuelle et sportive",
@@ -4088,58 +4153,6 @@
       "banners_analyzed": 3,
       "last_banner_id": "2026-12-18-00128",
       "generated_at": "2026-12-18T16:39:26+01:00"
-    },
-    {
-      "score_axe_politique": 65,
-      "label_positionnement": "Droite conservatrice",
-      "justification_impartiale": "Le choix des sujets met en exergue des thématiques sécuritaires et judiciaires, privilégiant un cadrage axé sur la délinquance et la remise en question des institutions. L'utilisation de termes comme 'apologie du terrorisme' et 'justice à deux vitesses' oriente le débat vers une critique des autorités et une focalisation sur les dérives sociétales.",
-      "etude_lfi_et_partis": "La France Insoumise et la gauche ne sont pas explicitement mentionnées dans ces bandeaux. Le traitement se concentre sur une figure de la droite (Marine Le Pen) et du centre (François Bayrou) à travers le prisme de l'équité judiciaire, tandis que le maire en garde à vue est traité sous l'angle du fait divers sécuritaire.",
-      "resume_journee": "La séquence se concentre sur des problématiques de sécurité publique, notamment un accident grave à Alençon, et sur des enjeux de gouvernance économique et judiciaire. Le débat politique interroge la perception de l'impartialité de la justice française.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et Faits divers",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "apologie",
-            "terrorisme",
-            "garde à vue",
-            "accident"
-          ]
-        },
-        {
-          "theme": "Justice et Politique",
-          "occurrences": 1,
-          "orientation": "droite",
-          "mots_cles": [
-            "justice",
-            "deux vitesses",
-            "Bayrou",
-            "Le Pen"
-          ]
-        },
-        {
-          "theme": "Économie",
-          "occurrences": 1,
-          "orientation": "neutre",
-          "mots_cles": [
-            "dette publique",
-            "PIB",
-            "Insee"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Mise en cause d'un élu pour apologie du terrorisme",
-        "Débat sur l'impartialité de la justice concernant des figures politiques"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information privilégie le sensationnalisme sécuritaire et la controverse judiciaire, reléguant les indicateurs macro-économiques au second plan du fil d'actualité.",
-      "date": "2026-12-18 09:53",
-      "day_only": "2026-12-18",
-      "model_used": "gemini-3.1-flash-lite",
-      "banners_analyzed": 2,
-      "last_banner_id": "2026-12-18-00127",
-      "generated_at": "2026-12-18T09:53:59+01:00"
     }
   ]
 }
