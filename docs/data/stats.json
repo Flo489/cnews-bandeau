@@ -16,16 +16,16 @@
     "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 22,
-    "label": "Centre neutre",
+    "score": 16,
+    "label": "Neutre / Information factuelle et sportive",
     "right_themes_pct": 41,
     "neutral_themes_pct": 50,
     "left_themes_pct": 9,
     "methodology": "Indice calculé de manière impartiale sur 172 bandeaux distincts (313 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 50% sur l'actualité internationale ou institutionnelle factuelle, et 9% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
     "deterministic_score": 33,
-    "ai_score": 10,
-    "ai_justification": "Le contenu analysé se limite à des informations factuelles et sportives internationales sans orientation politique marquée, ce qui ramène le curseur vers la neutralité pour cette tranche horaire.",
-    "ai_parties_study": "Aucune mention de La France Insoumise, de la gauche, du gouvernement ou de la droite n'est présente dans le bandeau unique capturé à 03:57:17, l'actualité se concentrant sur le sport et un conflit international."
+    "ai_score": 0,
+    "ai_justification": "L'unique bandeau disponible à cet horaire nocturne traite d'actualité sportive internationale et de politique étrangère factuelle. L'absence de thématiques socio-politiques françaises ne permet pas de déceler de cadrage idéologique orienté sur cet extrait.",
+    "ai_parties_study": "Aucune formation politique française (ni La France Insoumise, ni le Gouvernement, ni la Droite/RN) n'est mentionnée ou abordée dans ce bandeau capturé à 03:57:17."
   },
   "themes_breakdown": [
     {
@@ -2004,9 +2004,50 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-31T03:57:32+01:00",
+  "updated_at": "2026-12-31T04:47:05+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 0,
+      "label_positionnement": "Neutre / Information factuelle et sportive",
+      "justification_impartiale": "L'unique bandeau disponible à cet horaire nocturne traite d'actualité sportive internationale et de politique étrangère factuelle. L'absence de thématiques socio-politiques françaises ne permet pas de déceler de cadrage idéologique orienté sur cet extrait.",
+      "etude_lfi_et_partis": "Aucune formation politique française (ni La France Insoumise, ni le Gouvernement, ni la Droite/RN) n'est mentionnée ou abordée dans ce bandeau capturé à 03:57:17.",
+      "resume_journee": "L'antenne diffuse à cette heure un titre consacré au football international (résultats de la Premier League) ainsi qu'une brève dans le fil d'information concernant le conflit russo-ukrainien.",
+      "themes_principaux": [
+        {
+          "theme": "Sport / Premier League",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Arsenal",
+            "classement",
+            "Premier League"
+          ]
+        },
+        {
+          "theme": "International / Conflit en Ukraine",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Ukraine",
+            "frappe",
+            "trêve",
+            "autorités prorusses"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "PL : Arsenal s'impose et creuse l'écart au classement",
+        "Ukraine : frappe ukrainienne signalée par les autorités prorusses avant la trêve"
+      ],
+      "observation_editoriale": "Échantillon réduit à un seul extrait nocturne, strictement centré sur l'actualité sportive et une dépêche d'information internationale.",
+      "date": "2026-12-31 04:47",
+      "day_only": "2026-12-31",
+      "model_used": "gemini-3.5-flash",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-31-00172",
+      "generated_at": "2026-12-31T04:47:05+01:00"
+    },
     {
       "score_axe_politique": 10,
       "label_positionnement": "Centre neutre",
@@ -4099,37 +4140,6 @@
       "banners_analyzed": 2,
       "last_banner_id": "2026-12-18-00127",
       "generated_at": "2026-12-18T09:53:59+01:00"
-    },
-    {
-      "score_axe_politique": 55,
-      "label_positionnement": "Droite conservatrice",
-      "justification_impartiale": "Le choix des sujets met en exergue des thématiques sécuritaires et judiciaires, privilégiant le traitement des faits divers et des dérives institutionnelles locales. Ce cadrage, centré sur l'ordre public et la responsabilité des élus, s'inscrit dans une ligne éditoriale axée sur la vigilance sécuritaire.",
-      "etude_lfi_et_partis": "Aucune mention explicite de La France Insoumise ou des partis politiques nationaux n'est relevée dans ce segment. Le traitement se concentre sur une figure locale (un maire) dans un contexte judiciaire, sans rattachement partisan immédiat.",
-      "resume_journee": "La séquence se concentre sur deux faits divers distincts : une affaire judiciaire concernant un élu local accusé d'apologie du terrorisme et un accident de la route grave survenu à Alençon. L'information est traitée sous l'angle du fait divers et de la chronique policière.",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et Justice",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "apologie du terrorisme",
-            "garde à vue",
-            "faits divers",
-            "accident"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "Mise en garde à vue d'un maire pour apologie du terrorisme",
-        "Accident grave suite à une course-poursuite à Alençon"
-      ],
-      "observation_editoriale": "La hiérarchie de l'information privilégie le sensationnalisme lié à la délinquance et aux procédures judiciaires, typique d'une programmation nocturne axée sur le flux continu de faits divers.",
-      "date": "2026-12-18 03:43",
-      "day_only": "2026-12-18",
-      "model_used": "gemini-3.1-flash-lite",
-      "banners_analyzed": 1,
-      "last_banner_id": "2026-12-18-00126",
-      "generated_at": "2026-12-18T03:43:46+01:00"
     }
   ]
 }
