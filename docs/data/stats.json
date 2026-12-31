@@ -1,10 +1,10 @@
 {
-  "total_unique_banners": 171,
-  "subject_banners_count": 146,
-  "ticker_banners_count": 154,
+  "total_unique_banners": 172,
+  "subject_banners_count": 147,
+  "ticker_banners_count": 155,
   "capture_metrics": {
-    "total_frames_checked": 465,
-    "accepted_frames": 312,
+    "total_frames_checked": 466,
+    "accepted_frames": 313,
     "rejected_ads_or_jingles": 153,
     "rejected_reasons": {
       "no_cnews_logo_ad_or_jingle": 118,
@@ -12,40 +12,40 @@
       "no_cnews_banner_bar": 31,
       "logo_ocr_mismatch": 1
     },
-    "last_run_at": "2026-12-30T23:24:11.000+0100",
-    "last_status": "filtered:no_cnews_banner_bar"
+    "last_run_at": "2026-12-31T03:57:17.000+0100",
+    "last_status": "broadcast_captured"
   },
   "political_cursor": {
-    "score": 40,
-    "label": "Centre-droit à Droite",
+    "score": 22,
+    "label": "Centre neutre",
     "right_themes_pct": 41,
     "neutral_themes_pct": 50,
     "left_themes_pct": 9,
-    "methodology": "Indice calculé de manière impartiale sur 171 bandeaux distincts (312 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 50% sur l'actualité internationale ou institutionnelle factuelle, et 9% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
-    "deterministic_score": 34,
-    "ai_score": 45,
-    "ai_justification": "L'analyse des bandeaux montre un traitement de thématiques économiques du quotidien avec la hausse des prix (fiscalité) et un sujet régérien/sécuritaire lié à la justice. L'orientation générale reflète l'angle éditorial habituel de la chaîne centré sur l'ordre public et la pression fiscale.",
-    "ai_parties_study": "Aucune mention explicite de La France Insoumise (LFI) ou d'autres partis politiques dans les bandeaux capturés à cette tranche horaire précise (18:30). Le traitement se concentre sur l'actualité institutionnelle et régalienne (ministère de la Justice) sans mise en cause directe de formations politiques."
+    "methodology": "Indice calculé de manière impartiale sur 172 bandeaux distincts (313 échantillons pondérés par leur durée à l'antenne) : 41% portent sur des thématiques à forte saillance à droite (identité, religion, sécurité, fiscalité), 50% sur l'actualité internationale ou institutionnelle factuelle, et 9% sur des thématiques sociales ou de services publics (grèves, salaires, universités).",
+    "deterministic_score": 33,
+    "ai_score": 10,
+    "ai_justification": "Le contenu analysé se limite à des informations factuelles et sportives internationales sans orientation politique marquée, ce qui ramène le curseur vers la neutralité pour cette tranche horaire.",
+    "ai_parties_study": "Aucune mention de La France Insoumise, de la gauche, du gouvernement ou de la droite n'est présente dans le bandeau unique capturé à 03:57:17, l'actualité se concentrant sur le sport et un conflit international."
   },
   "themes_breakdown": [
     {
       "theme": "Identité, Religion & Immigration",
       "unique_banners": 14,
-      "weighted_share_pct": 23.4,
+      "weighted_share_pct": 23.3,
       "color": "#991b1b",
       "orientation": "droite"
     },
     {
       "theme": "Politique & Partis",
       "unique_banners": 36,
-      "weighted_share_pct": 20.5,
+      "weighted_share_pct": 20.4,
       "color": "#1e3a8a",
       "orientation": "neutre"
     },
     {
       "theme": "Actualité générale & Société",
       "unique_banners": 49,
-      "weighted_share_pct": 19.6,
+      "weighted_share_pct": 19.5,
       "color": "#64748b",
       "orientation": "neutre"
     },
@@ -58,8 +58,8 @@
     },
     {
       "theme": "International & Géopolitique",
-      "unique_banners": 25,
-      "weighted_share_pct": 9.9,
+      "unique_banners": 26,
+      "weighted_share_pct": 10.2,
       "color": "#475569",
       "orientation": "neutre"
     },
@@ -1749,7 +1749,7 @@
     },
     {
       "hour": "03h",
-      "count": 7
+      "count": 8
     },
     {
       "hour": "04h",
@@ -1833,10 +1833,6 @@
     }
   ],
   "daily_counts": [
-    {
-      "date": "2026-12-01",
-      "count": 3
-    },
     {
       "date": "2026-12-02",
       "count": 1
@@ -1952,6 +1948,10 @@
     {
       "date": "2026-12-30",
       "count": 2
+    },
+    {
+      "date": "2026-12-31",
+      "count": 1
     }
   ],
   "top_keywords": [
@@ -1973,7 +1973,7 @@
     },
     {
       "keyword": "ukraine",
-      "count": 13
+      "count": 14
     },
     {
       "keyword": "racisme",
@@ -2004,9 +2004,50 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-30T23:24:15+01:00",
+  "updated_at": "2026-12-31T03:57:32+01:00",
   "analysis_interval_seconds": 300,
   "daily_ai_analyses": [
+    {
+      "score_axe_politique": 10,
+      "label_positionnement": "Centre neutre",
+      "justification_impartiale": "Le contenu analysé se limite à des informations factuelles et sportives internationales sans orientation politique marquée, ce qui ramène le curseur vers la neutralité pour cette tranche horaire.",
+      "etude_lfi_et_partis": "Aucune mention de La France Insoumise, de la gauche, du gouvernement ou de la droite n'est présente dans le bandeau unique capturé à 03:57:17, l'actualité se concentrant sur le sport et un conflit international.",
+      "resume_journee": "La tranche horaire se concentre sur un point d'actualité internationale concernant le conflit en Ukraine avant une trêve, ainsi que sur des résultats sportifs de Premier League.",
+      "themes_principaux": [
+        {
+          "theme": "International / Ukraine",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Ukraine",
+            "frappe",
+            "trêve",
+            "Russie"
+          ]
+        },
+        {
+          "theme": "Sport",
+          "occurrences": 1,
+          "orientation": "neutre",
+          "mots_cles": [
+            "Arsenal",
+            "classement",
+            "PL"
+          ]
+        }
+      ],
+      "sujets_marquants": [
+        "Frappe ukrainienne signalée dans une région occupée par la Russie avant la trêve",
+        "Résultats de Premier League avec Arsenal"
+      ],
+      "observation_editoriale": "Le flux d'information à cette heure matinale est minimal et strictement factuel, combinant sport et dépêche internationale sans angle idéologique particulier.",
+      "date": "2026-12-31 03:57",
+      "day_only": "2026-12-31",
+      "model_used": "gemini-3.5-flash-lite",
+      "banners_analyzed": 1,
+      "last_banner_id": "2026-12-31-00172",
+      "generated_at": "2026-12-31T03:57:32+01:00"
+    },
     {
       "score_axe_politique": 45,
       "label_positionnement": "Centre-droit à Droite",
@@ -4089,58 +4130,6 @@
       "banners_analyzed": 1,
       "last_banner_id": "2026-12-18-00126",
       "generated_at": "2026-12-18T03:43:46+01:00"
-    },
-    {
-      "score_axe_politique": 65,
-      "label_positionnement": "Droite à droite conservatrice",
-      "justification_impartiale": "L'analyse des bandeaux révèle une focalisation sur des thématiques sécuritaires et judiciaires (narcotrafic, procès de Marine Le Pen, mobilisation des forces de l'ordre face aux manifestations), ainsi que des sujets culturels bourgeois traditionnels (le BCBG), couplés à une anticipation de l'élection présidentielle de 2027 orientée autour du positionnement de figures de droite face au Rassemblement national.",
-      "etude_lfi_et_partis": "Le Rassemblement National est mentionné de manière neutre via l'actualité judiciaire de Marine Le Pen (à 03:33) et indirectement à travers une question sur David Lisnard et la capacité à battre le RN en 2027 (à 16:37). Aucun parti de gauche, et en particulier La France Insoumise, ne fait l'objet d'une mention directe dans les bandeaux analysés pour cette journée.",
-      "resume_journee": "La journée télévisuelle met en avant des sujets variés allant de l'actualité judiciaire et sécuritaire (narcotrafic, procès et forces de l'ordre) aux perspectives de la présidentielle de 2027, en passant par des séquences culturelles et historiques (lexique du BCBG et archives politiques).",
-      "themes_principaux": [
-        {
-          "theme": "Sécurité et Justice",
-          "occurrences": 2,
-          "orientation": "droite",
-          "mots_cles": [
-            "narcotrafic",
-            "procès",
-            "policiers",
-            "gendarmes"
-          ]
-        },
-        {
-          "theme": "Politique nationale",
-          "occurrences": 1,
-          "orientation": "centre-droite",
-          "mots_cles": [
-            "présidentielle 2027",
-            "David Lisnard",
-            "Marine Le Pen"
-          ]
-        },
-        {
-          "theme": "Culture et Société",
-          "occurrences": 2,
-          "orientation": "neutre",
-          "mots_cles": [
-            "BCBG",
-            "François Mitterrand",
-            "lexique"
-          ]
-        }
-      ],
-      "sujets_marquants": [
-        "La question de la capacité de David Lisnard à battre Marine Le Pen en 2027.",
-        "La libération par erreur d'un narcotrafiquant mise en avant dans le débat.",
-        "L'annonce d'une mobilisation de 70 000 policiers et gendarmes pour les manifestations."
-      ],
-      "observation_editoriale": "La hiérarchie de l'information combine des faits divers à portée sécuritaire, des enjeux institutionnels et politiques en vue de 2027, et des rendez-vous culturels ou historiques, typique d'une programmation d'information en continu.",
-      "date": "2026-12-17 03:33",
-      "day_only": "2026-12-17",
-      "model_used": "gemini-3.5-flash-lite",
-      "banners_analyzed": 5,
-      "last_banner_id": "2026-12-17-00125",
-      "generated_at": "2026-12-18T03:33:15+01:00"
     }
   ]
 }

@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-31-00172",
+    "date_local": "2026-12-31",
+    "first_seen": "2026-12-31T03:57:17+01:00",
+    "last_seen": "2026-12-31T03:57:17+01:00",
+    "sample_count": 1,
+    "ticker_text": "UKRAINE Une frappe ukrainienne, dans une région occupée par la Russie, a fait des victimes avant le début de la trêve (autorités prorusses).",
+    "subject_surtitre": "",
+    "subject_title": "PL : ARSENAL S'IMPOSE ET CREUSE L'ÉCART AU CLASSEMENT",
+    "show_name": "L'EDITION DE LA NUIT",
+    "source_id": "x3b68jn",
+    "primary_theme": "International & Géopolitique",
+    "orientation": "neutre",
+    "axis_score": 5,
+    "parties": []
+  },
+  {
     "id": "2026-12-30-00171",
     "date_local": "2026-12-30",
     "first_seen": "2026-12-30T18:29:59+01:00",
